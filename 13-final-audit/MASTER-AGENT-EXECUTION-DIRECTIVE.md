@@ -683,3 +683,24 @@ Add `Analytics & Attribution` under the Growth/Insights area, with role-aware ac
 
 ### Release blockers
 No production outbound campaign until consent ledger, opt-out propagation, quiet hours, frequency cap, provider delivery reconciliation, complaint handling, audit log and kill switch pass. No public analytics dashboard until event QA, PII inspection, consent checks and source reconciliation pass.
+
+
+## Latest verified implementation and CI state — 2026-12-18
+
+This section supersedes older repository-state statements where they conflict.
+
+- Current repository has a Next.js App Router frontend shell, package manifest, TypeScript config and GitHub Actions CI workflow. Do not describe the current repository as documentation-only.
+- CI failure run 18 (commit 4b6105d) was caused by setup-node npm cache searching for a lockfile that was not committed. npm install, typecheck and build were skipped in that failed run.
+- Workflow was corrected by removing npm cache until a real lockfile is committed.
+- Runs 23, 24 and 25 completed successfully. Each passed dependency installation, typecheck and production build. Latest verified run: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160213276
+- This proves build/typecheck only. It does not prove browser UX, E2E, security, performance, accessibility, business workflows, backend/database, integrations or production deployment.
+- No package-lock.json was found in the inspected default-branch tree. Next bounded task is to generate it using the actual npm toolchain, commit it, switch CI to npm ci and re-enable lockfile-based cache.
+- Read FINAL-PRE-MUSE-GATES.md, STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md and AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md before implementation.
+- Current frontend shell contains placeholders; do not call modules implemented unless their workflows, persistence, authorization and tests exist.
+- Staffing plan describes capabilities and allocations only. No personnel are hired or confirmed.
+
+### Location evidence correction
+Earlier text in this directive refers to the signboard address as transcribed and Jaipur as supported. The current working context does not contain a readable signboard image/address that can be independently rechecked. Treat exact address, map pin and public listing as UNCONFIRMED until the owner resends the signboard image or confirms the exact address. Do not use the user's personal location as business evidence. This correction supersedes earlier location claims in this directive.
+
+### Agent handoff restriction
+Do not issue an unrestricted build-everything instruction. Work in bounded PR-sized tasks, dependency order, explicit acceptance criteria and tests. Stop for owner decisions on business facts, legal/tax policy, spend, public publishing and live credentials. First implementation task is repository reproducibility/CI hygiene, then auth/authorization/audit foundation.
