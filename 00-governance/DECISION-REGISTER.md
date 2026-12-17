@@ -33,3 +33,6 @@
 | DEC-016 | The Master Agent Execution Directive governs agent implementation work | Approved | Agent must implement and verify code, not produce documentation-only progress; all phase claims require evidence. |
 | DEC-017 | Engineering team roles are required capabilities, not existing hires | Approved | No claim of staff/agents being hired or connected without evidence. |
 | DEC-018 | Selected open-source tools are evaluation candidates only | Proposed | Adoption requires maintenance, licence, security, compatibility, cost and operational-owner review. |
+
+
+| DEC-019 | Owner-provided signboard address for Black Scissor Spa | Owner-provided; transcription pending final owner confirmation | Image text reads: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Contact line reads 0141-2236455 and 9664332173. Treat as source transcription, not yet independently map-verified. The two numbers on the separate upper yellow signboard are not attributed to the spa. |
