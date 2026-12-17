@@ -1,7 +1,7 @@
 # Brand Identity & Visual Design System — Black Scissor Spa OS
 
-**Status:** Design brief and decision framework only. No final logo, palette, typography or production UI has been approved or implemented.  
-**Owner approval required:** Logo direction, brand tone, visual references and final identity.
+**Status:** Logo direction and colour direction approved by owner on 2026-12-18. Final vector master, export package, trademark review and production UI are still pending.  
+**Approval scope:** The supplied reference image is the approved visual direction; this does not mean a production-ready vector logo has been delivered.
 
 ## 1. Brand architecture
 
@@ -96,3 +96,51 @@ Each component needs states: default, hover, focus, active, disabled, loading, s
 - What existing signboard/interior/social identity should be retained?
 - Which languages are needed in the customer-facing experience?
 - Which device is used most at reception: desktop, tablet or phone?
+
+
+## 10. Owner-approved logo direction — 2026-12-18
+
+**Decision:** Approved. Use the exact supplied reference image as the master visual direction for Black Scissor Spa. Do not continue presenting unrelated logo concepts unless the owner reopens the decision.
+
+### Approved composition
+- Large, elegant interlocking **B/S monogram** as the hero mark.
+- Flowing champagne-bronze/gold ribbon crossing the monogram.
+- Small, restrained botanical leaf detail near the upper-right of the monogram.
+- Refined serif **BLACK SCISSOR** wordmark.
+- Widely tracked **SPA** descriptor below, framed by thin bronze horizontal rules.
+- Overall balance: premium, calm, feminine-leaning but not overly decorative, and clearly spa/wellness oriented.
+
+### Approved colour direction
+- Near-black / deep black for the monogram and primary wordmark.
+- Warm bronze / champagne gold for the ribbon, leaf and SPA accent.
+- Soft ivory / warm cream as the preferred light background.
+- Preserve the reference's restrained contrast; avoid bright yellow metallic gold, saturated colours or unnecessary gradients.
+
+**Important:** Exact HEX/RGB/CMYK values are not yet sampled or approved. Sample from the owner-provided reference and validate contrast/print reproduction before locking tokens.
+
+### Required final asset package
+1. Editable vector master (SVG) with clean paths and correct typography.
+2. Transparent PNG exports at practical resolutions.
+3. Horizontal and stacked lockups.
+4. Standalone BS monogram/app icon.
+5. One-colour black, one-colour white and bronze-accent versions.
+6. Light-background and dark-background versions.
+7. Favicon/app icon exports and minimum-size/clear-space guidance.
+8. Print-ready PDF; CMYK artwork only after print proof.
+9. Source font/licence record or outlined text in the final vector master.
+
+### Production safeguards
+- Treat the uploaded image as the visual reference, not as an editable/vector master.
+- Rebuild the mark cleanly; do not simply upscale or trace raster artefacts.
+- Check that the intertwined B/S remains legible at small sizes and that the leaf/ribbon do not merge into visual noise.
+- Confirm the exact wordmark spelling: **BLACK SCISSOR** and descriptor: **SPA**.
+- Perform a trademark similarity search/review before commercial rollout; owner approval is not legal clearance.
+- Do not claim the logo is trademark-cleared, vectorized, print-ready or implemented until those steps are completed and verified.
+
+### Status
+- Logo concept direction: **Owner-approved**.
+- Colour direction: **Owner-approved**.
+- Exact colour tokens: **Pending sampling and contrast/print validation**.
+- Final vector master and export pack: **Not yet produced**.
+- Trademark review: **Not yet completed**.
+- Website/app/OS brand implementation: **Not yet implemented**.
