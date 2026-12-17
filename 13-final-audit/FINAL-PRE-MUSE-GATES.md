@@ -15,6 +15,8 @@ Purpose: single checklist before unrestricted implementation-agent handoff. This
 ## Gate A — Repository and reproducibility
 - [x] Current source tree and CI inspected.
 - [x] CI lockfile-cache failure diagnosed and interim fix committed.
+- [x] GitHub Actions references pinned to observed full commit SHAs; workflow concurrency cancellation and 15-minute job timeout added.
+- [ ] Review pinned action SHAs on scheduled maintenance and update only after changelog/security review.
 - [x] Two subsequent runs passed (24 and 25).
 - [ ] Generate real package-lock.json with project npm toolchain and commit it.
 - [ ] Switch CI to npm ci and enable lockfile-based cache.
