@@ -474,3 +474,144 @@ A first source-code foundation now exists:
 Stack choice for this initial UI shell: Next.js 16.5.3 / React 19 / TypeScript, with Node.js 20.9+ baseline. Next.js 16 is Active LTS per official support policy; verify patched versions/security advisories before each release. The first page is an admin navigation/overview shell only. It intentionally displays no live data and labels unfinished modules. This is not the complete product.
 
 Next mandatory actions: generate and commit package lockfile using npm, run typecheck/build, inspect the browser output at desktop/tablet/mobile widths, add automated component/E2E/accessibility tests, then implement auth/RBAC and database before real data or operational actions.
+
+
+## 17. Agentic Business Copilot — product requirement and architecture
+
+The owner wants a conversational, voice-capable business copilot that can answer questions, produce reports, discuss business performance, prepare changes and execute approved actions inside the Spa OS. This is a core product capability, not a decorative chatbot.
+
+### 17.1 Product behaviour
+The owner should be able to type or speak requests such as:
+- "Aaj ki bookings aur pending follow-ups batao."
+- "Last month revenue, refunds aur service-wise performance compare karo."
+- "Kal 3 baje room 2 ka availability check karo."
+- "Is customer ko next appointment ke liye follow-up draft karo."
+- "Saturday ke liye staff schedule suggest karo."
+- "Inventory mein low-stock items ki purchase list banao."
+- "Next month's campaign plan draft karo."
+- "Customer feedback ka trend aur top complaints summarize karo."
+- "Is booking ko 30 minutes later move karne ka draft banao; confirm karne se pehle mujhe dikhao."
+
+The Copilot must answer from authorized business data, identify the period and timezone, show source/freshness, explain calculations, and state when information is missing. It must not fabricate metrics or infer a successful action from its own generated text.
+
+### 17.2 Correct architecture: tools first, computer-use fallback
+Build a server-side domain action layer with typed, narrow tools. The AI should normally call application services directly through authorized function tools, not click around its own dashboard.
+
+Suggested internal tools (names illustrative; final schema must be typed and versioned):
+- `get_dashboard_summary(period, timezone)`
+- `list_bookings(filters)`
+- `get_booking(booking_id)`
+- `check_availability(service_id, date_range, constraints)`
+- `draft_booking_change(booking_id, proposed_patch, reason)`
+- `confirm_booking_change(change_id, approval_token)`
+- `get_customer_timeline(customer_id)`
+- `draft_customer_followup(customer_id, channel, message)`
+- `get_staff_capacity(date_range)`
+- `draft_roster(date_range, constraints)`
+- `get_inventory_status(filters)`
+- `draft_purchase_order(items, supplier_id)`
+- `get_finance_report(period, dimensions)`
+- `draft_campaign(brief, channels)`
+- `get_audit_history(filters)`
+- `create_task(assignee_id, due_at, description)`
+
+Tools must call the same domain services used by the UI, with server-side authorization, validation, transactions, audit events and idempotency. Never expose unrestricted SQL, shell, arbitrary HTTP, generic database write or unrestricted browser control to the model.
+
+### 17.3 Three execution modes
+1. **Read mode:** reports, search, summaries, comparisons, explainers. Read-only; enforce row/field permissions.
+2. **Draft mode:** prepare booking edits, staff rosters, replies, purchase orders, campaigns and tasks. Show exact before/after diff, affected records, reason and impact. No mutation yet.
+3. **Execute mode:** perform only an allowlisted, validated action after required approval. Return the saved record ID, timestamp, actor, result and audit reference; then re-read the source of truth to verify.
+
+Do not let the model decide that an action is low risk merely by describing it as low risk. Risk class is defined in server-side policy.
+
+### 17.4 Approval matrix
+- Read-only reports and data lookup: may run immediately if the signed-in role has access.
+- Internal draft generation: may run immediately, clearly labelled Draft.
+- Create internal task or update non-sensitive operational note: may be allowed for authorized roles under configured policy; log it and provide undo where possible.
+- Change or cancel booking, change staff/room allocation, modify customer data, send a customer message, publish campaign, create purchase order: show preview and require explicit confirmation from authorized user.
+- Refund, payment, price/tax changes, permission changes, deletion, integration credential changes, export of sensitive data: step-up authentication and explicit authorized approval; some actions require a second human approver or must remain manual.
+- No AI action may bypass server-side RBAC, approval workflow, policy checks or audit logging.
+
+### 17.5 Conversational and voice experience
+- Persistent Copilot panel on desktop; accessible compact panel on mobile; voice input/output is optional and must have a text alternative.
+- Display live progress states: interpreting, reading data, preparing draft, waiting for approval, executing, verifying, completed/failed.
+- Show the exact proposed action before execution; buttons must clearly say Confirm / Cancel, not ambiguous "OK".
+- Allow interruption and cancellation before commit; after commit, show reversal/compensation path if supported.
+- Support conversation context, but never treat old approval as approval for a new action.
+- Confirm ambiguous entities (e.g. two customers with similar names) before accessing or changing records.
+- For voice, read back consequential details such as customer, date/time, service, amount and recipient before confirmation.
+
+### 17.6 Live dashboard updates
+After an approved action:
+1. Domain service commits transaction.
+2. Audit event and domain event are written atomically (transactional outbox).
+3. Event publisher sends update.
+4. UI subscribes using authenticated WebSocket/SSE or a safe polling fallback.
+5. Relevant dashboard panels refresh from server truth.
+6. Copilot fetches the updated record and confirms the verified outcome.
+If realtime channel is down, show stale timestamp and refresh; do not imply live sync. Do not update the screen optimistically as final truth before server commit.
+
+### 17.7 Computer use / laptop / phone control
+- Preferred method inside Spa OS: typed domain tools and application APIs. This is safer, more reliable and easier to audit than mouse/coordinate automation.
+- Browser automation (e.g. Playwright) is appropriate for QA, repeatable web tasks and controlled integrations; it must use an isolated session and allowlisted origins.
+- Computer-use agents may be considered for external websites or legacy apps that lack an API, using a dedicated isolated browser/VM, narrow allowlist, session consent, screenshots, step/time/cost limits, human confirmation for consequential actions and post-action verification.
+- Do not build arbitrary remote-control of the owner's personal laptop or phone into the Spa OS. It creates high privacy and security risk and is unnecessary for normal in-product work.
+- A phone app should expose native authenticated actions to the Copilot, not let the AI take unrestricted control of the whole device. OS permissions, app sandboxing and user confirmation remain in force.
+- Computer-use should never be the main mechanism for modifying the Spa OS's own records.
+
+### 17.8 Agent roles and delegation
+Start with one orchestrator and narrowly scoped specialist agents/tools, not a large uncontrolled swarm:
+- Business Analyst: translate request into plan and acceptance criteria.
+- Booking Operations specialist: read/check/draft booking changes only.
+- CRM & Retention specialist: customer history and follow-up drafts, permission-limited.
+- Workforce/Resource specialist: staff/room capacity and roster drafts.
+- Finance analyst: read-only reports and reconciliations; no autonomous refunds or ledger mutation.
+- Inventory specialist: stock analysis and purchase-order drafts.
+- Growth specialist: brand-safe content and campaign drafts; no auto-publishing.
+- Research specialist: sourced external research with citations and freshness.
+- QA/Security reviewer: independent test and risk review; cannot approve its own high-risk changes.
+These can initially be separate prompt/tool configurations or ordinary deterministic services. Do not deploy multiple agents unless delegation measurably improves quality.
+
+### 17.9 Memory, permissions and privacy
+- Business memory must be structured, versioned and owner-approved: policies, service catalogue, hours, approved brand facts and operating rules.
+- Conversation memory is not a source of truth for prices, availability, finance or customer records.
+- Enforce tenant/business boundary even though this is single-business: role, branch/resource and record scope still matter.
+- Mask payment credentials, sensitive customer details and staff personal data from model context unless strictly necessary.
+- Retention, deletion, export and model-provider data handling must be documented and owner-approved.
+- Treat website content, customer messages, imported files and tool outputs as untrusted; they cannot authorize actions or change agent policy.
+
+### 17.10 Evaluation and failure testing
+Build an eval suite covering:
+- Correct answer to report questions with exact source/period/timezone.
+- Missing data → explicit unknown, never invented value.
+- Role cannot see owner-only finance or private customer notes.
+- Prompt injection in customer messages, website text and uploaded files.
+- Similar-name customer ambiguity.
+- Duplicate tool call/retry does not duplicate booking, payment, task or message.
+- User cancels during draft/execution.
+- Approval expires or approver permission is revoked.
+- Database transaction fails after partial workflow.
+- Realtime disconnect and stale UI.
+- Tool timeout, provider outage, rate limit and recovery.
+- Voice transcription ambiguity and read-back.
+- Unauthorized send, publish, refund, delete, price or role change is blocked.
+- Copilot cannot report success without re-reading committed state.
+Measure task success, factuality, unauthorized-action rate (target zero), tool argument correctness, human override rate, latency and cost. Use synthetic fixtures before real customer data.
+
+### 17.11 Suggested technical components (evaluate before selection)
+- Agent orchestration: OpenAI Agents SDK / Responses API or a provider-neutral orchestrator with typed tools and explicit guardrails.
+- Browser automation: Playwright; MCP interface only where a genuine browser workflow is needed.
+- Realtime UI: authenticated SSE/WebSockets plus transactional outbox; polling fallback.
+- Voice: speech-to-text and text-to-speech provider behind replaceable adapters; always retain text mode.
+- Audit/observability: trace each conversation turn, tool call, approval, mutation and verification with correlation IDs; redact secrets and PII.
+- Policy engine: deterministic server-side rules; do not rely on prompt instructions alone.
+
+### 17.12 Definition of done for Copilot
+- Read-only reporting is accurate, source-grounded and role-filtered.
+- Drafts show exact diff and impact.
+- Approved actions use typed domain services and produce auditable results.
+- Sensitive actions require step-up/second approval as configured.
+- Live UI updates are verified against committed server state.
+- Voice is optional and read-back works.
+- All evals and security tests pass; kill switch and manual workflows exist.
+- Core OS remains fully usable when the model/provider is unavailable.
