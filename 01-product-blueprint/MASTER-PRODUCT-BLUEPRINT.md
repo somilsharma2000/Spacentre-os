@@ -91,3 +91,7 @@ The OS must reduce owner effort, not merely digitize paper processes. New ideas 
 - **Operations task orchestration:** opening/closing, room turnover, cleaning, equipment checks and staff task completion embedded in Operations.
 
 These are product requirements to specify and validate, not claims of implementation. Prioritize core booking, checkout, privacy and daily operations before advanced recommendations or autonomous execution.
+
+## 11. Brand and interface quality
+
+The product's brand identity and UI/UX must be designed from the foundation, not improvised screen by screen. Logo direction, brand palette, typography, visual language, component rules and responsive prototypes are specified in `04-experience-design/BRAND-AND-DESIGN-SYSTEM.md`. Owner approval is required before final identity assets are treated as approved. The spa's customer-facing brand and internal admin interface should share a coherent identity while optimizing for different user tasks.
