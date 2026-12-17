@@ -316,3 +316,9 @@ https://github.com/somilsharma2000/Spacentre-os/actions/runs/50161910196
 
 ### Final status after this re-audit
 The UI-copy honesty correction is now CI-verified. The app remains a preview shell only. The missing lockfile, tests, backend, auth, database, operational workflows, independent security review, accessibility/performance testing, owner discovery and release evidence remain open.
+
+
+## Owner decisions update — 2026-12-18
+
+- **Repository visibility:** Owner explicitly chose PUBLIC. No visibility change was made or authorized. Keep all secrets, credentials, customer PII, private records and production exports out of Git. Any future visibility change requires separate explicit owner confirmation.
+- **Business address:** Owner selected the existing signboard transcription as the working address source: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. This resolves which transcription to use; it does not verify the map pin, postal code, entrance/parking, phone ownership or opening hours. Next actions: verify map pin/postal code, confirm 0141-2236455 and 9664332173 are current spa-controlled numbers, and obtain approved hours/entrance details before public listing or SEO publication.
