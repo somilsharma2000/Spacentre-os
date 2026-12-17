@@ -42,3 +42,10 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Workflow corrected in commit `28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978`: npm cache disabled until a real lockfile is generated and committed.
 - Run 23 passed completely, including production build: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160091697
 - Remaining improvement: generate a genuine package-lock.json with npm, commit it, then switch CI from npm install to npm ci and re-enable npm cache.
+
+
+## Latest re-audit update — 2026-12-18
+- UI labels were corrected to say preview/no-login/no-authentication; the misleading private-workspace wording and fixed date were removed.
+- GitHub Actions run 46 passed after that UI change: dependency install, typecheck and production build. https://github.com/somilsharma2000/Spacentre-os/actions/runs/50161910196
+- GST and DPDP research addenda were added to pricing and security/privacy specifications. These are planning inputs, not CA/legal approval.
+- Latest source tree remains a frontend shell plus documentation. No backend, auth, database, test suite or lockfile is present.
