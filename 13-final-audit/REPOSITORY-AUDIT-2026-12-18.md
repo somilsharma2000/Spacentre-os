@@ -257,3 +257,39 @@ Repository documents contain an address/phone transcription attributed to a sign
 4. Complete auth/RBAC/audit, ERD/OpenAPI and concurrency-safe booking design.
 5. Implement core vertical slice and tests.
 6. Independent AppSec/CA review before sensitive workflows and launch.
+
+
+## Independent re-audit — latest main branch, 2026-12-18
+
+### Repository inventory
+- 53 tracked files: 46 Markdown, 3 app source files, 4 workflow/config/metadata files.
+- App source is only `app/page.tsx`, `app/layout.tsx`, `app/globals.css`.
+- `package.json` has scripts: dev, build, start, typecheck. No lint or test scripts.
+- No `package-lock.json`, backend source, API routes, database schema/migrations, ORM, auth/session implementation or test files in the inspected tree.
+- GitHub repository visibility is PUBLIC.
+
+### Latest CI verification
+- Run 37: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160917520
+- Passed: checkout, pinned setup-node, npm install, typecheck, production build.
+- Not run: lint, unit/integration/E2E, browser, accessibility, dependency/secret scan, SAST, DAST, performance or load tests.
+- Run 36 was cancelled by the concurrency setting; this is not a test failure.
+- No lockfile means install is not fully reproducible. The correct next step is generate a genuine lockfile with npm, commit it, then change CI to npm ci and enable cache.
+
+### UI honesty defect found and corrected
+The preview shell previously displayed “PRIVATE WORKSPACE”, “Private business workspace” and a static 18 Dec 2026 date despite having no authentication and no live business configuration. Updated `app/page.tsx` to clearly label the interface “PREVIEW WORKSPACE / No login / Preview only”, remove the private-workspace claim and replace the hard-coded date with configuration-pending status. This is a copy-level honesty correction, not authentication implementation. Re-run CI after this latest UI change before claiming it is verified.
+
+### Additional issues found
+1. README and implementation status had stale wording that build verification was not evidenced or cited only runs 23–25. README/status have been refreshed, but older documents may still contain historical snapshots.
+2. Master agent directive had an old “documentation-only” sentence and ambiguous location evidence. Updated the directive to make the current shell and owner-sourced transcription explicit, with map pin and phone ownership still pending.
+3. Some specifications overlap (AI governance, team roles, security, roadmap and handoff). This is manageable as planning, but creates drift risk. Do not create more parallel master documents; keep a single controlling status, decision register and execution directive.
+4. README's public visibility warning is important: repository includes detailed commercial operating specifications. Owner should decide private/public; no automatic visibility change was made.
+5. Static shell has no real module routes or persistence. Navigation state switches placeholder content within one page. This is acceptable as a preview shell, not as a working admin application.
+
+### Revised verdict
+- Documentation/specification coverage: broad, but not fully reconciled or owner-approved.
+- Frontend foundation: present; CI build/typecheck passed before the latest UI-copy edit; latest edit requires its own CI run.
+- Backend/auth/database/business workflows: not implemented.
+- Automated tests/security/performance/accessibility: not evidenced.
+- Production readiness: NOT READY.
+- Unrestricted implementation-agent handoff: NOT READY.
+- Bounded first implementation tasks: appropriate with tests and explicit stop conditions.
