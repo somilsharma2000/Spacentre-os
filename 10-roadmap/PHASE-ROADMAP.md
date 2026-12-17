@@ -288,3 +288,12 @@ Advanced social publishing, deep AI autonomy, forecasting and broad provider int
 ## Current truth / starting point
 
 At the time this roadmap was expanded, the repository contained planning documents but no verified application implementation. Phase 0 documentation foundation exists; Phase 1 discovery is incomplete. Phases 1–11 are not complete. Confirm current status from repository evidence before reporting progress.
+
+
+## Mandatory implementation directive and expanded execution gates
+
+The binding step-by-step instructions for the coding/research agent are in `13-final-audit/MASTER-AGENT-EXECUTION-DIRECTIVE.md`. That document expands the delivery sequence into repository baseline, discovery, brand assets, UX prototype, architecture, platform, core operations, finance/inventory, website/growth, automation, AI, integrations/launch and post-launch monitoring.
+
+**Location gate:** The exact Black Scissor Spa physical address is still not accessible from the referenced earlier signboard/banner image. It must remain `UNVERIFIED — OWNER SOURCE REQUIRED`. Do not use the owner's personal city as business location and do not publish local SEO/location claims until the owner-approved source is available.
+
+**Implementation rule:** This roadmap is not a claim that frontend/backend have been built. The agent must inspect the current tree, create executable source where absent, and complete vertical slices with tests and staging evidence. More documentation alone cannot close an implementation phase.
