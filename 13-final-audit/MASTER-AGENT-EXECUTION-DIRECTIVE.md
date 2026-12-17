@@ -14,7 +14,7 @@ You are the principal product, engineering, design, research, QA and security de
 
 Do not respond with another high-level proposal when a concrete implementation task is possible. Inspect the repo, choose the next dependency-safe task, implement it, run relevant tests, inspect the actual output, fix failures, and commit coherent changes. Continue phase by phase. If a critical input is missing, isolate the dependency, implement safe independent work, and ask the owner only the minimum necessary question.
 
-**Never claim that the whole project is complete because this file or other specifications exist.** The earlier inspected repository was documentation-only. A Next.js frontend shell now exists; verify the current tree before assuming any module is implemented.
+**Never claim that the whole project is complete because this file or other specifications exist.** The latest audited repository contains a small Next.js preview shell and planning documents. It is not a functional admin OS: backend, database, authentication, real workflows and automated application tests are not evidenced. Re-fetch the current tree before assuming any module is implemented.
 
 ## 1. Non-negotiable project rules
 
@@ -74,7 +74,7 @@ Owner-reported baseline:
 
 Unknown / not verified:
 - Exact legal/trading entity name if different.
-- Exact physical address is now transcribed from owner-supplied signboard; map pin, postal code, current phone ownership, opening hours, domain and social handles remain unverified.
+- Working address selected by owner (2026-12-18): 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Map pin, postal code, current phone ownership, opening hours, domain and social handles remain unverified.
 - Service catalogue, service inclusions, durations, buffers, prices, add-ons, contraindication/suitability text and tax configuration.
 - Staff identities, roles, qualifications, skills, shifts, breaks, leave, commission.
 - Room/equipment mapping, capacity, cleaning/turnover and maintenance.
@@ -84,12 +84,11 @@ Unknown / not verified:
 - Budget, expected booking volume, target launch date and support expectations.
 
 ### Location handling
-- The repository preserves an owner-sourced transcription from a signboard image previously supplied by the owner; exact map pin, phone ownership and public-use confirmation remain pending.
-- Jaipur is supported by the owner-supplied signboard, not inferred from personal profile.
-- Do not substitute Hisar, Bijnor, Jaipur or any public listing unless independently matched to the actual Black Scissor Spa by owner-confirmed evidence.
-- Store business location as `OWNER-SOURCED / MAP NOT YET VERIFIED`; do not mark map pin or public listing verified until matched and owner-approved.
-- Preserve the signboard transcription in section 14, independently check map consistency and obtain owner confirmation before public use.
-- Local SEO and location-specific competitor research may proceed as preliminary research, but public location/GBP claims remain gated on exact map pin and owner confirmation.
+- Owner selected the existing signboard transcription as the working address source on 2026-12-18. Do not ask the owner to reconfirm or resend it merely to repeat that decision.
+- Treat address as `OWNER-SELECTED TRANSCRIPTION / MAP NOT YET VERIFIED`.
+- Verify map pin and postal code; confirm 0141-2236455 and 9664332173 are current spa-controlled numbers; obtain opening hours and entrance/parking details before publishing public listings or local SEO claims.
+- Do not attribute adjacent upper-board numbers 7340102305 and 9137771777 to the spa.
+- Local area research may proceed as preliminary research, but distinguish map listings from confirmed direct competitors.
 
 ## 4. Work method: evidence-first execution loop
 
@@ -716,3 +715,8 @@ Do not issue an unrestricted build-everything instruction. Work in bounded PR-si
 - The UI shell now labels itself as preview/no-authentication and removes the fixed date; do not describe it as a private or authenticated owner workspace.
 - Public repository visibility is confirmed. Owner must decide whether commercial specs/source should remain public.
 - Documentation coverage is broad, but repeated specifications and historical status updates create drift risk. Use the master directive, decision register and implementation status as controlling records; consolidate duplicates during implementation rather than adding more overlapping documents.
+
+
+## Owner decisions to honour (2026-12-18)
+- GitHub repository visibility is PUBLIC by explicit owner choice. Do not change it without a separate explicit instruction. Treat all repository contents as exposed; keep secrets, credentials, customer data and production exports out of Git.
+- Use the existing signboard address transcription as the working address. Map pin, postal code, phone ownership, entrance/parking and hours still require verification before public publication.
