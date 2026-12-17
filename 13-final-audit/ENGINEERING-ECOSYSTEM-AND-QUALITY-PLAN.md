@@ -1,7 +1,7 @@
 # Engineering Ecosystem, Team Skills & Independent Quality Gates — Black Scissor Spa OS
 
 **Status:** Research-backed shortlist and proposed delivery controls. No listed repository is installed, integrated or tested against this project merely by being documented.
-**Critical truth:** Current Spacentre-os repository is documentation/specification only. The inspected default-branch tree contains Markdown documents and folders; it does not contain an application frontend, backend source, database migrations, tests, CI workflow or deployable product. Therefore frontend/backend architecture is not fully implemented or deeply code-audited. The design direction and requirements are documented; engineering remains to be built and verified.
+**Critical truth (latest audit 2026-12-18):** The repository contains a small Next.js preview shell (`app/page.tsx`, `app/layout.tsx`, `app/globals.css`), package/config files and GitHub Actions CI. It is not a working admin OS. Backend/API, database schema/migrations, authentication/RBAC, real workflows and automated application tests are not evidenced. CI has passed dependency install, typecheck and production build on prior commits; that does not prove runtime, security, accessibility or production readiness. Re-fetch the repository before implementation.
 
 ## 1. What is complete vs not complete
 
@@ -10,14 +10,14 @@
 | Brand direction | Owner-approved logo reference and palette direction | Direction approved; vector pack pending |
 | Creative/UI visual specification | Brand, creative and screen specifications | Documented, not implemented |
 | Product scope and workflows | Product blueprint, domain and workflow docs | Baseline documented; discovery incomplete |
-| Frontend | No app source in inspected repository tree | Not built / cannot code-audit |
+| Frontend | Small Next.js preview shell; placeholder modules | Preview foundation only; not a functional OS |
 | Backend | No service source, DB migrations or deployed API in inspected tree | Not built / cannot code-audit |
 | Data model/API | Specification document exists | Proposed; schema/contract validation pending |
 | Booking integrity | Specification exists | Not proven in running code |
 | AI Copilot | Charter exists | Not implemented or evaluated |
 | Integrations | Strategy exists; no provider proof | Not connected |
 | Security | Baseline/audit docs exist | No technical scan or penetration-test evidence |
-| QA/CI | Test matrix and release gates documented | No automated test suite/CI evidence |
+| QA/CI | GitHub Actions install/typecheck/build workflow and documented test matrix | CI build checks exist; no unit/integration/E2E/security/accessibility test suite evidenced |
 | Deployment/operations | DevOps specification exists | No running service, monitoring, backup/restore evidence |
 | Business discovery | Owner facts limited; details outstanding | Incomplete |
 
@@ -166,3 +166,10 @@ Subject to stack selection:
 - Messaging/WhatsApp/SMS provider, consent and template approvals are open.
 - AI model/provider, privacy terms, data retention, evaluation and budget are open.
 - GitHub repository visibility and branch protection should be reviewed; never commit secrets or real customer data.
+
+
+## Owner decisions and project-specific guardrails — 2026-12-18
+- Repository visibility is PUBLIC by explicit owner choice. Never change visibility without separate explicit owner instruction. No secrets, credentials, customer PII or production exports in Git.
+- The existing signboard address transcription is the selected working source; map pin, postal code, phone ownership, opening hours and entrance/parking remain unverified.
+- All listed frameworks and tools remain evaluation candidates unless the decision register explicitly approves adoption. Do not install the entire shortlist. Select only after stack, workload, security, licence, maintenance and operational ownership review.
+- Proposed benchmarks are targets, not achieved measurements. Every reported result must include method, environment, workload, date, version, result and reviewer.
