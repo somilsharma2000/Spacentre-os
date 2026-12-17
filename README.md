@@ -57,7 +57,7 @@ This repository is the source of truth for product decisions and engineering evi
 Read the constitution before changing scope or architecture. Every material change must update the relevant specification, decision log, risk register and tests. Use pull requests for implementation; require independent review for security, finance, booking integrity and AI actions.
 
 ## Important
-The repository is currently public. Treat all product and commercial specifications as exposed. Owner must decide whether to make it private. Keep credentials, tokens, personal data, customer records, exports and production logs out of Git. Use GitHub Secrets / a secrets manager for credentials and synthetic data for tests.
+Repository visibility: PUBLIC by explicit owner decision (2026-12-18). Do not change visibility without a separate explicit owner instruction. Treat all product and commercial specifications as exposed. Keep credentials, tokens, personal data, customer records, exports and production logs out of Git. Use GitHub Secrets / a secrets manager for credentials and synthetic data for tests.
 
 ## Product improvement and navigation rules
 
