@@ -74,7 +74,7 @@ Owner-reported baseline:
 
 Unknown / not verified:
 - Exact legal/trading entity name if different.
-- Exact physical address, city, map pin, phone, opening hours, domain and social handles.
+- Exact physical address is now transcribed from owner-supplied signboard; map pin, postal code, current phone ownership, opening hours, domain and social handles remain unverified.
 - Service catalogue, service inclusions, durations, buffers, prices, add-ons, contraindication/suitability text and tax configuration.
 - Staff identities, roles, qualifications, skills, shifts, breaks, leave, commission.
 - Room/equipment mapping, capacity, cleaning/turnover and maintenance.
@@ -84,12 +84,12 @@ Unknown / not verified:
 - Budget, expected booking volume, target launch date and support expectations.
 
 ### Location handling
-- The address is said by the owner to appear on an earlier banner/signboard image, but that image/address is not available in the current accessible repository/context.
-- Do not infer Jaipur from the owner's personal location.
+- The owner has supplied the signboard image in this conversation; readable address and spa contact numbers are transcribed in section 14.
+- Jaipur is supported by the owner-supplied signboard, not inferred from personal profile.
 - Do not substitute Hisar, Bijnor, Jaipur or any public listing unless independently matched to the actual Black Scissor Spa by owner-confirmed evidence.
-- Store business location as `UNVERIFIED — OWNER SOURCE REQUIRED`.
-- If the original image is later provided in an accessible attachment, extract the text, preserve the original spelling, independently check map consistency, and ask the owner to approve before public use.
-- Until then, local SEO, GBP, service-area claims and location-specific competitor research must be marked blocked. Generic category research can proceed, clearly labelled non-local.
+- Store business location as `OWNER-SOURCED / MAP NOT YET VERIFIED`; do not mark map pin or public listing verified until matched and owner-approved.
+- Preserve the signboard transcription in section 14, independently check map consistency and obtain owner confirmation before public use.
+- Local SEO and location-specific competitor research may proceed as preliminary research, but public location/GBP claims remain gated on exact map pin and owner confirmation.
 
 ## 4. Work method: evidence-first execution loop
 
