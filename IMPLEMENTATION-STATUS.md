@@ -21,7 +21,7 @@
 - Production brand asset exports and verified business configuration.
 
 ## Verification
-GitHub Actions run 23 (commit 28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978) completed successfully: npm install, npm run typecheck and npm run build all passed. CI failure cause was missing lockfile with npm caching enabled; cache was disabled as an interim fix. No committed package-lock.json exists yet. No browser/E2E, accessibility, security, responsive device or business workflow tests have been evidenced. Runs 24 and 25 also completed successfully with install, typecheck and build.
+GitHub Actions run 23 (commit 28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978) completed successfully: npm install, npm run typecheck and npm run build all passed. CI failure cause was missing lockfile with npm caching enabled; cache was disabled as an interim fix. No committed package-lock.json exists yet. No browser/E2E, accessibility, security, responsive device or business workflow tests have been evidenced. Runs 24, 25, 27, 28, 29, 30, 31, 32, 33, 34, 35 and 37 also completed successfully with install, typecheck and build (Run 36 was cancelled by concurrency). Run 37 uses pinned GitHub Actions SHAs.
 
 ## New pre-agent planning deliverables
 - FINAL-PRE-MUSE-GATES.md: readiness checklist and dependency-safe build order.
@@ -32,7 +32,7 @@ GitHub Actions run 23 (commit 28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978) complete
 These are specifications and planning artefacts, not implemented product features. The latest runs 23–25 passed install, typecheck and production build; browser, security, performance, accessibility and business workflow testing remain unverified.
 
 ## Important
-The dashboard contains no real spa records. Dashes and explicit empty states are intentional. Do not replace them with fabricated KPIs or sample bookings presented as live.
+The dashboard contains no real spa records. The preview shell labels itself as preview/no-authentication and no longer claims a private authenticated workspace; the displayed fixed calendar date was removed. Dashes and explicit empty states are intentional. Do not replace them with fabricated KPIs or sample bookings presented as live.
 
 
 ## CI incident and correction — 2026-12-18
