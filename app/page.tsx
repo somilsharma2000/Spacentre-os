@@ -83,7 +83,7 @@ export default function Home() {
               <div className="panel"><div className="panel-head"><div><h3>Needs attention</h3><p>Exceptions that may need your decision.</p></div></div><div className="empty-state compact"><div className="empty-icon">✳</div><strong>Nothing has been verified yet.</strong><span>Alerts will be created from real operational events—not sample metrics.</span></div></div>
             </div>
           </> : <div className="module-panel"><div className="module-icon">✦</div><h2>{active}</h2><p>{descriptions[active]}</p><div className="module-status">MODULE FOUNDATION · NOT IMPLEMENTED</div><p className="module-note">This navigation and page shell is the first frontend foundation. This module has no live backend, customer records or operational actions yet.</p><button className="secondary" onClick={() => setNotice("This module is currently a navigation placeholder. No business data is stored or changed.")}>View implementation status</button></div>}
-          <footer className="footer"><span>BLACK SCISSOR SPA</span><span>Designed for calm, controlled operations.</span><span>Private workspace · Demo shell</span></footer>
+          <footer className="footer"><span>BLACK SCISSOR SPA</span><span>Designed for calm, controlled operations.</span><span>Preview only · No authentication</span></footer>
         </div>
       </section>
     </main>
