@@ -22,3 +22,8 @@
 - Select payment, WhatsApp, SMS/email and voice providers.
 - Confirm domain, hosting, monthly budget, expected traffic and launch target.
 - Confirm whether the public repository should be made private.
+
+| DEC-011 | Product innovation is evaluated through five value lenses: time saved, tool/subscription consolidation, ease of use, business impact, and feasibility/trust | Approved principle | No feature is accepted solely because it sounds innovative; unknown ROI remains unmeasured. |
+| DEC-012 | Automation is shared infrastructure embedded in domain workflows, not a separate top-level product by default | Approved | Booking, CRM, Inventory, Growth, Operations and Finance expose contextual controls; centralized engine and admin logs remain behind the scenes. |
+| DEC-013 | Social Media Studio and owner-efficiency capabilities belong inside existing Growth, Command Center, CRM and Operations domains | Approved direction | No disconnected mini-apps, duplicate data stores or separate repository links. |
+| DEC-014 | Integrations Hub belongs under Administration > Settings and is Super Admin-controlled | Approved | Actual credentials and provider connections are deferred to the final integration phase; no false Connected state. |
