@@ -54,3 +54,26 @@ Design conclusions:
 4. Meta/WhatsApp API capability is conditional on permissions, account eligibility, templates and app review.
 5. TRAI/DLT and provider rules must be reviewed before promotional SMS/voice deployment in India.
 6. Consent Mode is not a CMP; build consent collection and tag control deliberately.
+
+
+## 2026-12-18 primary-source research — engineering, AI and quality gates
+
+Primary sources checked 2026-12-18:
+- Next.js production checklist: https://nextjs.org/docs/app/guides/production-checklist — Server/Client Component practices, accessibility, server-action authorization, environment variables, CSP, error UI and production checks.
+- Next.js deployment options: https://nextjs.org/docs/pages/getting-started/deploying — Node.js server/Docker support full Next.js feature set; static export has limitations. Choose runtime only after feature requirements and host constraints are known.
+- npm ci: https://docs.npmjs.com/cli/npm-ci/ — clean CI install requires package-lock; fails if manifest and lock are out of sync and does not rewrite the lock.
+- npm package-lock: https://docs.npmjs.com/cli/configuring-npm/package-lock-json/ — lockfile records exact dependency tree and should be committed for reproducibility.
+- OWASP ASVS 5.0: https://asvs.owasp.org/ — structured application security verification baseline.
+- OWASP API1 BOLA: https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/ — every object-ID operation needs object-level authorization, not only route-level login.
+- WCAG 2.2: https://www.w3.org/TR/WCAG/ — W3C recommendation for accessible web content across device types.
+- Core Web Vitals: https://web.dev/articles/vitals — good p75 thresholds: LCP ≤2.5s, INP ≤200ms, CLS ≤0.1.
+- NIST AI RMF: https://www.nist.gov/itl/ai-risk-management-framework — trustworthy AI risk management; framework revision is in progress, so pin version and monitor changes.
+- NIST GenAI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence — generative AI lifecycle risks and mitigations.
+- Google Cloud idempotency/queues: https://docs.cloud.google.com/spanner/docs/queues/queues-at-most-once — at-least-once delivery, unknown commit status and idempotency implications; do not assume network retry means operation did not commit.
+
+Implications:
+1. Current CI should use npm ci only after a real lockfile is committed; until then npm install without npm cache is an interim, less reproducible solution.
+2. Build success is not a security, accessibility, performance or workflow test.
+3. Authorization must be tested at the data/object boundary, including direct API calls.
+4. AI retrieval, tool execution, versioning, evaluation, cost and human approval need explicit design; no model is selected without Spa OS task evaluation and privacy review.
+5. Product performance numbers other than published Core Web Vitals are internal proposed targets, not industry benchmarks.
