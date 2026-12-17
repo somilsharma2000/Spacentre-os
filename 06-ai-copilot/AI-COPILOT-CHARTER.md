@@ -49,3 +49,16 @@ Customer messages must never silently rewrite approved business rules.
 
 ## AI evaluation suite
 Groundedness, source citation, correct tool selection, permission compliance, privacy leakage, prompt injection resistance, duplicate action, invalid arguments, refusal quality, action success, cost and latency.
+
+## Embedded owner-efficiency assistance
+
+Copilot surfaces assistance inside the relevant module rather than forcing users into a separate AI product:
+- Command Center: daily briefing, anomalies and prioritized action drafts.
+- CRM: lead summaries, follow-up drafts and retention suggestions.
+- Bookings: capacity explanations and safe slot recommendations.
+- Growth: campaign concepts, captions, content briefs and publishing preparation.
+- Inventory: usage summaries, low-stock explanations and purchase drafts.
+- Finance: evidence-backed leakage and reconciliation explanations.
+- Operations: checklist summaries, task preparation and exception escalation.
+
+All suggestions must cite the underlying business records or clearly state when data is missing. AI does not invent savings, forecasts, customer facts or provider capabilities. It cannot bypass deterministic booking/finance logic, permissions, approvals, consent, budget limits or the audit trail. Core business operation must remain available if AI is disabled.
