@@ -323,3 +323,12 @@ Before production AI messaging or social automation, complete:
 12. AI intelligence and execution only after brain governance and adversarial tests pass.
 
 See `05-business-domains/LEAD-TO-CUSTOMER-LIFECYCLE.md`, `04-experience-design/WEBSITE-ANALYTICS-AND-CONVERSION-INTELLIGENCE.md` and `06-ai-copilot/AI-BRAIN-GOVERNANCE-AND-VERIFICATION.md`.
+
+
+## Pre-agent readiness and evidence correction — 2026-12-18
+
+Before Muse receives implementation tasks, use FINAL-PRE-MUSE-GATES.md as the gate checklist, STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md for capability/staffing planning, and AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md for AI requirements. The master execution directive remains binding.
+
+**Location discrepancy:** Older text in this roadmap records an address and phone transcription from a signboard image and calls it owner-sourced. However, the currently accessible context does not include the readable image for independent verification, and the owner has not reconfirmed the transcription in this working session. Treat that transcription as HISTORICAL / UNCONFIRMED, not as verified public business data. Ask the owner to resend the signboard or confirm the address before map pin, competitor radius, public SEO or GBP actions. This correction supersedes the earlier location confirmation language above.
+
+**Current CI evidence:** Runs 23, 24 and 25 completed successfully for install, typecheck and production build. Lockfile reproducibility remains open; no committed package-lock was found. See implementation status and final audit.
