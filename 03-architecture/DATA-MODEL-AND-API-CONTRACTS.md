@@ -73,3 +73,29 @@ Every endpoint must specify purpose, actor, exact permission, method/path/versio
 
 ## Required before coding dependent modules
 Reviewed ERD with cardinality/indexes; data dictionary and PII classification; OpenAPI with examples/error catalogue; event/outbox catalogue; state diagrams; migration strategy; seed-data policy; permission-to-endpoint matrix.
+
+## Lead lifecycle, communications and analytics data-model additions
+
+The following are logical entities only; physical schema, cardinalities, indexes, retention and migration design still require review:
+- Lead, LeadSource, LeadAssignment, LeadStageHistory, LeadActivity, LeadQualification, LeadLossReason.
+- ContactPoint, ContactPreference, ConsentRecord, ConsentEvidence, SuppressionEntry, CommunicationPolicyVersion.
+- CallEvent, CallDisposition, CallRecordingReference, CallTranscriptReference, CallbackTask.
+- FollowUpTask, FollowUpAttempt, FollowUpPolicyVersion, SLAClock, EscalationEvent.
+- Conversation, ConversationParticipant, Message, MessageTemplateVersion, MessageDeliveryEvent, ChannelAccount.
+- Offer, OfferEligibilityRule, OfferRedemption, Campaign, CampaignAudienceSnapshot, CampaignApproval.
+- ReviewRequest, CustomerFeedback, PublicReviewReference, Complaint, ComplaintResolution.
+- WebAnalyticsEvent (first-party minimal event), AttributionTouch, UTMRecord, ClickIdentifier, AnalyticsDestination, EventSchemaVersion, ConsentCategory.
+- ResearchFinding, Recommendation, ImprovementExperiment, RecommendationOutcome.
+- Reminder, RecurrenceRule, NotificationPreference, QuietHoursPolicy.
+
+### Data invariants
+- A lead is not a customer conversion until linked to a confirmed appointment or other owner-defined conversion event.
+- One external call/message/webhook event ID cannot create duplicate activity, task, message or payment.
+- Consent is scoped by contact point + channel + purpose + evidence/version; one channel opt-out must suppress that channel immediately.
+- Marketing dispatch checks current consent and suppression at send time, not only at campaign creation.
+- A booking/cancellation/customer reply invalidates obsolete follow-up tasks.
+- Message status advances only on provider evidence; timeout is Unknown until reconciled.
+- First-touch and last-touch attribution are separate; preserve raw UTM values and do not overwrite source history.
+- Analytics events never contain raw phone/email, customer name, health/treatment notes or free-text message content.
+- Reviews and feedback are distinct; review text is untrusted input.
+- Recommendation records preserve evidence, confidence, status, owner decision, experiment and measured outcome.
