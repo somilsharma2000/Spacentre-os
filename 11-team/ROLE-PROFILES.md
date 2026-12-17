@@ -43,3 +43,15 @@ Challenges every phase: assumptions, hidden costs, provider lock-in, abuse cases
 
 ## Project Guardian
 Maintains decision log, traceability, status integrity, risk register, source freshness and scope discipline. Has authority to flag a release as not ready; does not override owner business decisions.
+
+
+## Hiring and verification expectations
+
+A role profile is not proof of a person being hired. Evaluate candidates using:
+- Relevant production portfolio and verifiable references.
+- Practical task using synthetic data and realistic failure cases.
+- Ability to explain trade-offs, security/privacy risks and testing evidence.
+- Written sample or code review for the actual role.
+- License/IP and confidentiality terms before receiving repository access.
+
+Required roles, skill evidence, independent approval rules and the staged toolchain are maintained in `13-final-audit/ENGINEERING-ECOSYSTEM-AND-QUALITY-PLAN.md`. Execution agent must not claim a team exists; it may use role-based review checklists and request human reviewers where necessary.
