@@ -293,3 +293,26 @@ The preview shell previously displayed “PRIVATE WORKSPACE”, “Private busin
 - Production readiness: NOT READY.
 - Unrestricted implementation-agent handoff: NOT READY.
 - Bounded first implementation tasks: appropriate with tests and explicit stop conditions.
+
+
+## Additional India regulatory audit — 2026-12-18
+
+Two material updates should be treated as launch-critical design inputs:
+
+### GST service classification
+The existing pricing model needed a current-rate check. GST Council/PIB materials state beauty and physical well-being services falling under group 99972 move to 5% without ITC effective 22 September 2025. This can affect spa/salon service pricing and input-credit economics. Do not apply this rate to every spa or skincare service by label alone; map each actual service/SAC with the CA and current notification. Pricing model updated with source and software implications.
+- FAQ: https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf
+- GST Council press release/rate table: https://gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau_0.pdf
+
+### DPDP Act / Rules phased commencement
+The privacy baseline has now been expanded with the phased commencement dates from the 13 November 2025 Gazette notifications. Key substantive provisions are scheduled for 13 May 2027, while selected provisions/rules commenced earlier and some one-year provisions commenced 13 November 2026. The project should implement purpose limitation, notice/consent, data subject request, retention, processor/vendor, breach and security workflows before launch; legal counsel must confirm applicability and dates. This is not a compliance certification.
+- DPDP Rules 2025 Gazette: https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf
+- Act commencement G.S.R. 843(E) text: https://protectdata.in/legal-texts/dpdp-commencement-notification-gsr-843e.pdf
+- DPDP Act 2023: https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf
+
+### Latest UI correction verification
+After changing preview labels and removing the hard-coded date, GitHub Actions run 46 completed successfully: install, typecheck and production build all passed.
+https://github.com/somilsharma2000/Spacentre-os/actions/runs/50161910196
+
+### Final status after this re-audit
+The UI-copy honesty correction is now CI-verified. The app remains a preview shell only. The missing lockfile, tests, backend, auth, database, operational workflows, independent security review, accessibility/performance testing, owner discovery and release evidence remain open.
