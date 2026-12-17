@@ -68,3 +68,7 @@ The Integrations Hub is a settings capability, not a separate product or a publi
 
 ### Contextual design rule
 Each capability has one canonical module, one source-of-truth record and clear role permissions. Dashboards may summarize or deep-link to the canonical workflow, but must not create parallel versions of the same task or data.
+
+## Brand and visual design system
+
+The brand identity and reusable visual system are governed by [Brand Identity & Visual Design System](BRAND-AND-DESIGN-SYSTEM.md). Logo exploration and owner approval happen in Phase 2; reusable tokens/components are implemented in Phase 4. Do not treat generated concepts or unapproved mockups as the final logo or production UI.
