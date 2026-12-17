@@ -19,6 +19,14 @@ This repository is the source of truth for product decisions and engineering evi
 6. [Roadmap](10-roadmap/PHASE-ROADMAP.md)
 7. [Risk register](00-governance/RISK-REGISTER.md)
 8. [Release gates](09-quality-assurance/RELEASE-GATES.md)
+9. [Backend engineering specification](03-architecture/BACKEND-ENGINEERING-SPECIFICATION.md)
+10. [Data model and API contracts](03-architecture/DATA-MODEL-AND-API-CONTRACTS.md)
+11. [Domain completeness matrix](05-business-domains/DOMAIN-COMPLETENESS-MATRIX.md)
+12. [Automation and reminder engine](05-business-domains/AUTOMATION-AND-REMINDER-ENGINE.md)
+13. [SEO and digital growth specification](04-experience-design/SEO-AND-DIGITAL-GROWTH-SPECIFICATION.md)
+14. [Production readiness and DevOps](12-operations/PRODUCTION-READINESS-AND-DEVOPS.md)
+15. [Requirements traceability and test matrix](09-quality-assurance/REQUIREMENTS-TRACEABILITY-AND-TEST-MATRIX.md)
+16. [Technical research addendum](02-research/RESEARCH-ADDENDUM-2026-12-18.md)
 
 ## Current project state
 - Product scope and operating principles: documented baseline.
