@@ -187,3 +187,40 @@ Added:
 **Security research note:** Next.js official support policy lists 16.x as Active LTS. The npm registry surfaced 16.5.3 at research time; security advisories were published on Dec 15, 2026, so dependency pinning must be followed by vulnerability review and patch monitoring. Sources: https://nextjs.org/support-policy ; https://github.com/vercel/next.js/security/advisories ; https://www.npmjs.com/package/next
 
 **Verdict:** NOT PRODUCTION READY. This is the first frontend foundation, not a completed Spa OS.
+
+
+## Follow-up correction — repository source and CI re-audit (2026-12-18)
+
+This section supersedes the earlier statements in this report that said there were zero application source/configuration files and no CI workflow. Those statements described an earlier repository snapshot and are no longer current.
+
+### Current observed repository state
+- The default-branch recursive tree now contains a Next.js App Router foundation: `app/page.tsx`, `app/layout.tsx`, `app/globals.css`, `package.json`, `tsconfig.json`, and `.github/workflows/ci.yml`.
+- `package.json` defines Next.js 16.5.3, React 19.2 and scripts for dev, build, start and typecheck.
+- The current UI is a branded admin shell with navigation and explicit demo/no-live-data states. Module navigation destinations remain placeholders; there are no real business workflows or live data.
+- No committed npm lockfile was present in the inspected default-branch tree.
+- The current CI workflow exists and runs npm install, typecheck and build. Its previous `setup-node cache: npm` configuration required a committed lockfile and failed before install.
+
+### Verified CI incident
+- Failed run: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50159479347
+- Commit: `4b6105df800a776d486cb00fad04074a26bc6193`
+- Job: `validate`
+- Failed step: `actions/setup-node@v4`
+- Exact cause from job log: npm cache setup could not find package-lock.json, npm-shrinkwrap.json or yarn.lock.
+- `npm install`, `npm run typecheck` and `npm run build` were skipped in that failed run. Therefore the screenshot's failure was not evidence of a TypeScript or application build error.
+
+### CI workflow correction and current verification state
+- Commit `28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978` removes npm caching until a lockfile is committed.
+- New run: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160091697
+- In the observed run, setup-node passed, npm install passed and typecheck passed; build was still running at the time of this addendum.
+- Do not call CI green until the build step and the complete job conclude successfully.
+- A committed package-lock.json and npm ci should be the next reproducibility improvement. Do not generate or hand-write a lockfile without running the package manager and committing its real output.
+
+### Updated verdict
+**Frontend foundation: present.**  
+**Typecheck: passed in CI run 23 (as observed before build completion).**  
+**Production build: pending at the time of this note.**  
+**Backend/database/real business workflows: not implemented or verified.**  
+**Authentication/RBAC/audit implementation: not implemented or verified.**  
+**External integrations: not connected or verified.**  
+**Production deployment: not evidenced.**  
+**Production readiness: NOT READY.**
