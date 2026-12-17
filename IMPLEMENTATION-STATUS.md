@@ -21,7 +21,16 @@
 - Production brand asset exports and verified business configuration.
 
 ## Verification
-No install, build, typecheck or browser test has been run in this GitHub-only file creation session. Do not mark the code as tested or verified. The next engineer must install dependencies, generate a lockfile, run typecheck/build, inspect responsive behaviour and add automated tests before extending the app.
+GitHub Actions run 23 (commit 28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978) completed successfully: npm install, npm run typecheck and npm run build all passed. CI failure cause was missing lockfile with npm caching enabled; cache was disabled as an interim fix. No committed package-lock.json exists yet. No browser/E2E, accessibility, security, responsive device or business workflow tests have been evidenced. A subsequent documentation-only commit is being revalidated in run 24.
 
 ## Important
 The dashboard contains no real spa records. Dashes and explicit empty states are intentional. Do not replace them with fabricated KPIs or sample bookings presented as live.
+
+
+## CI incident and correction — 2026-12-18
+- User received a GitHub Actions failure email for run 18, commit `4b6105df800a776d486cb00fad04074a26bc6193`.
+- Root cause: `actions/setup-node@v4` had `cache: npm`, but no committed `package-lock.json`, `npm-shrinkwrap.json` or `yarn.lock` existed.
+- The failure occurred during setup-node cache dependency-file discovery. npm install, typecheck and build were skipped in that failed run.
+- Workflow corrected in commit `28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978`: npm cache disabled until a real lockfile is generated and committed.
+- Run 23 passed completely, including production build: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160091697
+- Remaining improvement: generate a genuine package-lock.json with npm, commit it, then switch CI from npm install to npm ci and re-enable npm cache.
