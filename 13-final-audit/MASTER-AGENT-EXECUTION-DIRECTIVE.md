@@ -637,3 +637,49 @@ Implementation order for this expanded scope:
 9. Add AI execution only after the underlying workflows, authorization and approval gates pass tests.
 
 The assistant must not flood the owner with unprioritized ideas. Use configurable cadence and severity, group low-priority insights into weekly reviews, and send immediate alerts only for urgent operational/security/financial exceptions. Every recommendation must show evidence, why it matters, estimated effort, risk, owner decision required and a measurable experiment. Never claim an external post/message/review request was sent unless provider evidence confirms it.
+
+
+## 19. Deep domain decomposition — lead lifecycle, telephony, follow-up and website analytics
+
+Before implementing additional AI autonomy, read these binding specifications:
+- `05-business-domains/LEAD-TO-CUSTOMER-LIFECYCLE.md`
+- `04-experience-design/WEBSITE-ANALYTICS-AND-CONVERSION-INTELLIGENCE.md`
+- `06-ai-copilot/AI-BRAIN-GOVERNANCE-AND-VERIFICATION.md`
+
+### Required lead and call workflows
+- Every inbound call, missed call, web enquiry, WhatsApp/Instagram conversation, walk-in and campaign lead must enter a canonical lead intake pipeline with source attribution, dedupe, owner, status and next action.
+- Missed call must create a callback task and SLA escalation; do not automatically send a marketing message merely because a call was missed.
+- Every lead needs a pipeline stage, assigned owner, last contact, next follow-up, due date, outcome and lost reason.
+- Follow-up queues must re-check customer/lead state, consent, opt-out, quiet hours, frequency caps and suppression immediately before dispatch.
+- Reconnect offers must come only from an owner-approved, time-bounded Offer Catalogue. AI may draft, never invent price/discount/expiry/scarcity.
+- Customer lifecycle continues through booking, attendance, payment, feedback, complaint resolution, review, rebooking and retention.
+- Telephony integration is provider-adapter based. Use sandbox/test numbers first; verify signed webhooks, provider call IDs, call dispositions, missed-call events, delivery and failure recovery. Recording/transcription off until privacy/legal approval, notice, retention and access controls are verified.
+- All channel permissions are purpose- and channel-specific. Missed call, previous purchase or public phone number is not marketing consent.
+
+### Website analytics must become an OS domain
+- Create an Analytics section in the admin panel with acquisition, website behaviour, conversion funnel, Search Console, campaign attribution, technical health and tracking-quality views.
+- Instrument a consent-aware event dictionary. Distinguish click intent, accepted lead, committed booking, attended visit and provider-confirmed payment.
+- Join website campaign attribution to CRM lead and eventual booking using first-party identifiers and permitted UTMs/click IDs.
+- Google Analytics is not the source of truth for appointments, payments or revenue. Canonical OS records and provider-confirmed settlements remain authoritative.
+- No PII or sensitive appointment/service notes in analytics payloads. Consent policy controls non-essential tags. Show not-connected/insufficient-data states honestly.
+- Website experiments and copy changes are draft/recommendation only until owner approval.
+
+### Required admin navigation addition
+Add `Analytics & Attribution` under the Growth/Insights area, with role-aware access. Lead pipeline, calls and follow-up queue live in CRM/Reception; automations remain embedded in context with centralized admin reliability controls.
+
+### Implementation sequence (dependency order)
+1. Canonical customer identity, contact points, consent ledger, suppression and audit.
+2. Lead model, pipeline state machine, lead activities and manual intake.
+3. Website forms, event dictionary, UTM/click attribution.
+4. Follow-up tasks, reminders, SLA, dedupe and dispatch gates (in-app first).
+5. Telephony adapter, inbound/missed-call webhooks, callback tasks and call disposition.
+6. Booking conversion linking and customer lifecycle.
+7. Feedback/review and complaint workflows.
+8. Approved offer catalogue and re-engagement.
+9. Omnichannel inbox with human handoff.
+10. GA4/GTM/Search Console staging setup and OS-native analytics.
+11. Official WhatsApp/Meta adapters after account eligibility, consent, permissions, policy and live tests.
+12. AI read-only analysis → drafts → gated execution, with adversarial evaluation at every stage.
+
+### Release blockers
+No production outbound campaign until consent ledger, opt-out propagation, quiet hours, frequency cap, provider delivery reconciliation, complaint handling, audit log and kill switch pass. No public analytics dashboard until event QA, PII inspection, consent checks and source reconciliation pass.
