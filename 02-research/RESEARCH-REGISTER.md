@@ -17,3 +17,17 @@ Research is not a blanket approval to implement. Each item must be rechecked aga
 
 ## Research hygiene
 For each new claim record: question, source, publisher, URL, accessed date, relevant excerpt/summary, confidence, scope, implementation implication, limitations and reviewer. Prefer primary sources (official docs, government gazettes, provider pricing) over blogs. Never infer API access from documentation alone.
+
+
+## 2026-12-18 engineering ecosystem research addendum
+
+Initial repository shortlist and intended evaluation are documented in `13-final-audit/ENGINEERING-ECOSYSTEM-AND-QUALITY-PLAN.md`. Current primary-source checks for selected tools:
+- Ponytail: https://github.com/DietrichGebert/ponytail — AI coding-agent skill/rules emphasizing minimal changes/YAGNI; MIT licence shown by repository.
+- Strix: https://github.com/usestrix/strix — agentic dynamic penetration testing with exploit validation; authorized owned/staging targets only. Repository/docs must be checked for current licence and operating requirements before adoption.
+- ReviewBench: https://github.com/review-bench/ReviewBench — reproducible benchmark with human-reviewed ground-truth findings; use for reviewer calibration, not project certification.
+- ComfyUI: https://github.com/Comfy-Org/ComfyUI — node-based image workflow tool; verify current repository owner, licence, model and custom-node licences before commercial use.
+- Playwright: https://github.com/microsoft/playwright — browser automation/E2E testing.
+- OWASP ZAP: https://github.com/zaproxy/zaproxy — web application DAST.
+- OpenSSF Scorecard: https://github.com/ossf/scorecard — supply-chain security posture signals.
+
+Accessed/rechecked 2026-12-18. This is a shortlist, not an adoption approval. Agent must recheck releases, maintenance, licence, advisories, compatibility and commercial constraints at implementation time. GitHub stars are not a quality benchmark. Add official source and exact version to the research record before pinning a dependency.
