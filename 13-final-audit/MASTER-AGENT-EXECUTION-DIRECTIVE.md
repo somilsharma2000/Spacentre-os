@@ -440,3 +440,14 @@ A phase is complete only when:
 - Owner approval exists where business decisions or external actions are involved.
 
 The whole Spa OS is launch-ready only after all required phases, security/privacy reviews, backup/restore, staff UAT, owner sign-off and production monitoring are verified. Until then, label it NOT PRODUCTION READY.
+
+
+## 14. Owner signboard evidence — location is no longer blank
+
+Owner has now supplied a signboard photograph. Readable transcription:
+- Business: Black Scissor Spa.
+- Address: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India.
+- Lower white signboard contact line: 0141-2236455; 9664332173.
+- Upper yellow signboard numbers 7340102305 and 9137771777 belong to a separate signboard section and must not be attributed to the spa without proof.
+
+Update location status to **OWNER-SOURCED / MAP NOT YET VERIFIED**, not fully verified. Research exact geocoding/map pin and nearby competitors; record provider, match confidence and competing address matches. Obtain owner confirmation of postal code, entrance, parking, current phone ownership and hours before public launch. Do not publish uncertain contact or directions as verified.
