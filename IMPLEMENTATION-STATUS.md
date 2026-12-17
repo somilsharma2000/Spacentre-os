@@ -21,7 +21,15 @@
 - Production brand asset exports and verified business configuration.
 
 ## Verification
-GitHub Actions run 23 (commit 28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978) completed successfully: npm install, npm run typecheck and npm run build all passed. CI failure cause was missing lockfile with npm caching enabled; cache was disabled as an interim fix. No committed package-lock.json exists yet. No browser/E2E, accessibility, security, responsive device or business workflow tests have been evidenced. A subsequent documentation-only commit is being revalidated in run 24.
+GitHub Actions run 23 (commit 28dc4cc2f34db21ec5cf4ade6fcf19f6af0d1978) completed successfully: npm install, npm run typecheck and npm run build all passed. CI failure cause was missing lockfile with npm caching enabled; cache was disabled as an interim fix. No committed package-lock.json exists yet. No browser/E2E, accessibility, security, responsive device or business workflow tests have been evidenced. Runs 24 and 25 also completed successfully with install, typecheck and build.
+
+## New pre-agent planning deliverables
+- FINAL-PRE-MUSE-GATES.md: readiness checklist and dependency-safe build order.
+- STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md: capability-based staffing, hiring order and measurable targets.
+- AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md: retrieval, knowledge, tools, prompt-injection, evals, cost and human approval design.
+- Research register expanded with primary sources for Next.js, npm, OWASP, WCAG, Core Web Vitals, NIST AI RMF and idempotency.
+
+These are specifications and planning artefacts, not implemented product features. The latest runs 23–25 passed install, typecheck and production build; browser, security, performance, accessibility and business workflow testing remain unverified.
 
 ## Important
 The dashboard contains no real spa records. Dashes and explicit empty states are intentional. Do not replace them with fabricated KPIs or sample bookings presented as live.
