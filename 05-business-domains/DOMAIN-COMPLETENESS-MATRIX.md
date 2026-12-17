@@ -72,3 +72,18 @@ A capability has one canonical home and may surface contextually in other screen
 | Instagram/social engagement | Growth / Inbox | Calendar, creative drafts, approved publishing, comment/DM triage where API supports it | Official Meta permissions, app review and human approval |
 | Omnichannel inbox | CRM / Inbox | Unified enquiries, identity matching, assignment, SLA and handoff | No unsafe identity merge; channel consent and data minimization |
 | Business reports and exports | Analytics / AI Copilot | Source-linked reports with definitions, periods and drill-down | RBAC, freshness, privacy masking and verified calculations |
+
+
+## Lead lifecycle, call handling and website intelligence coverage
+
+| Capability | Canonical domain | Required outcomes | Non-negotiable controls |
+|---|---|---|---|
+| Inbound/missed calls | Reception / CRM | Call log, lead match, callback queue, SLA and disposition | Provider event verification; no implied marketing consent |
+| Lead pipeline | CRM / Sales | New → contacted → qualified → booked/lost with owner and next action | Dedupe, required loss reasons, audit and role scope |
+| Follow-up management | CRM / Automation | Due queue, attempts, outcome, reminders and escalation | Consent check at dispatch, quiet hours, caps, cancellation of stale tasks |
+| Offers/reconnect | Growth / CRM | Approved offers to eligible customer segments | Owner-approved terms, margin/spend checks, marketing consent |
+| Customer lifecycle | CRM / Booking | Lead to visit, payment, feedback, complaint, repeat booking | Canonical identity, source of truth, privacy minimization |
+| Telephony integration | Integrations / Reception | Inbound events, missed call, callback, transfer, provider status | Sandbox first, signed webhooks, recording notice and retention review |
+| Website analytics | Growth / Analytics | Page engagement, funnel, landing pages, technical health | Consent-aware tags, no PII, server-confirmed conversion events |
+| Campaign attribution | Analytics / CRM / Finance | UTM/click ID to qualified lead, booking and actual collections | Distinguish platform modelled metrics from canonical OS facts |
+| Improvement intelligence | AI Copilot | Leak detection, recommendations, experiments and outcomes | Evidence, confidence, effort/risk and owner approval |
