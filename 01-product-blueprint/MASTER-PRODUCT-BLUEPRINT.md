@@ -95,3 +95,14 @@ These are product requirements to specify and validate, not claims of implementa
 ## 11. Brand and interface quality
 
 The product's brand identity and UI/UX must be designed from the foundation, not improvised screen by screen. Logo direction, brand palette, typography, visual language, component rules and responsive prototypes are specified in `04-experience-design/BRAND-AND-DESIGN-SYSTEM.md`. Owner approval is required before final identity assets are treated as approved. The spa's customer-facing brand and internal admin interface should share a coherent identity while optimizing for different user tasks.
+
+
+## 12. Owner-provided business identity source
+
+A signboard photograph supplied by the owner contains the following readable address transcription:
+
+**Black Scissor Spa:** 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India.
+
+The lower white signboard line also displays **0141-2236455** and **9664332173**. The numbers **7340102305** and **9137771777** appear on a separate upper yellow sign and must not be attributed to Black Scissor Spa without evidence.
+
+**Verification state:** Owner-provided image transcription; exact map pin, postal code, entrance, operating hours, phone ownership and current validity still require confirmation. Public website/local SEO must not imply map verification. Keep source image reference and owner confirmation in the business evidence register when available.
