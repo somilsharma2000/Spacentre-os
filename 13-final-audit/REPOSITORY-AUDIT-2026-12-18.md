@@ -224,3 +224,36 @@ This section supersedes the earlier statements in this report that said there we
 **External integrations: not connected or verified.**  
 **Production deployment: not evidenced.**  
 **Production readiness: NOT READY.**
+
+
+## Final pre-agent audit addendum — 2026-12-18
+
+### Current CI status
+- Runs 23, 24 and 25 all completed successfully. Run 25: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160213276
+- The successful checks were dependency installation, TypeScript typecheck and Next.js production build.
+- No committed package-lock.json was found; CI currently uses npm install without npm cache as an interim workaround. Reproducible npm ci remains open.
+
+### New consolidated planning artefacts
+- FINAL-PRE-MUSE-GATES.md — evidence-based readiness gates and build sequence.
+- STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md — capability allocations, hiring sequence, scorecard and proposed measurable targets.
+- AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md — knowledge registry, retrieval, tools, prompt-injection defence, evaluation suite, fallback, observability and cost governance.
+- Research register expanded with primary references for Next.js, npm, OWASP, WCAG, Core Web Vitals, NIST AI RMF and queue/idempotency.
+
+### Location evidence discrepancy
+Repository documents contain an address/phone transcription attributed to a signboard image. The image itself is not available in the current accessible working context for independent reinspection, and the owner has not reconfirmed the transcription in this session. Therefore treat exact address, phone ownership, map pin and local SEO target as unconfirmed pending owner confirmation. This is a documentation consistency issue to resolve; do not publish the historical transcription as verified.
+
+### Updated readiness decision
+- Bounded implementation handoff: suitable for a narrow repository/CI reproducibility task with explicit acceptance criteria.
+- Unrestricted full-product implementation: not ready.
+- Production release: not ready.
+- Personnel hiring/budget: planning only, no personnel or quotes confirmed.
+- AI: specification only, no runtime/evaluation suite verified.
+- Performance/security/accessibility/E2E: not run or not evidenced.
+
+### Remaining highest-priority blockers
+1. Real lockfile + npm ci.
+2. Resolve location evidence and complete owner discovery.
+3. Lock MVP and technical hosting/database/API decisions.
+4. Complete auth/RBAC/audit, ERD/OpenAPI and concurrency-safe booking design.
+5. Implement core vertical slice and tests.
+6. Independent AppSec/CA review before sensitive workflows and launch.
