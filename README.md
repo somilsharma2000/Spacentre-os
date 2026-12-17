@@ -71,3 +71,4 @@ The repository is currently public. Keep credentials, tokens, personal data, cus
 - [Creative, brand applications and UI visual system](04-experience-design/CREATIVE-AND-UI-VISUAL-SYSTEM.md)
 - [Master Brand DNA and AI prompt system](04-experience-design/MASTER-BRAND-DNA-AND-AI-PROMPTS.md)
 - [Engineering ecosystem, team skills and quality plan](13-final-audit/ENGINEERING-ECOSYSTEM-AND-QUALITY-PLAN.md)
+- [Master agent execution directive](13-final-audit/MASTER-AGENT-EXECUTION-DIRECTIVE.md)
