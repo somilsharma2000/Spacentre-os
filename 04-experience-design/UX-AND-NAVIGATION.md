@@ -72,3 +72,8 @@ Each capability has one canonical module, one source-of-truth record and clear r
 ## Brand and visual design system
 
 The brand identity and reusable visual system are governed by [Brand Identity & Visual Design System](BRAND-AND-DESIGN-SYSTEM.md). Logo exploration and owner approval happen in Phase 2; reusable tokens/components are implemented in Phase 4. Do not treat generated concepts or unapproved mockups as the final logo or production UI.
+
+
+## Expanded creative and UI visual system
+
+The complete logo application matrix, print/digital collateral, creative pillars, campaign formats, screen inventory, role-based layouts, responsive behaviour and design delivery sequence are specified in [Creative, Brand Applications & UI Visual System](CREATIVE-AND-UI-VISUAL-SYSTEM.md). Treat generated concept images as inspiration only; their sample data is not live business data.
