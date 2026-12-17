@@ -1,45 +1,290 @@
-# Phase Roadmap
+# Phase Roadmap — Black Scissor Spa OS
 
-Phases are gated; dates and effort are not estimated until business discovery, technical audit and budget are complete.
+**Status:** Planning baseline; owner approval, business discovery and technical review are still required.  
+**Rule:** A phase is complete only when its exit evidence exists. A document, mockup, code merge, passing unit test and production verification are different evidence levels. Dates and budgets are not committed until scope, inputs and estimates are validated.
 
-| Phase | Deliverable | Exit criteria |
-|---|---|---|
-| 0. Repository & project foundation | Governance, product blueprint, research register, role charters, decision/risk logs | Source of truth reviewed; owner confirms scope |
-| 1. Business discovery | Verified services, policies, staff, rooms, hours, taxes, providers | Owner-approved configuration workbook |
-| 2. Product specification | Screen map, journeys, department/domain matrix, SEO, automation/reminder policies, permissions, acceptance criteria | Traceability complete for MVP; owner approves workflows and policies |
-| 3. Architecture contracts | Logical/physical ERD, data dictionary, API/OpenAPI contracts, event/outbox catalogue, state machines, backend module boundaries, queue design, authorization matrix, threat model, deployment topology | Independent backend/security review; transaction and failure contracts signed off |
-| 4. Platform foundation | Auth, RBAC, audit, design system, CI/CD, environments | Security and foundation tests pass |
-| 5. Core operations | Catalog, customer, staff/resources, booking, front desk | Concurrency and E2E booking tests pass |
-| 6. Commercial core | POS, payments, refunds, ledger, packages, inventory | Reconciliation and finance tests pass |
-| 7. Digital presence & growth | Website/CMS, technical/local SEO, content operations, Search Console/analytics, CRM pipeline, campaigns, social content | Crawl/index/schema/mobile/conversion checks; attribution and approval workflows pass |
-| 8. Communications & automations | WhatsApp/email/SMS, durable scheduler/queue, reminders, inbox, automation builder, DLQ and replay | Consent, opt-out, timezone, duplicate prevention, retry, worker restart and webhook tests pass |
-| 9. AI Copilot | Orchestrator, tools, approvals, evaluations, kill switch | AI safety evaluation and owner acceptance |
-| 10. Production hardening | Monitoring, SLOs, tested backup restore, disaster recovery, security review, load/concurrency tests, SEO/analytics validation, pilot, runbooks | All release gates pass with evidence; no critical/high blocker |
-| 11. Handover | Admin guide, technical guide, known limitations, ownership | Owner can operate and recover system |
+## How to read this roadmap
 
-## Additional implementation workstreams
-- Backend architecture: complete module boundaries, ERD, OpenAPI, events, outbox, idempotency, authorization, observability and migration design before coding dependent modules.
-- Automation platform: build durable job execution, delivery tracking, retries, dead-letter handling and consent checks before enabling business reminders.
-- SEO/growth: ship technical SEO and conversion instrumentation with the public website foundation; content and local SEO depend on verified business facts and owner approval.
-- Department completeness: each domain must pass its Definition of Done in DOMAIN-COMPLETENESS-MATRIX.md before being called complete.
-- Production operations: staging parity, secrets, CI/CD, backups, restore drills, alerts and incident procedures are release prerequisites, not post-launch cleanup.
+- **What we do:** work performed in the phase.
+- **What we build:** tangible product or engineering outputs.
+- **Owner input:** information/decisions needed from the spa owner.
+- **Dependencies:** what must be true before work can safely proceed.
+- **Exit gate:** evidence required before calling the phase complete.
+- **Not included yet:** work intentionally deferred.
 
-## Priority rule
-Protect booking, payment, customer privacy and daily operations before advanced social automation or autonomous AI. No timeline commitment without evidence-based estimates.
+Business discovery means learning how this particular spa actually operates before configuring software. It is not a technical task for the owner. We will collect the information in short, plain-language sessions/checklists, use examples, mark unknowns as pending, and ask the owner to approve the final record. Never invent missing service prices, durations, staff skills, policies or tax rules.
 
-## Owner-efficiency and growth feature sequencing
+## Phase 0 — Repository and project foundation
 
-These capabilities are integrated into existing phases; they are not separate product launches or disconnected repositories.
+**Purpose:** Keep one reliable source of truth and prevent project drift.
 
-| Capability | Planned phase | Dependency / exit evidence |
-|---|---|---|
-| Owner Command Center and daily briefing | Core operations + commercial core | Verified metric definitions, freshness, role filtering and exception tests |
-| Customer retention workflows | Communications & automations | CRM identity, consent, visit history, opt-out and frequency-cap tests |
-| Smart room/staff allocation | Core operations | Confirmed service requirements, staff skills/shifts, room/equipment map and concurrency tests |
-| Social Media Studio | Digital presence & growth | Content rights, brand approval, provider capability review, OAuth scopes and per-channel sandbox evidence |
-| Inventory/purchase assistant | Commercial core, then enhancement | Stock ledger, service consumption, suppliers, reorder rules and purchase approvals |
-| Profit-leakage detection | Commercial core, then intelligence | Reconciled POS/ledger/stock data and explainable exception rules |
-| Customer self-service | Digital presence & growth | Secure identity, booking policy enforcement, payment and privacy tests |
-| Operations task orchestration | Core operations | Role/task model, room turnover and checklist acceptance tests |
+- Maintain the existing GitHub repository, governance, product blueprint, research, risk/decision registers, architecture notes and evidence standards.
+- Keep this as a single-business Spa OS; do not turn it into multi-tenant SaaS without a new approved decision.
+- Keep all project changes in this repository; no disconnected feature documents or duplicate mini-products.
+- Use honest statuses: Planned → Designed → Implemented → Tested → Verified → Released → Monitored.
+- Protect commercial information; repository visibility must be reviewed by the owner. Never commit secrets, customer PII or production exports.
 
-Do not build speculative autonomous AI or paid external publishing before deterministic workflows, owner policies and provider access are validated. Each capability must pass the five-value review in the Master Product Blueprint.
+**Owner input:** Confirm project scope and repository access/visibility.
+
+**Exit gate:** Owner confirms the source of truth, scope and decision process.
+
+**Not included:** Application implementation or claims of production readiness.
+
+## Phase 1 — Business discovery (understand the real spa)
+
+**Plain meaning:** We write down how the spa works today so the software matches reality. The owner is not expected to know technical terms.
+
+### Discovery checklist, collected in small batches
+1. Business identity: exact name, signboard address, map pin, phone, opening days/hours, official website and social links.
+2. Services: each service name, what it includes, duration, cleanup/buffer time, price, add-ons and whether it needs a particular room/equipment.
+3. People: staff names or internal identifiers, roles, services each person is trained/allowed to perform, shifts, breaks, leave and commission rules.
+4. Rooms/equipment: three owner-reported treatment rooms to be mapped by actual use, capacity, equipment and maintenance/cleaning time.
+5. Customer journey: enquiry channels, booking method, walk-ins, deposits, late arrivals, rescheduling, cancellations, no-shows and refunds.
+6. Money: payment methods, discounts, tips, packages, memberships, gift cards, receipts, expenses, cash closing and accountant-approved tax/invoice rules.
+7. Products and stock: products used per service, stock units, wastage, suppliers, reorder habits and purchase approval.
+8. Marketing and communication: social accounts, Google Business Profile, consent process, preferred language, message templates and review handling.
+9. Owner priorities: most time-consuming daily tasks, recurring mistakes, reports wanted, budget limits and launch priorities.
+
+### How we will do it
+- Ask short, grouped questions; do not overwhelm the owner with a long technical form.
+- Accept “don't know yet”; record it as Open / To verify, never fill it with guesses.
+- Use existing menus, bills, booking registers, shift sheets and stock lists as evidence where the owner chooses to provide them.
+- Create a plain-language configuration workbook and ask the owner to approve it.
+- Have a CA/legal professional review tax, invoice, employment and privacy obligations where needed.
+
+**Outputs:** Verified business profile, service catalogue, staff-skill/shift matrix, room/equipment map, operating policies, finance/inventory rules, channel inventory and owner-priority list.
+
+**Exit gate:** Owner-approved workbook; critical operational rules have no unresolved assumptions.
+
+**Not included:** Building features based on unconfirmed details; competitor/location conclusions before the exact business location is verified.
+
+## Phase 2 — Product, brand and experience specification
+
+**Purpose:** Decide exactly what users will see and how the product should behave before coding.
+
+### Product specification
+- Lock MVP versus later enhancements; define module boundaries and canonical data ownership.
+- Screen-by-screen requirements, user journeys, roles/permissions, empty/loading/error/partial-success states.
+- Acceptance criteria, reporting definitions, automation placement and integration boundaries.
+- Map every feature to an owner outcome and one canonical module.
+
+### Brand identity and visual design (must happen before production UI coding)
+- Explore multiple original Black Scissor Spa logo directions; owner selects/refines one before finalization.
+- Define logo lockups, icon/monogram, clear space, minimum sizes, monochrome and light/dark variants.
+- Define color palette with accessible contrast, typography, spacing, grid, borders, shadows, radii, icon style, imagery and motion.
+- Decide the product's visual personality: premium, calm, modern, clean, trustworthy and easy for non-technical staff.
+- Create reusable UI components: buttons, inputs, tables, cards, navigation, calendar, status, dialogs, notifications and charts.
+- Create key screen mockups/prototypes for Owner, Manager, Front Desk and Staff; validate tablet and mobile use.
+- Do not confuse spa customer-facing brand design with admin software usability: they should share identity, but admin UI must prioritize clarity and operational speed.
+
+**Owner input:** Approve business facts, logo direction, brand tone, key screens and MVP boundaries.
+
+**Outputs:** Approved product requirements, screen map, user flows, visual identity direction, design tokens, component inventory and clickable prototype.
+
+**Exit gate:** Owner approves the MVP and visual direction; accessibility and responsive design review passes.
+
+**Not included:** Production frontend coding or claiming a logo is final before owner selection.
+
+## Phase 3 — Technical architecture and contracts
+
+**Purpose:** Make the engineering plan safe and buildable.
+
+- Select and confirm frontend/backend/database/hosting stack after evaluating cost, team capability, reliability and operational burden.
+- Produce reviewed ERD, data dictionary, indexes, constraints and migration plan.
+- Define API/OpenAPI contracts, validation, error formats and authorization for each endpoint.
+- Define booking state machine, resource locking/concurrency and idempotency.
+- Define payment/ledger/refund model and reconciliation.
+- Define events, transactional outbox, durable queue, scheduler, retries, dead-letter queue and replay.
+- Define file upload/storage, audit events, retention and privacy boundaries.
+- Threat model, secret management, environment strategy, observability, backup/restore and deployment topology.
+
+**Outputs:** Reviewed technical design pack and implementation sequence.
+
+**Exit gate:** Backend/security review approves critical data, booking, payment, permission and recovery contracts.
+
+**Not included:** Real provider account connection; credentials are deferred to Phase 10.
+
+## Phase 4 — Platform foundation and design-system implementation
+
+**Purpose:** Build the reusable base once, not redesign every screen separately.
+
+- Initialize application repositories/packages and development/staging environments.
+- Implement the approved design tokens and component library from Phase 2.
+- Build responsive app shell, navigation, role-aware routes and global search/command entry where approved.
+- Authentication, session handling, password reset and secure account recovery.
+- Server-side RBAC, audit logging and administrative controls.
+- Database migrations, API conventions, error handling and structured logs.
+- CI checks, automated test harness, code quality/security scanning and deployment pipeline.
+- Seed only clearly labelled synthetic/demo data.
+
+**Outputs:** Working authenticated application shell, reusable design system and secure platform foundation.
+
+**Exit gate:** Auth/RBAC/audit tests pass; key screens meet design/accessibility review; staging deployment works.
+
+**Not included:** Full spa workflows or production integrations.
+
+## Phase 5 — Core spa operations
+
+**Purpose:** Make daily spa work usable without depending on AI or external platforms.
+
+- Service catalogue, duration, buffers, pricing versions and add-ons.
+- Customer records, consent and duplicate-safe CRM.
+- Staff profiles, skills, shifts, breaks, leave and availability.
+- Room/equipment setup, maintenance blocks and cleaning buffers.
+- Calendar, appointment creation, walk-ins, waitlist, reschedule and cancellation.
+- Availability validation and atomic booking/resource allocation.
+- Check-in, service status, checkout handoff and appointment history.
+- Operations tasks: opening/closing, room turnover, cleaning and equipment checks.
+- Role-specific views for Owner, Manager, Front Desk and Staff.
+
+**Outputs:** End-to-end booking-to-service workflow.
+
+**Exit gate:** Real-database concurrency tests prove no double-booking; role and end-to-end workflows pass.
+
+**Not included:** Advanced AI slot decisions; AI may later explain/recommend but deterministic rules decide availability.
+
+## Phase 6 — Commercial, finance and inventory core
+
+**Purpose:** Make every sale, payment and stock movement traceable.
+
+- POS cart, invoice, receipt, discounts and tips with permissions.
+- Cash/UPI/manual tender recording; gateway adapter can be prepared but account connection remains deferred.
+- Deposits, partial/split payments, refunds and reconciliation.
+- Immutable financial ledger and daily cash close.
+- Packages, memberships, entitlements, gift cards and loyalty rules.
+- Product catalogue, stock ledger, service consumption, wastage, returns and stock counts.
+- Suppliers, purchase orders, receiving and approval thresholds.
+- Expenses, commissions and verified revenue/profit reporting.
+- Profit-leakage alerts for unpaid balances, discount exceptions, stock variance and reconciliation gaps.
+
+**Outputs:** Auditable sales, payment, finance and inventory workflows.
+
+**Exit gate:** Reconciliation, idempotency, refund, ledger-invariant and stock tests pass; tax/invoice rules receive qualified review.
+
+**Not included:** Unapproved automatic purchases or silent financial adjustments.
+
+## Phase 7 — Website, customer experience and Growth Studio
+
+**Purpose:** Bring customers in and let them complete routine tasks without staff intervention.
+
+- Public website, service pages, enquiry forms and booking entry.
+- Customer self-service: booking, policy-bound reschedule/cancel, package balance, receipts and feedback.
+- CMS and content publishing workflow.
+- Technical SEO: metadata, canonical, sitemap, robots, structured data, mobile performance and accessibility.
+- Local SEO after business address/Google listing is verified.
+- Growth Studio: content calendar, campaign briefs, captions, creative briefs, asset library, approvals and scheduling preparation.
+- Campaign/source attribution and analytics.
+- Social platform publishing only after provider capability, account eligibility and approval are verified.
+
+**Outputs:** Website, customer portal and integrated marketing workflow.
+
+**Exit gate:** Security/privacy tests, crawl/index/schema checks, mobile booking tests, attribution and content approval tests pass.
+
+**Not included:** Guaranteed rankings, unapproved publishing or fake social analytics.
+
+## Phase 8 — Communications and embedded automation
+
+**Purpose:** Remove repetitive reminders and manual follow-up while preserving consent and control.
+
+- Shared durable automation engine with transactional outbox, queue, workers and scheduler.
+- Contextual configuration inside Bookings, CRM, Growth, Inventory, Operations and Finance.
+- Booking confirmation/reminder, cancellation/reschedule, lead SLA, waitlist, retention, package expiry, low stock, daily close and task reminders.
+- WhatsApp/email/SMS adapters and delivery receipts when provider connection is later approved.
+- Consent, opt-out, quiet hours, frequency caps, template versioning and send-time state checks.
+- Idempotency, retries, dead-letter queue, safe replay, alerting, pause and kill switch.
+- Owner-facing execution history and exception summaries; no separate automation mini-product.
+
+**Outputs:** Durable, observable automations integrated into the user's normal workflow.
+
+**Exit gate:** Duplicate, opt-out race, reschedule, provider timeout, worker restart, timezone, retry and DLQ replay tests pass.
+
+**Not included:** Arbitrary user-written code or uncontrolled auto-messaging.
+
+## Phase 9 — AI Copilot and business intelligence
+
+**Purpose:** Add intelligence only after source data and permissions are reliable.
+
+- Owner daily briefing and evidence-backed business questions.
+- CRM retention and lead-conversion suggestions.
+- Booking/capacity analysis and explanation.
+- Growth content/campaign/SEO research and drafts.
+- Inventory and procurement recommendations.
+- Finance variance and leakage explanations.
+- Report drafting and operational task preparation.
+- Typed tools, least privilege, approval gates, action previews, audit trail and evaluations.
+- Cost/latency budgets, rate limits, prompt-injection controls and global kill switch.
+
+**Outputs:** Controlled Copilot embedded in existing modules.
+
+**Exit gate:** Groundedness, privacy, permission, prompt-injection, duplicate-action and cost tests pass; owner approves allowed autonomy.
+
+**Not included:** Autonomous diagnosis, self-approval, unapproved refunds/discounts/publishing/purchases or AI dependency for core operations.
+
+## Phase 10 — Integrations and production hardening
+
+**Purpose:** Connect real accounts only when the product is ready and prove production reliability.
+
+### Integrations Hub
+- Location: Administration → Settings → Integrations; Super Admin-controlled.
+- Connect approved Instagram/Facebook, WhatsApp Business, Google Business Profile, payment, email/SMS and other selected providers.
+- Review scopes, data exchanged, provider fees/limits and account eligibility before authorization.
+- Secure OAuth callbacks, encrypted tokens, rotation, revocation, health checks, webhook verification and provider-specific failure handling.
+- Show Connected only after authorization, required scopes and live health check succeed.
+
+### Production hardening
+- Production/staging separation, secrets manager, least privilege and access review.
+- Monitoring, alerts, SLOs, logs and incident response.
+- Backup and tested restore, RPO/RTO approval and rollback.
+- Security review, dependency/secret scans, penetration testing as appropriate.
+- Load, performance, concurrency, accessibility and recovery tests.
+- SEO/analytics validation and controlled pilot.
+
+**Outputs:** Verified provider connections and release-candidate production system.
+
+**Exit gate:** All critical release gates pass with evidence; no unresolved critical/high defects; restore and rollback drills succeed.
+
+**Not included:** Connecting every possible provider just because it exists; only owner-approved, useful and supportable integrations.
+
+## Phase 11 — Pilot, handover and launch
+
+**Purpose:** Prove the real spa team can operate the system.
+
+- Train owner and staff by role with simple guides.
+- Import only cleaned, approved business data.
+- Pilot with controlled real bookings and payment records.
+- Reconcile old and new records; monitor staff friction and customer impact.
+- Fix launch blockers; document known limitations and support contacts.
+- Obtain owner acceptance for workflows, permissions, reports and recovery.
+- Launch with rollback plan and post-launch monitoring.
+
+**Outputs:** Owner-operated production Spa OS, training material, runbooks and support process.
+
+**Exit gate:** Owner signs acceptance, critical workflows operate reliably, staff can complete daily tasks and recovery procedures are understood.
+
+## Cross-phase design and quality rules
+
+- Brand/logo and visual language are selected in Phase 2; reusable design system is implemented in Phase 4.
+- Keep one canonical home for each capability. Automations are embedded in domain workflows, not a disconnected top-level product by default.
+- AI is cross-cutting and contextual; it is not a replacement for clear screens.
+- Integration credentials and actual account connections are deferred to Phase 10.
+- Core booking, front desk, POS and daily operations must work if AI or external providers fail.
+- Every feature must state its owner benefit, time saved, subscription/tool impact, usability impact, business outcome, feasibility, risk and evidence.
+- No invented ROI, provider capability, connected state, test result or launch claim.
+- No timeline estimate until discovery, architecture, implementation capacity and budget are known.
+
+## Suggested first delivery slice (MVP)
+
+Do not attempt all 12 phases as one giant launch. First usable release should prioritize:
+1. Secure login, roles and audit.
+2. Services, staff/skills/shifts and rooms/equipment.
+3. Customer CRM and booking/front desk.
+4. Check-in/service status and appointment history.
+5. POS/payment recording, receipts and daily close.
+6. Essential owner dashboard and operational reports.
+7. Essential transactional notifications through an approved provider or clearly supported manual fallback.
+
+Advanced social publishing, deep AI autonomy, forecasting and broad provider integrations should follow after core workflows are stable.
+
+## Current truth / starting point
+
+At the time this roadmap was expanded, the repository contained planning documents but no verified application implementation. Phase 0 documentation foundation exists; Phase 1 discovery is incomplete. Phases 1–11 are not complete. Confirm current status from repository evidence before reporting progress.
