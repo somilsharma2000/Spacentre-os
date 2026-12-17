@@ -22,11 +22,11 @@ Business discovery means learning how this particular spa actually operates befo
 - Keep this as a single-business Spa OS; do not turn it into multi-tenant SaaS without a new approved decision.
 - Keep all project changes in this repository; no disconnected feature documents or duplicate mini-products.
 - Use honest statuses: Planned → Designed → Implemented → Tested → Verified → Released → Monitored.
-- Protect commercial information; repository visibility must be reviewed by the owner. Never commit secrets, customer PII or production exports.
+- Repository visibility is PUBLIC by explicit owner choice (2026-12-18); do not change it without separate explicit instruction. Treat contents as exposed. Never commit secrets, customer PII or production exports.
 
-**Owner input:** Confirm project scope and repository access/visibility.
+**Owner input:** Scope and repository source of truth are confirmed; PUBLIC visibility is owner-approved. No further visibility decision is pending.
 
-**Exit gate:** Owner confirms the source of truth, scope and decision process.
+**Exit gate:** Source of truth, single-business scope and decision process are recorded; visibility decision is recorded as PUBLIC.
 
 **Not included:** Application implementation or claims of production readiness.
 
@@ -346,3 +346,8 @@ See `13-final-audit/REPOSITORY-AUDIT-2026-12-18.md` for the latest source-tree i
 - Repository visibility is **PUBLIC by owner choice**. Do not change it unless the owner separately and explicitly instructs a visibility change. Keep credentials, secrets, customer data and production exports out of the repository.
 - Use the existing signboard transcription as the working business address. Next location tasks: verify map pin and postal code; confirm the two transcribed spa phone numbers belong to the business; confirm entrance/parking directions and opening hours. Do not publish unverified details.
 - Continue core software work independently of those remaining location checks: lockfile/CI reproducibility, auth/RBAC/audit foundation, database schema/migrations and the first booking vertical slice.
+
+
+## Decision alignment — 2026-12-18
+- GitHub visibility: PUBLIC by owner decision; no change without separate explicit instruction.
+- Address: use existing signboard transcription as working source. Do not ask owner to reconfirm the same transcription. Verify map pin, postal code, phone ownership, entrance/parking and opening hours before public-facing use.
