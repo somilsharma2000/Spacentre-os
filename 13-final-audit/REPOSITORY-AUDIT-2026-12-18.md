@@ -165,3 +165,25 @@ The execution directive explicitly instructs the next coding agent to inspect th
 **Implementation status remains unchanged:** This update is a documentation/governance handoff. It does not implement the website, frontend, backend, database, CI, integrations or deployment. These require executable code and environment-level work. No tests were run for application functionality because no application source/build was available in the inspected repo at the prior audit. The next agent must re-inspect current default branch before relying on this finding.
 
 **Verdict: NOT PRODUCTION READY.** The documentation handoff is updated; actual software implementation and verification remain open.
+
+
+## 2026-12-18 follow-up — location, personas and first source-code foundation
+
+Owner supplied a signboard photograph. The readable business address is recorded in the master blueprint and decision register as **2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India**. Lower spa signboard contact line reads 0141-2236455 and 9664332173. Adjacent upper yellow-board numbers are deliberately not attributed to the spa. Exact map pin, postal code, contact ownership, entrance and hours remain unverified.
+
+Added:
+- `13-final-audit/PERSONA-BASED-ACCEPTANCE-MODEL.md` — Muse, owner, manager, staff, customer and agency/handover personas with failure modes and acceptance criteria.
+- `02-research/LOCAL-MARKET-AND-COMPETITOR-RESEARCH-VIDYADHAR-NAGAR.md` — initial local competitor scan and benchmark implications.
+- `app/page.tsx`, `app/layout.tsx`, `app/globals.css`, `package.json`, `tsconfig.json`, `next-env.d.ts` — first Next.js admin shell.
+- `.github/workflows/ci.yml` — initial typecheck/build workflow.
+- `IMPLEMENTATION-STATUS.md` — explicit implementation boundary and unrun verification.
+
+**What is implemented:** responsive admin shell, navigation, search, overview layout, honest no-live-data states and module placeholders.
+
+**What is not implemented:** auth/RBAC, database, API, real bookings, CRM, staff/room workflows, POS, finance, inventory, AI, integrations, E2E tests, staging, monitoring, backups or production deployment.
+
+**Verification:** GitHub source files and CI workflow were committed. Dependency installation, lockfile generation, typecheck, build, browser rendering, accessibility and automated tests have NOT been run in this session. Therefore the shell is **IMPLEMENTED IN SOURCE / NOT YET TESTED**. CI will attempt typecheck/build when GitHub Actions runs; do not report success until a real run completes.
+
+**Security research note:** Next.js official support policy lists 16.x as Active LTS. The npm registry surfaced 16.5.3 at research time; security advisories were published on Dec 15, 2026, so dependency pinning must be followed by vulnerability review and patch monitoring. Sources: https://nextjs.org/support-policy ; https://github.com/vercel/next.js/security/advisories ; https://www.npmjs.com/package/next
+
+**Verdict:** NOT PRODUCTION READY. This is the first frontend foundation, not a completed Spa OS.
