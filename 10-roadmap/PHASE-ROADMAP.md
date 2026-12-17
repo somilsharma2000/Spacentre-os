@@ -297,3 +297,10 @@ The binding step-by-step instructions for the coding/research agent are in `13-f
 **Location gate:** The exact Black Scissor Spa physical address is still not accessible from the referenced earlier signboard/banner image. It must remain `UNVERIFIED — OWNER SOURCE REQUIRED`. Do not use the owner's personal city as business location and do not publish local SEO/location claims until the owner-approved source is available.
 
 **Implementation rule:** This roadmap is not a claim that frontend/backend have been built. The agent must inspect the current tree, create executable source where absent, and complete vertical slices with tests and staging evidence. More documentation alone cannot close an implementation phase.
+
+
+## Location discovery update — owner signboard supplied
+
+The signboard image now provides an owner-sourced address transcription: **2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India.** The displayed spa contact line reads 0141-2236455 and 9664332173. Adjacent upper-board numbers 7340102305 and 9137771777 are not attributed to the spa.
+
+This advances the business location from unknown to **OWNER-SOURCED / MAP NOT YET VERIFIED**. Next verify exact map pin, postal code, entrance/parking directions, contact ownership and opening hours with owner-approved evidence before public launch. Local competitor research may proceed at area level but must distinguish map listings from confirmed direct competitors.
