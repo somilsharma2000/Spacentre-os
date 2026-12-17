@@ -33,9 +33,9 @@ This repository is the source of truth for product decisions and engineering evi
 - External research: initial source-backed baseline; several account-, location- and provider-specific checks remain open.
 - Business discovery: incomplete. Services, prices, duration, rooms, staff, policies and hours must be confirmed by the owner.
 - Architecture: proposed; executable backend architecture and runtime verification remain pending.
-- Application code: initial Next.js admin shell exists; build and browser verification not yet evidenced. Backend, database and real workflows remain unimplemented.
+- Application code: initial Next.js admin shell exists; GitHub Actions install, typecheck and production build passed through run 37. Browser/E2E verification is not evidenced. Backend, database and real workflows remain unimplemented.
 - Integrations: not connected.
-- Production readiness: **not ready / not assessed**.
+- Production readiness: **NOT READY**.
 
 ## Repository map
 - `00-governance/` project rules, decisions, risks and evidence standards
@@ -57,7 +57,7 @@ This repository is the source of truth for product decisions and engineering evi
 Read the constitution before changing scope or architecture. Every material change must update the relevant specification, decision log, risk register and tests. Use pull requests for implementation; require independent review for security, finance, booking integrity and AI actions.
 
 ## Important
-The repository is currently public. Keep credentials, tokens, personal data, customer records, exports and production logs out of Git. Use GitHub Secrets / a secrets manager for credentials and synthetic data for tests.
+The repository is currently public. Treat all product and commercial specifications as exposed. Owner must decide whether to make it private. Keep credentials, tokens, personal data, customer records, exports and production logs out of Git. Use GitHub Secrets / a secrets manager for credentials and synthetic data for tests.
 
 ## Product improvement and navigation rules
 
