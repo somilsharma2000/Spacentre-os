@@ -3,7 +3,7 @@
 **Project codename:** Spacentre OS  
 **Business:** Black Scissor Spa  
 **Repository:** https://github.com/somilsharma2000/Spacentre-os  
-**Status:** Discovery & product-definition foundation — not production software.
+**Status:** Documentation plus initial frontend foundation; not production-ready.
 
 A single-business, spa-specific Business Operating System intended to connect customer acquisition, enquiries, bookings, front desk, service delivery, customer relationships, payments, finance, inventory, workforce, reputation, marketing and controlled AI assistance.
 
@@ -32,8 +32,8 @@ This repository is the source of truth for product decisions and engineering evi
 - Product scope and operating principles: documented baseline.
 - External research: initial source-backed baseline; several account-, location- and provider-specific checks remain open.
 - Business discovery: incomplete. Services, prices, duration, rooms, staff, policies and hours must be confirmed by the owner.
-- Architecture: proposed, not implemented.
-- Application code: not yet started in this repository.
+- Architecture: proposed; executable backend architecture and runtime verification remain pending.
+- Application code: initial Next.js admin shell exists; build and browser verification not yet evidenced. Backend, database and real workflows remain unimplemented.
 - Integrations: not connected.
 - Production readiness: **not ready / not assessed**.
 
