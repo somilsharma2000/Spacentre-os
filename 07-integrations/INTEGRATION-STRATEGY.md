@@ -24,3 +24,14 @@ Show per-channel outcomes (published, failed, pending, unsupported, approval-req
 
 ## Owner setup
 Actual account connections and API keys are owner-controlled later through the Integrations Hub. Use environment variable templates with placeholders only; never commit credentials.
+
+## Placement and delivery timing
+
+The Integrations Hub lives under **Administration > Settings > Integrations** and is visible to Super Admin (and only explicitly authorized administrators). It is not a separate product or a separate public navigation destination.
+
+Build internal adapter contracts and provider capability boundaries as part of architecture, but defer owner credential entry, OAuth authorization and production account connections until the final integration phase. During earlier phases:
+- Display provider as Planned / Not connected, never Connected.
+- Do not request or store real credentials prematurely.
+- Keep core booking, POS, customer records and operations usable without external providers.
+- Show required permissions, data exchanged, expected cost/limits and disconnect/revocation behavior before connection.
+- Mark a provider Connected only after OAuth/scopes, callback validation and live health check succeed.
