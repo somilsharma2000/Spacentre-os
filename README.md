@@ -1,0 +1,52 @@
+# Black Scissor Spa OS
+
+**Project codename:** Spacentre OS  
+**Business:** Black Scissor Spa  
+**Repository:** https://github.com/somilsharma2000/Spacentre-os  
+**Status:** Discovery & product-definition foundation — not production software.
+
+A single-business, spa-specific Business Operating System intended to connect customer acquisition, enquiries, bookings, front desk, service delivery, customer relationships, payments, finance, inventory, workforce, reputation, marketing and controlled AI assistance.
+
+## Non-negotiable truth
+This repository is the source of truth for product decisions and engineering evidence. A documented design is not an implementation. A code change is not tested. A passing test is not production verification. No feature may be marked live without evidence.
+
+## Start here
+1. [Project constitution](00-governance/PROJECT-CONSTITUTION.md)
+2. [Master product blueprint](01-product-blueprint/MASTER-PRODUCT-BLUEPRINT.md)
+3. [Decision register](00-governance/DECISION-REGISTER.md)
+4. [Research register](02-research/RESEARCH-REGISTER.md)
+5. [Architecture baseline](03-architecture/ARCHITECTURE-BASELINE.md)
+6. [Roadmap](10-roadmap/PHASE-ROADMAP.md)
+7. [Risk register](00-governance/RISK-REGISTER.md)
+8. [Release gates](09-quality-assurance/RELEASE-GATES.md)
+
+## Current project state
+- Product scope and operating principles: documented baseline.
+- External research: initial source-backed baseline; several account-, location- and provider-specific checks remain open.
+- Business discovery: incomplete. Services, prices, duration, rooms, staff, policies and hours must be confirmed by the owner.
+- Architecture: proposed, not implemented.
+- Application code: not yet started in this repository.
+- Integrations: not connected.
+- Production readiness: **not ready / not assessed**.
+
+## Repository map
+- `00-governance/` project rules, decisions, risks and evidence standards
+- `01-product-blueprint/` product vision, journeys, domains and requirements
+- `02-research/` market, competitors, benchmarks, pricing and source register
+- `03-architecture/` system design, data, APIs, events and booking integrity
+- `04-experience-design/` navigation, roles, UX and accessibility
+- `05-business-domains/` operational domain specifications
+- `06-ai-copilot/` AI architecture, personas, tools, autonomy and evaluations
+- `07-integrations/` integration capability and adapter contracts
+- `08-security-compliance/` privacy, security and India compliance
+- `09-quality-assurance/` test strategy, acceptance and release gates
+- `10-roadmap/` phases, dependencies and delivery status
+- `11-team/` engineering role charters and review responsibilities
+- `12-operations/` deployment, observability, backup and incident response
+- `13-final-audit/` independent audit records and handover checklist
+
+## How to contribute
+Read the constitution before changing scope or architecture. Every material change must update the relevant specification, decision log, risk register and tests. Use pull requests for implementation; require independent review for security, finance, booking integrity and AI actions.
+
+## Important
+The repository is currently public. Keep credentials, tokens, personal data, customer records, exports and production logs out of Git. Use GitHub Secrets / a secrets manager for credentials and synthetic data for tests.
