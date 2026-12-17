@@ -68,3 +68,26 @@ Growth automation, social publishing, advanced loyalty, voice receptionist, fore
 
 ## 9. Not yet known
 Actual service catalogue, pricing, business location, room/staff count, policies, operating hours, tax treatment, payment provider, social accounts, monthly budget, traffic and launch date. These are blockers for final scope, estimates and acceptance.
+
+## 10. Owner-efficiency and product innovation layer
+
+The OS must reduce owner effort, not merely digitize paper processes. New ideas are evaluated as capabilities inside the existing product domains; they must not create disconnected mini-products or duplicate navigation.
+
+### Five product-value lenses
+1. **Time saved:** remove repeated entry, chasing, reconciliation and manual handoffs.
+2. **Subscription and tool consolidation:** provide useful in-OS workflows where commercially and technically viable; do not promise that every external subscription can be eliminated.
+3. **Ease of use:** role-specific, low-training workflows with sensible defaults and bulk/contextual actions.
+4. **Business impact:** measurable effect on conversion, repeat visits, utilization, leakage, cost or customer experience.
+5. **Feasibility and trust:** legal/provider capability, cost, privacy, reliability, human approval and support burden must be assessed before commitment.
+
+### Integrated capability upgrades
+- **Owner Command Center:** daily briefing, exceptions, pending approvals, revenue/occupancy indicators, follow-ups and prioritized recommended actions.
+- **Customer retention:** consent-aware segments, rebooking suggestions, package/membership expiry, birthday/occasion workflows where data is voluntarily supplied, and suppression controls.
+- **Smart resource allocation:** recommend staff/room/equipment slots using service requirements, skills, shifts, buffers and live availability; booking integrity remains deterministic.
+- **Growth Studio:** social content calendar, campaign briefs, captions, creative requests, approval, scheduling and per-channel analytics within Growth. Publishing depends on approved provider access.
+- **Inventory and procurement assistant:** consumption visibility, low-stock prediction, supplier/PO drafts and approval thresholds; no unapproved purchases.
+- **Profit-leakage controls:** flag unpaid balances, unusual discounts, reconciliation differences, stock variances and commission exceptions using traceable rules.
+- **Customer self-service:** booking, reschedule/cancel within policy, package balance, receipts and feedback, with identity and authorization controls.
+- **Operations task orchestration:** opening/closing, room turnover, cleaning, equipment checks and staff task completion embedded in Operations.
+
+These are product requirements to specify and validate, not claims of implementation. Prioritize core booking, checkout, privacy and daily operations before advanced recommendations or autonomous execution.
