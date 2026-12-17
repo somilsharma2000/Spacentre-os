@@ -23,3 +23,19 @@ These are role/persona specifications for a virtual/hybrid delivery team. They d
 
 ## Review independence
 The author of a high-risk change cannot be its only approver. Security, payment, booking integrity, privacy and AI execution require an independent review pass. The business owner approves business policies and launch.
+
+
+## Expanded delivery capabilities and staffing guidance
+
+The roles above are capability owners, not claims of hired staff. The required delivery capability set is:
+- Product/business analyst and spa operations SME for discovery and acceptance criteria.
+- Product UX designer and brand/creative designer for prototypes, vector identity, campaigns and print.
+- Senior frontend engineer, backend engineer and database engineer for production application/data integrity.
+- QA automation engineer for independent unit/integration/E2E, accessibility, visual and regression evidence.
+- AppSec/pentest specialist and privacy/legal reviewer for independent high-risk review.
+- DevOps/SRE for CI/CD, observability, secrets, backup/restore and rollback.
+- Growth/SEO specialist for website acquisition and campaign measurement.
+- Finance/CA reviewer for tax, invoice, ledger and reconciliation policy.
+- AI engineer only after core deterministic workflows and permissions are stable.
+
+Small initial team may combine compatible roles, but author must not be sole approver for security, finance, booking integrity, privacy or AI action changes. See `13-final-audit/ENGINEERING-ECOSYSTEM-AND-QUALITY-PLAN.md` and binding execution instructions in `13-final-audit/MASTER-AGENT-EXECUTION-DIRECTIVE.md`.
