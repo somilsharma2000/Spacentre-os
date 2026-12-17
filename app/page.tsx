@@ -43,8 +43,8 @@ export default function Home() {
           <div className="brand-mark">BS</div>
           <div><div className="brand-name">BLACK SCISSOR</div><div className="brand-sub">SPA · OPERATIONS</div></div>
         </div>
-        <div className="workspace-label">PRIVATE WORKSPACE</div>
-        <div className="profile"><div className="avatar">O</div><div><strong>Owner workspace</strong><span>Super Admin view · Demo shell</span></div><span className="chevron">⌄</span></div>
+        <div className="workspace-label">PREVIEW WORKSPACE</div>
+        <div className="profile"><div className="avatar">O</div><div><strong>Preview workspace</strong><span>No login · Preview only</span></div><span className="chevron">⌄</span></div>
         <label className="search"><span>⌕</span><input aria-label="Search navigation" placeholder="Find a section…" value={query} onChange={e => setQuery(e.target.value)} /></label>
         <nav aria-label="Main navigation">
           {filtered.map(group => <div className="nav-group" key={group.section}>
@@ -55,7 +55,7 @@ export default function Home() {
           </div>)}
           {filtered.length === 0 && <p className="no-results">No matching sections.</p>}
         </nav>
-        <div className="sidebar-bottom"><div className="secure-dot" />Private business workspace <span>v0.1</span></div>
+        <div className="sidebar-bottom"><div className="secure-dot" />Preview only · No authentication <span>v0.1</span></div>
       </aside>
 
       <section className="main-area">
@@ -65,8 +65,8 @@ export default function Home() {
         </header>
 
         <div className="content">
-          <div className="eyebrow">OWNER WORKSPACE <span>•</span> FRIDAY, 18 DECEMBER 2026</div>
-          <div className="page-heading"><div><h1>{active === "Overview" ? "Good morning." : active}</h1><p>{descriptions[active]}</p></div><button className="primary" onClick={() => setNotice("Create actions are disabled until authentication, business configuration and backend workflows are implemented.")}>＋ Create new</button></div>
+          <div className="eyebrow">WORKSPACE PREVIEW <span>•</span> CONFIGURATION PENDING</div>
+          <div className="page-heading"><div><h1>{active === "Overview" ? "Workspace overview" : active}</h1><p>{descriptions[active]}</p></div><button className="primary" onClick={() => setNotice("Create actions are disabled until authentication, business configuration and backend workflows are implemented.")}>＋ Create new</button></div>
           {notice && <div className="notice" role="status">{notice}<button onClick={() => setNotice("")} aria-label="Dismiss">×</button></div>}
 
           {active === "Overview" ? <>
