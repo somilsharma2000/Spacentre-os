@@ -41,3 +41,21 @@ Monthly operating cost = fixed subscriptions + usage-based infrastructure + prov
 
 ## Pricing strategy for the spa itself
 Do not set prices from competitor screenshots alone. Build a service-level comparison using nearby competitors, duration, therapist skill, room cost, consumables, taxes, commissions, utilization, positioning and contribution margin. Owner approves final menu and promotions; AI may recommend but cannot change prices.
+
+
+## Regulatory research update — GST rate for beauty and physical well-being services
+
+The 56th GST Council recommendations and Government FAQ published in September 2025 state that beauty and physical well-being services falling under group 99972 (including salons, barbers, fitness and yoga examples) move from 18% with ITC to **5% without ITC**, effective 22 September 2025. The official FAQ describes this as the recommended rate and lists the effective date for the services changes.
+
+Primary sources:
+- GST Council / PIB FAQ, question 72: https://gstcouncil.gov.in/sites/default/files/2025-09/faq.pdf
+- GST Council press release and service-rate table: https://gstcouncil.gov.in/sites/default/files/2025-09/press_release_press_information_bureau_0.pdf
+- CBIC services rate schedule: https://cbic-gst.gov.in/hindi/gst-goods-services-rates.html
+
+**Important limitation:** Do not blindly apply 5% to every item labelled “spa”, “skincare” or “beauty”. The owner’s actual service catalogue must be mapped to the applicable SAC/service classification and current notified rate by the spa's CA. The 5% without-ITC treatment also changes input-tax-credit economics; model input GST and pricing margin accordingly. Keep tax rules effective-dated and CA-approved. This is product research, not a tax opinion.
+
+### Required software implications
+- Tax rule table must store jurisdiction, SAC/service mapping, rate, ITC eligibility, effective-from/to dates, notification/source, approver and version.
+- Invoice lines snapshot the tax rule used at transaction time; never retroactively rewrite historical invoices.
+- Promotions, packages, memberships, deposits, refunds and advance receipts need CA-reviewed tax treatment.
+- Price/cost model must account for input tax credit restrictions rather than assuming recoverable input GST.
