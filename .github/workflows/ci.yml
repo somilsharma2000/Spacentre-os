@@ -8,16 +8,21 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # Pin third-party actions to the exact SHAs observed in the verified runner logs.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: 22
-      # The repository currently has no committed npm lockfile.
-      # Do not enable setup-node's npm cache until package-lock.json is committed.
+      # Interim: no committed lockfile exists yet, so npm cache cannot be enabled.
       - run: npm install --no-audit --no-fund
       - run: npm run typecheck
       - run: npm run build
