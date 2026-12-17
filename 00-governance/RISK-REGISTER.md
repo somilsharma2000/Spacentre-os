@@ -2,7 +2,7 @@
 
 | ID | Risk | Impact | Mitigation / evidence required | Status |
 |---|---|---|---|---|
-| R-001 | Wrong spa business assumptions | High | Owner discovery; no hardcoded 3 rooms/5 staff | Open |
+| R-001 | Incorrect operational configuration despite owner-reported baseline | High | Treat 3 rooms/5 staff and service categories as owner-reported facts; confirm actual staff skills/shifts, room map, service catalogue, durations, policies and hours before activation | Open |
 | R-002 | Double-booked staff/room/equipment | Critical | DB-level conflict prevention, transactions, concurrency tests | Open |
 | R-003 | Payment captured but booking not confirmed | Critical | Independent payment/booking state machines, webhook reconciliation | Open |
 | R-004 | Duplicate/out-of-order webhooks | High | Event IDs, idempotency, replay-safe handlers | Open |
