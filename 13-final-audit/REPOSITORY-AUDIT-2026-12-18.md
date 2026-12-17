@@ -142,3 +142,26 @@ Next evidence required before any claim of frontend/backend completion:
 6. CI checks, E2E tests and visual/accessibility tests.
 7. Staging deployment, monitoring, backups and restore/rollback evidence.
 8. Independent security review and owner/staff UAT.
+
+
+## 2026-12-18 agent handoff and gap-closure update
+
+Added a binding execution directive and aligned governance, roadmap, team, research and handover documents:
+- `13-final-audit/MASTER-AGENT-EXECUTION-DIRECTIVE.md`
+- `13-final-audit/ENGINEERING-ECOSYSTEM-AND-QUALITY-PLAN.md`
+- `11-team/ENGINEERING-TEAM-CHARTERS.md`
+- `11-team/ROLE-PROFILES.md`
+- `13-final-audit/HANDOVER-CHECKLIST.md`
+- `02-research/RESEARCH-REGISTER.md`
+- `00-governance/DECISION-REGISTER.md`
+- `00-governance/RISK-REGISTER.md`
+- `10-roadmap/PHASE-ROADMAP.md`
+- `README.md`
+
+The execution directive explicitly instructs the next coding agent to inspect the live repository, implement actual application code if absent, run tests, perform independent reviews and report exact evidence. It prohibits documentation-only claims of completion.
+
+**Location:** The earlier banner/signboard image and address text could not be retrieved from accessible conversation context. The physical business location remains `UNVERIFIED — OWNER SOURCE REQUIRED`; no city/address has been substituted.
+
+**Implementation status remains unchanged:** This update is a documentation/governance handoff. It does not implement the website, frontend, backend, database, CI, integrations or deployment. These require executable code and environment-level work. No tests were run for application functionality because no application source/build was available in the inspected repo at the prior audit. The next agent must re-inspect current default branch before relying on this finding.
+
+**Verdict: NOT PRODUCTION READY.** The documentation handoff is updated; actual software implementation and verification remain open.
