@@ -118,3 +118,27 @@ Repository was previously verified as public. It contains commercial product spe
 **Testing evidence: absent.**  
 **Production deployment: absent.**  
 **Production readiness: NOT READY.**
+
+
+## 2026-12-18 follow-up — design and engineering planning expansion
+
+The repository was re-inspected after the latest design updates. The default-branch recursive tree contains specification Markdown files only; no application source, schema migrations, automated test suite, CI workflow or deployable service was found in the inspected tree.
+
+New documentation added:
+- `04-experience-design/CREATIVE-AND-UI-VISUAL-SYSTEM.md`
+- `04-experience-design/MASTER-BRAND-DNA-AND-AI-PROMPTS.md`
+- `13-final-audit/ENGINEERING-ECOSYSTEM-AND-QUALITY-PLAN.md`
+
+The owner-approved logo/colour direction and generated visual references now inform the brand DNA. This does not mean the logo has been vectorized, the design system implemented, or the frontend/backend built. The generated admin screenshots remain synthetic concept images.
+
+**Updated verdict remains: NOT PRODUCTION READY. NOT HANDOVER-READY FOR IMPLEMENTATION WITHOUT BUSINESS DISCOVERY, STACK DECISIONS AND EXECUTABLE TECHNICAL BASELINES.**
+
+Next evidence required before any claim of frontend/backend completion:
+1. Application source and reproducible local build.
+2. Database schema, migrations, transaction and seed strategy.
+3. API contracts implemented and contract-tested.
+4. Authentication, authorization and audit logging with negative permission tests.
+5. Booking concurrency and double-booking tests.
+6. CI checks, E2E tests and visual/accessibility tests.
+7. Staging deployment, monitoring, backups and restore/rollback evidence.
+8. Independent security review and owner/staff UAT.
