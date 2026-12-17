@@ -78,3 +78,13 @@ The repository is currently public. Keep credentials, tokens, personal data, cus
 - [Persona-based acceptance model](13-final-audit/PERSONA-BASED-ACCEPTANCE-MODEL.md)
 - [Local market research — Vidhyadhar Nagar](02-research/LOCAL-MARKET-AND-COMPETITOR-RESEARCH-VIDYADHAR-NAGAR.md)
 - [Implementation status](IMPLEMENTATION-STATUS.md)
+
+
+## Final pre-agent readiness documents
+- [Final pre-Muse readiness gates](13-final-audit/FINAL-PRE-MUSE-GATES.md)
+- [Staffing plan and engineering benchmarks](13-final-audit/STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md)
+- [AI intelligence and evaluation specification](06-ai-copilot/AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md)
+- [Research register](02-research/RESEARCH-REGISTER.md)
+- [Latest repository audit](13-final-audit/REPOSITORY-AUDIT-2026-12-18.md)
+
+Current evidence: GitHub Actions runs 23, 24 and 25 passed install, typecheck and build. This is not production readiness. See implementation status for exact scope.
