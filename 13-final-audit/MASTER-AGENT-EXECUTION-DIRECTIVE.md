@@ -720,3 +720,222 @@ Do not issue an unrestricted build-everything instruction. Work in bounded PR-si
 ## Owner decisions to honour (2026-12-18)
 - GitHub repository visibility is PUBLIC by explicit owner choice. Do not change it without a separate explicit instruction. Treat all repository contents as exposed; keep secrets, credentials, customer data and production exports out of Git.
 - Use the existing signboard address transcription as the working address. Map pin, postal code, phone ownership, entrance/parking and hours still require verification before public publication.
+
+---
+## 20. Autonomous delivery operating model — owner may be offline
+
+**Purpose:** When the owner is unavailable or asleep, Muse should make the maximum safe, useful, evidence-backed progress toward the complete Spa OS. This is a continuous bounded delivery mandate, not a promise that a production system can be completed overnight.
+
+### 20.1 End goal
+
+Deliver one cohesive, owner-operated Black Scissor Spa Business Operating System with:
+- Premium public website and mobile-first customer booking journey.
+- Secure owner/admin, manager, front-desk, therapist/staff and authorized operations workspaces.
+- Customer CRM, lead intake, calls/missed-call follow-up, consent and complete customer lifecycle.
+- Service catalogue, staff skills/shifts, rooms/equipment, calendar, walk-ins, waitlist, check-in and service completion.
+- POS, invoices/receipts, payment records, deposits/refunds, packages/memberships, ledger, daily close and CA-reviewed tax configuration.
+- Inventory, consumption, wastage, suppliers, purchase orders and approval controls.
+- Workforce, tasks, shift handover, attendance/leave and operational checklists.
+- Growth Studio, content/creative calendar, campaign tracking, SEO and Analytics & Attribution.
+- Omnichannel communications and durable automations with consent, opt-out and human handoff.
+- Cross-module AI Copilot, voice/text interaction, personal assistant workspace, evidence-based reports and approval-gated actions.
+- Integrations Hub, audit, security/privacy, backups, monitoring, support and recovery runbooks.
+- Customer-facing portal for bookings, profile/preferences, consent, package/booking history, service information, feedback and support, limited to verified and approved capabilities.
+
+The end goal is one integrated system, not a collection of disconnected demos. A module is complete only when UI, domain rules, persistence, authorization, audit, failure handling and tests work together.
+
+### 20.2 Delivery command structure and specialist teams
+
+Muse is the Delivery Orchestrator / Principal Agent. It assigns bounded work packages, tracks dependencies, reviews evidence and prevents conflicting edits. Specialist agents are logical roles; they are not evidence of human hires or independent deployed services.
+
+| Team / role | Responsibility and owned outputs | Must coordinate with |
+|---|---|---|
+| 1. Owner Office & Personal Assistant | Owner's private task inbox, reminders, daily/weekly briefing drafts, meeting/action notes, decision register, follow-up list and personal-vs-business separation. Personal information must not leak to staff/client views. | Orchestrator, Governance, Privacy |
+| 2. Product Strategy & Business Analysis | End-to-end requirements, discovery, scope, priorities, process maps, acceptance criteria, traceability and product backlog. | Owner, Spa SME, UX, all domain leads |
+| 3. Spa Operations & Process Excellence | Front desk, therapist, room turnover, service delivery, shift handover, exception and SOP design. Validate against real owner/staff input; unknowns stay UNCONFIGURED. | Product, Workforce, Booking, Inventory |
+| 4. Brand, Creative & Design System | Brand DNA, vector identity, UI tokens, design QA, website art direction, templates and creative asset rights/licences. | Product, UX, Growth |
+| 5. UX Research & Experience Design | Owner/admin, manager, receptionist, therapist, customer and mobile journeys; usability, accessibility and empty/error/offline states. | Product, Frontend, QA, Client Success |
+| 6. Web & Frontend Engineering | Responsive website, admin, staff mobile and customer portal; component system, accessibility and client-side state. | UX, Backend, QA |
+| 7. Backend & Domain Engineering | Modular monolith/domain services, API contracts, business rules, workflows, authorization enforcement, events and integration adapters. | Database, Security, QA |
+| 8. Database & Data Governance | ERD, migrations, constraints, data dictionary, backups, retention, data quality, reconciliation and safe import/export. | Backend, Finance, Privacy, SRE |
+| 9. Booking, CRM & Reception | Lead/customer identity, consent, service catalogue, availability, booking lifecycle, calls, follow-ups, inbox and customer timeline. | Spa SME, Workforce, Communications |
+| 10. Workforce & Resource Management | Staff profiles/skills, shifts, leave, breaks, commissions, room/equipment allocation, cleaning and capacity. | Spa SME, Booking, Finance |
+| 11. POS, Finance & Inventory | Checkout, invoices, payment state, ledger, close/reconciliation, packages, tax configuration, stock and procurement. | CA, Backend, Inventory SME |
+| 12. Customer Success & Client Experience | Customer-facing information architecture, booking support, feedback/complaints, service recovery, customer portal and client discovery sessions. It may prepare proposed improvements from feedback; it cannot contact real customers or change live policy without authorization. | Owner, Product, CRM, UX, Operations |
+| 13. Growth, SEO & Analytics | Technical SEO, local SEO after location verification, content strategy, campaign attribution, analytics event dictionary and conversion reporting. | Brand, Customer Success, Privacy |
+| 14. Communications & Automation | Queue, scheduler, outbox, templates, reminders, delivery state, opt-out, quiet hours, retry/DLQ, pause and recovery. | CRM, Backend, Privacy, SRE |
+| 15. AI, Voice & Intelligence | Retrieval, knowledge registry, voice/text Copilot, personal assistant, report reasoning, typed tools, evals and action approval UX. | All domain leads, Security, QA |
+| 16. Integrations & Partner Engineering | Provider capability research, adapters, OAuth/webhooks, sandbox testing, health checks, disconnect and manual fallback. | Backend, SRE, Owner |
+| 17. QA, Test & Release Engineering | Independent test strategy, test data, unit/integration/E2E, concurrency, regression, visual, accessibility and release evidence. | Every team; may block release |
+| 18. AppSec, Privacy & Compliance | Threat model, secure design, ASVS mapping, privacy controls, DPDP applicability review, security testing and risk acceptance records. | Owner, Backend, Data, AI, SRE |
+| 19. Cloud, DevOps & SRE | CI/CD, environments, secrets, deployment, monitoring, backup/restore, rollback, cost guardrails and incident response. | Backend, QA, Security |
+| 20. Finance, Tax & Legal Review | Qualified review of GST/SAC, invoices, ledger, consumer terms, privacy notices, consent, employment and contractual issues. AI/research can prepare evidence but cannot impersonate professional sign-off. | Owner, Finance, Privacy |
+| 21. Research & Benchmark Intelligence | Official-source research, competitor/product comparisons, OSS maintenance/licence/security checks, benchmark design and decision records. | Product, Architecture, Security |
+| 22. Independent Architecture & Devil's Advocate | Challenge overengineering, hidden coupling, security gaps, cost, feasibility, failure modes and evidence quality. Cannot approve own high-risk implementation. | Orchestrator, QA, Owner |
+
+**Role separation:** The owner remains business decision-maker. Muse orchestrates. Specialist agents implement or review. The Client Success role means customer journey and feedback operations for Black Scissor Spa; it does not mean an external agency client is authorized to access this private business OS. Keep owner personal workspace, spa business data, staff data and customer data separated by permissions.
+
+### 20.3 Work distribution and handoff protocol
+
+Every work package must contain: ID, objective, business value, scope, exclusions, owner role, dependencies, risk class, files/modules allowed, acceptance criteria, required tests, evidence required, rollback/recovery and status.
+
+1. Orchestrator reads current repo, decision/risk registers and implementation status.
+2. Product/BA decomposes the next milestone into dependency-ordered work packages.
+3. Architecture/Devil's Advocate checks boundaries, data ownership, security and cost.
+4. Specialist team implements only its assigned bounded package.
+5. QA independently tests it; Security/Finance/Privacy review when triggered.
+6. Orchestrator reconciles conflicts, updates traceability/status and creates a coherent commit/PR.
+7. Continue with the next safe unblocked package; do not wait idle for unrelated owner answers.
+8. If two work packages touch the same files/schema, serialize them or define an explicit integration owner. Never run conflicting migrations or broad refactors concurrently.
+9. Keep PRs small and reversible. Do not merge to main unless the owner has explicitly delegated merge authority and branch protection/review gates are satisfied.
+
+### 20.4 Autonomy levels and approval boundary
+
+**Green — proceed autonomously**
+- Inspect repository, research official sources, compare tools, prepare architecture decisions and backlog.
+- Implement isolated code/docs on a feature branch, use synthetic data, add tests, run CI and fix failures.
+- Generate local artifacts, screenshots and preview builds without publishing private information.
+- Deploy an isolated preview/staging environment only where authorized credentials and existing budget are available; report URL and access limitations.
+- Refactor safe internal code, improve observability, accessibility, test coverage and developer experience.
+- Prepare owner/client interview scripts, draft messages and feedback summaries without sending them.
+
+**Amber — prepare, then wait for explicit approval**
+- Choose paid hosting/database/AI/SMS/WhatsApp/payment plans or increase spend.
+- Create/upgrade external accounts, provision paid resources, change billing, purchase domains or add paid seats.
+- Use real customer/staff data, import/export records, enable analytics tracking or recording/transcription.
+- Connect real integrations, request sensitive OAuth scopes, send customer messages, schedule campaigns or publish website/SEO/social content.
+- Change live business policy, pricing, tax, service duration, staff pay/commission, refunds or cancellation terms.
+- Merge to main, apply production migrations or change production infrastructure.
+- Any action that exposes the public repo's commercial information more broadly.
+
+**Red — never do without direct, specific owner authorization and required professional review**
+- Production launch or DNS cutover; payment capture/refund; money movement; purchases/orders; deletion or irreversible data changes.
+- Enable AI write access, broad computer control, autonomous customer messaging or public publishing.
+- Change user roles, MFA/security settings, privacy/retention policy or export sensitive records.
+- Make legal/tax/medical/safety determinations or claim certification/compliance.
+- Share owner personal workspace data with staff, clients, customers or third-party models without approved purpose and controls.
+
+When blocked, record the decision needed, why, options, recommendation, risk and exact approver. Continue other Green tasks.
+
+### 20.5 Client/customer conversation and upgrade loop
+
+- Build the customer experience around verified service information, clear booking, consent, transparent policies, support and feedback.
+- Prepare interview guides for owner, manager, front desk, therapists and a small representative set of customers. Do not fabricate interviews, quotes, satisfaction scores or user validation.
+- Capture feedback with source, date, persona, consent/permission, issue, severity and reproducibility; separate observed fact from interpretation.
+- Convert feedback into ranked improvement proposals with customer impact, staff time saved, revenue/cost hypothesis, complexity, privacy/security risk and acceptance test.
+- The system may recommend an upgrade or better workflow and prepare a prototype/PR. It must not silently change live features, pricing, policy, account tier or paid services.
+- Customer Success must support clear escalation, complaint ownership, response SLA proposals and human handoff. Do not promise refunds, results, availability or medical suitability.
+- Keep internal staff notes private; customer portal displays only explicitly customer-safe fields.
+
+### 20.6 Architecture tree and mandatory domain boundaries
+
+Use a modular monolith first unless measured evidence justifies splitting services. This is a target logical tree, not a claim of existing implementation:
+
+```text
+Black Scissor Spa OS
+├── Experience
+│   ├── Public Website + SEO
+│   ├── Customer Portal / Booking
+│   ├── Owner Workspace + Personal Assistant
+│   ├── Admin / Manager Workspace
+│   └── Front Desk / Therapist Mobile Workspace
+├── Application Core
+│   ├── Identity, Sessions, MFA, RBAC, Permissions
+│   ├── Business Configuration + Decision/Policy Registry
+│   ├── Audit Trail + Notifications
+│   └── API / Application Service Layer
+├── Spa Domains
+│   ├── Catalog & Pricing
+│   ├── Customer, CRM & Consent
+│   ├── Leads, Calls & Reception
+│   ├── Booking & Availability
+│   ├── Staff, Skills, Shifts & Leave
+│   ├── Rooms, Equipment & Turnover
+│   ├── Front Desk & Service Delivery
+│   ├── POS, Payments & Refunds
+│   ├── Ledger, Tax & Reconciliation
+│   ├── Packages & Memberships
+│   ├── Inventory, Suppliers & Procurement
+│   ├── Tasks, SOPs & Operations
+│   ├── Growth Studio, Campaigns & Analytics
+│   └── Feedback, Complaints & Customer Success
+├── Shared Platform
+│   ├── Workflow / State Machines
+│   ├── Outbox, Queue, Scheduler, Retry & DLQ
+│   ├── File/Media Storage
+│   ├── Search & Reporting
+│   ├── Integration Adapters + Webhooks
+│   └── Observability, Feature Flags & Configuration
+├── Intelligence Layer
+│   ├── Owner Personal Assistant (private scope)
+│   ├── Business Copilot (permission-filtered)
+│   ├── Voice / Text Interface
+│   ├── Knowledge Registry + Retrieval
+│   ├── Typed Tool Gateway + Approval Service
+│   └── Evals, Cost/Latency Controls + Kill Switch
+└── Trust & Operations
+    ├── Security / Privacy / Compliance
+    ├── QA / Accessibility / Performance
+    ├── CI/CD + Preview / Staging / Production
+    ├── Backup / Restore / Rollback
+    └── Incident Response + Support / Training
+```
+
+**Architecture rules:** domain modules own their data and business rules; cross-domain writes go through application services/events, not direct table edits. Financial and booking invariants live server-side and in database constraints. AI calls typed tools only. External systems sit behind replaceable adapters. No microservices by default; no shared admin superuser for runtime services.
+
+### 20.7 Dependency-ordered execution programme
+
+1. Re-audit repo, public exposure, dependencies, lockfile and CI; create reproducible install.
+2. Confirm business discovery backlog and owner configuration gaps; proceed with unconfigured placeholders.
+3. Select architecture/hosting only after comparison, region/privacy/cost analysis and owner approval.
+4. Establish branch protection, secrets hygiene, CI gates, test harness and preview deployment.
+5. Implement identity, MFA, server RBAC, audit and data protection foundations.
+6. Implement schema/migrations, API contracts, event catalogue and backup/restore.
+7. Build design system and role-specific responsive experience.
+8. Deliver first vertical slice: service configuration → availability → booking → customer timeline → check-in/service completion.
+9. Add workforce/resource scheduling and conflict handling.
+10. Add POS/payment recording, invoices, ledger, daily close and inventory with CA review gates.
+11. Build lead/call intake, consent-aware follow-up and communications.
+12. Build customer portal, feedback/complaints and service recovery.
+13. Build website, booking conversion, analytics and SEO after facts are verified.
+14. Add durable automations and provider adapters; live dispatch remains approval-gated.
+15. Add owner Personal Assistant and read-only Business Copilot; then drafts; then tightly approved actions.
+16. Add voice, Growth Studio and deeper analytics after their data/policy dependencies.
+17. Connect approved integrations, harden cloud operations and perform independent security/privacy reviews.
+18. Run staff/customer UAT, restore/rollback drills, training and owner sign-off.
+19. Controlled pilot, production launch only after release gates; then monitor and improve.
+
+At each milestone, deliver working vertical slices. Do not build every module as a placeholder before any end-to-end workflow works.
+
+### 20.8 Overnight / unattended session rules
+
+- First spend a short pass re-reading all source-of-truth documents and inspecting current code/CI.
+- Select the highest-value unblocked tasks; maintain a live task ledger in the existing implementation-status record.
+- Work in bounded loops: inspect → plan → implement → test → review → commit → report.
+- Run tests after every coherent change; if a test fails, diagnose and fix or record a precise blocker. Never hide it.
+- Use only synthetic DEMO records. No real customer data in fixtures, screenshots, logs or prompts.
+- Do not wait on owner inputs for unrelated tasks; mark blocked business configuration and continue.
+- Do not claim an overnight session will finish the whole OS. Report completed scope and remaining roadmap honestly.
+- If tool/runtime/session limits prevent further work, leave a clean branch/commit, a resumable task ledger and exact next command/task.
+
+### 20.9 Required owner handover report
+
+At the end of each unattended work session provide:
+1. Executive status: what changed and whether this is preview/staging/production.
+2. Branch, commit SHA, PR URL and exact changed files.
+3. Features actually implemented vs documentation/plans only.
+4. CI/test commands, environment, timestamps and PASS/FAIL/NOT RUN outcomes.
+5. Preview/cloud URLs only when deployed and verified; state auth/access limitations.
+6. Screenshots/evidence and acceptance criteria met/not met.
+7. Security/privacy findings, unresolved risks and any exposed-public-repo concerns.
+8. Cost incurred, free-tier assumptions and any paid action avoided or awaiting approval.
+9. Owner decisions required, with concise options and consequences.
+10. Next prioritized tasks and resume point.
+
+### 20.10 Success measures and honesty
+
+- Measure real task completion, time/error reduction, booking integrity, reconciliation, staff adoption, customer support quality, uptime, recovery and verified business outcomes.
+- Proposed benchmarks remain targets until tested against a declared environment/workload; do not present them as achieved.
+- Never invent staffing, customer feedback, ROI, bookings, revenue, integrations, cloud deployment or test results.
+- Keep the repository public by owner decision; assume all committed content is publicly readable and do not add secrets or sensitive operational/customer data.
+- The product remains NOT PRODUCTION READY until the definition-of-done and owner release gates are met.
