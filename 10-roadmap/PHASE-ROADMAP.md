@@ -329,7 +329,7 @@ See `05-business-domains/LEAD-TO-CUSTOMER-LIFECYCLE.md`, `04-experience-design/W
 
 Before Muse receives implementation tasks, use FINAL-PRE-MUSE-GATES.md as the gate checklist, STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md for capability/staffing planning, and AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md for AI requirements. The master execution directive remains binding.
 
-**Location discrepancy:** Older text in this roadmap records an address and phone transcription from a signboard image and calls it owner-sourced. However, the currently accessible context does not include the readable image for independent verification, and the owner has not reconfirmed the transcription in this working session. Treat that transcription as HISTORICAL / UNCONFIRMED, not as verified public business data. Ask the owner to resend the signboard or confirm the address before map pin, competitor radius, public SEO or GBP actions. This correction supersedes the earlier location confirmation language above.
+**Location status — owner decision 2026-12-18:** The owner selected the existing signboard address transcription as the working address source: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Do not ask the owner to resend the signboard merely to repeat this decision. Still verify the map pin, postal code, entrance/parking, phone ownership (0141-2236455 and 9664332173) and opening hours before public SEO, Google Business Profile or customer-facing publication. The address is owner-selected transcription, not independently map-verified.
 
 **Current CI evidence:** Runs 23, 24 and 25 completed successfully for install, typecheck and production build. Lockfile reproducibility remains open; no committed package-lock was found. See implementation status and final audit.
 
@@ -339,3 +339,10 @@ Before Muse receives implementation tasks, use FINAL-PRE-MUSE-GATES.md as the ga
 The owner-sourced signboard transcription is preserved in this repository and may be used as a preliminary research reference. The original signboard image was not independently re-inspected during the latest repository audit. Keep its status as OWNER-SOURCED TRANSCRIPTION; verify spelling, current phone ownership and owner approval before publishing. Map pin, postal code, entrance/parking directions and opening hours remain unverified. This supersedes any roadmap wording that says the address itself is entirely unavailable, but does not upgrade it to map-verified.
 
 See `13-final-audit/REPOSITORY-AUDIT-2026-12-18.md` for the latest source-tree inventory and implementation verdict.
+
+
+## Owner decisions and next actions — 2026-12-18
+
+- Repository visibility is **PUBLIC by owner choice**. Do not change it unless the owner separately and explicitly instructs a visibility change. Keep credentials, secrets, customer data and production exports out of the repository.
+- Use the existing signboard transcription as the working business address. Next location tasks: verify map pin and postal code; confirm the two transcribed spa phone numbers belong to the business; confirm entrance/parking directions and opening hours. Do not publish unverified details.
+- Continue core software work independently of those remaining location checks: lockfile/CI reproducibility, auth/RBAC/audit foundation, database schema/migrations and the first booking vertical slice.
