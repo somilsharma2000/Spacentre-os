@@ -4,7 +4,7 @@
 **Repository:** https://github.com/somilsharma2000/Spacentre-os  
 **Product:** Black Scissor Spa — one dedicated business OS  
 **Priority:** Execute, implement, test, verify and report. Documentation-only progress is not completion.  
-**Last updated:** 2026-12-18
+**Last updated:** 2026-12-18 (CI run 37 and repository audit refresh)
 
 ---
 
@@ -14,7 +14,7 @@ You are the principal product, engineering, design, research, QA and security de
 
 Do not respond with another high-level proposal when a concrete implementation task is possible. Inspect the repo, choose the next dependency-safe task, implement it, run relevant tests, inspect the actual output, fix failures, and commit coherent changes. Continue phase by phase. If a critical input is missing, isolate the dependency, implement safe independent work, and ask the owner only the minimum necessary question.
 
-**Never claim that the whole project is complete because this file or other specifications exist.** The inspected repository was documentation-only at the last audit. Verify the current tree again before assuming that remains true.
+**Never claim that the whole project is complete because this file or other specifications exist.** The earlier inspected repository was documentation-only. A Next.js frontend shell now exists; verify the current tree before assuming any module is implemented.
 
 ## 1. Non-negotiable project rules
 
@@ -84,7 +84,7 @@ Unknown / not verified:
 - Budget, expected booking volume, target launch date and support expectations.
 
 ### Location handling
-- The owner has supplied the signboard image in this conversation; readable address and spa contact numbers are transcribed in section 14.
+- The repository preserves an owner-sourced transcription from a signboard image previously supplied by the owner; exact map pin, phone ownership and public-use confirmation remain pending.
 - Jaipur is supported by the owner-supplied signboard, not inferred from personal profile.
 - Do not substitute Hisar, Bijnor, Jaipur or any public listing unless independently matched to the actual Black Scissor Spa by owner-confirmed evidence.
 - Store business location as `OWNER-SOURCED / MAP NOT YET VERIFIED`; do not mark map pin or public listing verified until matched and owner-approved.
@@ -692,7 +692,7 @@ This section supersedes older repository-state statements where they conflict.
 - Current repository has a Next.js App Router frontend shell, package manifest, TypeScript config and GitHub Actions CI workflow. Do not describe the current repository as documentation-only.
 - CI failure run 18 (commit 4b6105d) was caused by setup-node npm cache searching for a lockfile that was not committed. npm install, typecheck and build were skipped in that failed run.
 - Workflow was corrected by removing npm cache until a real lockfile is committed.
-- Runs 23, 24 and 25 completed successfully. Each passed dependency installation, typecheck and production build. Latest verified run: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160213276
+- Runs 23–35 (excluding cancelled run 36) and run 37 completed successfully for dependency installation, typecheck and production build. Run 37 also verifies pinned action SHAs: https://github.com/somilsharma2000/Spacentre-os/actions/runs/50160917520
 - This proves build/typecheck only. It does not prove browser UX, E2E, security, performance, accessibility, business workflows, backend/database, integrations or production deployment.
 - No package-lock.json was found in the inspected default-branch tree. Next bounded task is to generate it using the actual npm toolchain, commit it, switch CI to npm ci and re-enable lockfile-based cache.
 - Read FINAL-PRE-MUSE-GATES.md, STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md and AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md before implementation.
@@ -700,7 +700,19 @@ This section supersedes older repository-state statements where they conflict.
 - Staffing plan describes capabilities and allocations only. No personnel are hired or confirmed.
 
 ### Location evidence correction
-Earlier text in this directive refers to the signboard address as transcribed and Jaipur as supported. The current working context does not contain a readable signboard image/address that can be independently rechecked. Treat exact address, map pin and public listing as UNCONFIRMED until the owner resends the signboard image or confirms the exact address. Do not use the user's personal location as business evidence. This correction supersedes earlier location claims in this directive.
+Earlier text in this directive refers to the signboard address as transcribed and Jaipur as supported. The repository contains the historical owner-sourced transcription: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India; contact line 0141-2236455 and 9664332173. The original image is not being re-inspected in this audit, so treat this as OWNER-SOURCED TRANSCRIPTION, not independently verified. Confirm spelling, current phone ownership and owner approval before public publication; verify map pin separately. Do not use the user's personal location as business evidence.
 
 ### Agent handoff restriction
 Do not issue an unrestricted build-everything instruction. Work in bounded PR-sized tasks, dependency order, explicit acceptance criteria and tests. Stop for owner decisions on business facts, legal/tax policy, spend, public publishing and live credentials. First implementation task is repository reproducibility/CI hygiene, then auth/authorization/audit foundation.
+
+
+## Latest independent source-tree audit — 2026-12-18
+
+- Default branch contains 53 tracked files: 46 Markdown documents, 3 application source files, and 4 workflow/config/metadata files.
+- Application source is limited to `app/page.tsx`, `app/layout.tsx`, and `app/globals.css`.
+- No backend source, API routes, database schema/migrations, ORM, auth/session implementation, tests, or lockfile is present in the inspected tree.
+- Package scripts are dev, build, start and typecheck only; no lint or test script.
+- CI run 37 passed install, typecheck and production build with pinned action SHAs. It does not run tests, lint, security scans or browser tests.
+- The UI shell now labels itself as preview/no-authentication and removes the fixed date; do not describe it as a private or authenticated owner workspace.
+- Public repository visibility is confirmed. Owner must decide whether commercial specs/source should remain public.
+- Documentation coverage is broad, but repeated specifications and historical status updates create drift risk. Use the master directive, decision register and implementation status as controlling records; consolidate duplicates during implementation rather than adding more overlapping documents.
