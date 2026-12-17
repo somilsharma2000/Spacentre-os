@@ -615,3 +615,25 @@ Measure task success, factuality, unauthorized-action rate (target zero), tool a
 - Voice is optional and read-back works.
 - All evals and security tests pass; kill switch and manual workflows exist.
 - Core OS remains fully usable when the model/provider is unavailable.
+
+
+## 18. Proactive personal assistant, business intelligence and growth operations
+
+Read the expanded capability specifications in:
+- `06-ai-copilot/AI-COPILOT-CHARTER.md` — continuous research, daily/weekly/monthly intelligence, business leak detection, improvement backlog, personal assistant, reviews, social and WhatsApp.
+- `05-business-domains/AUTOMATION-AND-REMINDER-ENGINE.md` — reminders, follow-ups, recurring briefings, delivery, quiet hours and deduplication.
+- `04-experience-design/SEO-AND-DIGITAL-GROWTH-SPECIFICATION.md` — review collection, Social Media Studio, Instagram engagement, WhatsApp operations and campaign measurement.
+- `05-business-domains/DOMAIN-COMPLETENESS-MATRIX.md` — canonical domain placement and acceptance guardrails.
+
+Implementation order for this expanded scope:
+1. Build canonical CRM/customer identity, consent ledger, appointment lifecycle and audit trail first.
+2. Build reliable reports and metric definitions from source-of-truth records.
+3. Build reminder/task engine with schedule, quiet hours, opt-out, deduplication, pause and failure recovery.
+4. Build feedback/review workflows and complaint resolution.
+5. Build omnichannel inbox and human handoff using synthetic channel adapters first.
+6. Build Growth Studio calendar, asset library, creative approval and campaign measurement.
+7. Connect official WhatsApp/Meta channels only after account ownership, API eligibility, provider terms, templates/scopes and live health checks are verified.
+8. Add proactive research and recommendations with citations, freshness, confidence and an owner-controlled cadence.
+9. Add AI execution only after the underlying workflows, authorization and approval gates pass tests.
+
+The assistant must not flood the owner with unprioritized ideas. Use configurable cadence and severity, group low-priority insights into weekly reviews, and send immediate alerts only for urgent operational/security/financial exceptions. Every recommendation must show evidence, why it matters, estimated effort, risk, owner decision required and a measurable experiment. Never claim an external post/message/review request was sent unless provider evidence confirms it.
