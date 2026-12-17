@@ -9,7 +9,7 @@
 | DEC-005 | PostgreSQL is preferred for transactional booking/finance data | Proposed | Relational integrity, transactions and concurrency constraints are important. |
 | DEC-006 | AI is a controlled orchestration layer, not an unrestricted autonomous operator | Approved principle | Least privilege, action-level authorization, approval and audit are mandatory. |
 | DEC-007 | Real account/API connections will be performed by owner later through an Integrations Hub | Approved | Build adapters and contracts without pretending accounts are connected. |
-| DEC-008 | 3 rooms / 5 staff are provisional only | Open | Must be verified with actual business operations. |
+| DEC-008 | Owner-reported business baseline: 3 treatment rooms and 5 staff; spa, salon, skincare and beauty services | Owner-reported; operational details pending | Preserve the owner's stated baseline. Confirm names, skills, shifts, room/equipment mapping, actual menu, durations and capacity before production configuration. |
 | DEC-009 | Next.js + TypeScript, NestJS, PostgreSQL/Prisma are candidate stack | Proposed | Confirm only after implementation environment and deployment constraints are assessed. |
 | DEC-010 | Repository is currently public | Verified | Owner should switch to private if code/specs are commercially sensitive; never commit secrets. |
 
