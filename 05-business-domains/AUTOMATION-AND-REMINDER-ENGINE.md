@@ -31,3 +31,17 @@ Booking confirmation; appointment reminders; cancellation/reschedule; payment/de
 
 ## Acceptance tests
 Worker crash after provider acceptance; duplicate outbox dispatch; reschedule after enqueue; opt-out immediately before send; provider timeout; webhook before response and out-of-order events; DST boundary; quiet hours; rate limit/backlog; DLQ replay after source change; automation loop; partial channel failure.
+
+## Product placement and user experience
+
+Automation is shared infrastructure, not a separate standalone product that fragments the Spa OS. Configure and discover automations in context:
+- Booking: confirmations, reminders, reschedules, cancellations and waitlist.
+- CRM: lead response SLA, follow-up, rebooking and retention.
+- Inventory: low-stock alerts and purchase-order drafts.
+- Growth: content calendar, approval and scheduled publishing.
+- Operations: opening/closing, room turnover, cleaning and equipment tasks.
+- Finance: payment-due, reconciliation exceptions and daily-close reminders.
+
+The underlying engine, audit history, retry controls, pause/kill switch and failure queue remain centralized for authorized administrators. Ordinary staff should see only the controls and status relevant to their role and task. Do not add a separate top-level Automations destination unless later usability testing proves it is necessary.
+
+Automation may draft or prepare work, but financial changes, external publishing, purchases, refunds and sensitive customer communications require the configured approval and permission policy.
