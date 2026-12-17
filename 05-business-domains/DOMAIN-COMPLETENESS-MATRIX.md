@@ -38,3 +38,22 @@ Actor/owner; scope; data dictionary; state machine; screens; API contracts; perm
 
 ## Discovery blockers
 Confirm services, durations, prices, staff/skills, rooms/equipment, hours, cleaning buffers, policies, taxes, payment modes, package rules, suppliers, payroll/commission, channels, consent, budget and launch date. Provisional assumptions cannot become production settings without approval.
+
+## Owner-efficiency feature coverage (integrated, not separate products)
+
+| Capability | Primary home in OS | Connected domains | Owner-effort outcome | Guardrail |
+|---|---|---|---|---|
+| Owner Daily Briefing / Command Center | Command Center | Finance, bookings, CRM, workforce, inventory, approvals | One prioritized daily view instead of checking multiple screens | Show freshness, source and exceptions; no invented metrics |
+| Customer retention assistant | Customers / CRM | Bookings, packages, inbox, consent, campaigns | Reduce manual follow-up and missed rebooking | Consent, opt-out, frequency caps, approved templates |
+| Smart room/staff allocation | Booking & Operations | Services, skills, shifts, rooms, equipment | Reduce scheduling decisions and booking conflicts | Deterministic availability and transaction constraints |
+| Social Media Studio | Growth | Content assets, campaigns, approvals, integrations, analytics | Reduce switching between content tools | Platform permissions, rights checks, approval and per-channel result |
+| Inventory/purchase assistant | Inventory & Procurement | Service consumption, suppliers, finance | Reduce stock checking and purchase preparation | Stock ledger, variance checks, purchase approval |
+| Profit-leakage detection | Sales & Finance | POS, ledger, refunds, inventory, workforce | Surface missed collections and operational leakage | Explain calculation and evidence; never silently adjust ledger |
+| Customer self-service | Website / Customer Portal | Booking, CRM, packages, payments, policies | Reduce reception calls and routine messages | Identity verification, policy checks, payment security |
+| Daily operations task orchestration | Operations | Staff, rooms, equipment, checklists, incidents | Reduce verbal chasing and missed opening/closing tasks | Assignment, timestamps, escalation and audit trail |
+
+### Five-value review required for every proposed feature
+Record expected time saved, external tool/subscription impact, usability/training impact, measurable business outcome, and feasibility/trust cost. Unknown values stay marked **Not yet measured**; do not invent ROI.
+
+### Cross-domain integration rule
+A capability has one canonical home and may surface contextually in other screens. Shared automation infrastructure is embedded behind domain workflows; it is not a separate business product. Do not duplicate customer, booking, payment, content or stock records across feature areas.
