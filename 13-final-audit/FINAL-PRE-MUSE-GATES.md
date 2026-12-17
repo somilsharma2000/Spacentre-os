@@ -10,7 +10,7 @@ Purpose: single checklist before unrestricted implementation-agent handoff. This
 - Backend/database/auth/RBAC/business workflows/AI runtime: not verified as implemented.
 - External providers: not connected by design.
 - Business facts owner-reported: 3 rooms, 5 staff, categories spa/salon/skincare/beauty.
-- Exact address/location: owner must reconfirm from signboard/official source. Repository has conflicting historical statements; do not treat transcription or public listing as verified without rechecking image and owner confirmation.
+- Working address: owner selected the existing signboard transcription on 2026-12-18. Map pin, postal code, current phone ownership, entrance/parking and hours remain unverified.
 
 ## Gate A — Repository and reproducibility
 - [x] Current source tree and CI inspected.
@@ -22,14 +22,14 @@ Purpose: single checklist before unrestricted implementation-agent handoff. This
 - [ ] Switch CI to npm ci and enable lockfile-based cache.
 - [ ] Add lint/test scripts only with real dependencies/config.
 - [ ] Add secret scanning, dependency review and vulnerability reporting.
-- [ ] Owner decides public/private repository visibility.
+- [x] Owner explicitly chose PUBLIC visibility on 2026-12-18. Do not change visibility without separate explicit instruction.
 - [ ] Add CODEOWNERS and required branch checks if permissions/plan allow.
 - [ ] Remove stale or contradictory audit statements.
 
 ## Gate B — Business and product
 - [x] Single-business product scope.
 - [x] Initial navigation and domain map.
-- [ ] Confirm trading/legal name, address, map pin, phone, domain, hours.
+- [ ] Confirm legal/trading name if different; verify map pin, postal code, phone ownership, domain, hours and entrance/parking. Address transcription source is selected; map/contact verification remains open.
 - [ ] Confirm exact service catalogue, inclusions, prices, durations, buffers, add-ons and approved suitability text.
 - [ ] Confirm staff roles, skills, shifts, leave, commission and permissions.
 - [ ] Confirm room/equipment capacity, compatibility, cleaning and maintenance.
@@ -103,7 +103,7 @@ Do not parallelize dependencies just to look fast. Synthetic fixtures may suppor
 Only Core Web Vitals thresholds are external Google-published thresholds; the rest are proposed product targets. No performance, security or usability benchmark has been run.
 
 ## Owner inputs (ask in small batches)
-1. Confirm address and business identity.
+1. Verify selected address transcription against map pin; confirm business identity and current phone ownership.
 2. Services, prices, durations.
 3. Staff roles, skills and shifts.
 4. Hours and booking/cancellation/deposit policies.
@@ -126,3 +126,9 @@ Recommended first task: lockfile + npm ci + lint/test foundation + CI security h
 - NIST AI RMF: https://www.nist.gov/itl/ai-risk-management-framework
 - NIST GenAI Profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
 - Google Cloud idempotency patterns: https://docs.cloud.google.com/spanner/docs/queues/queues-at-most-once
+
+
+## Owner decision reconciliation — 2026-12-18
+- Repository visibility is PUBLIC by explicit owner choice. No visibility change is authorized.
+- Working address is the existing signboard transcription selected by the owner. Remaining location checks are map pin, postal code, current ownership of 0141-2236455 and 9664332173, entrance/parking and opening hours.
+- This document remains a readiness checklist, not evidence that its gates have passed. The repository contains a preview shell; backend, auth, database and business workflows remain unimplemented per latest audit.
