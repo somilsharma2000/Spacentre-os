@@ -451,3 +451,26 @@ Owner has now supplied a signboard photograph. Readable transcription:
 - Upper yellow signboard numbers 7340102305 and 9137771777 belong to a separate signboard section and must not be attributed to the spa without proof.
 
 Update location status to **OWNER-SOURCED / MAP NOT YET VERIFIED**, not fully verified. Research exact geocoding/map pin and nearby competitors; record provider, match confidence and competing address matches. Obtain owner confirmation of postal code, entrance, parking, current phone ownership and hours before public launch. Do not publish uncertain contact or directions as verified.
+
+
+## 15. Persona acceptance is mandatory
+
+Read `13-final-audit/PERSONA-BASED-ACCEPTANCE-MODEL.md`. It defines Muse as implementation operator, plus owner, business manager, front desk, therapist, inventory operator, marketer, accountant, customer and agency handover personas. Treat these as test hypotheses until validated with real participants.
+
+Before declaring UI/UX ready, execute task-based usability tests for owner, manager, front desk, staff and customer. Before launch, execute cross-persona authorization tests, mobile/weak-network flows, consent and accessibility tests. Before agency handover, prove reproducible setup, client-owned accounts, access revocation, export, backup restore and rollback. AI-generated personas alone do not count as user research.
+
+## 16. Initial executable frontend foundation
+
+A first source-code foundation now exists:
+- `package.json`
+- `tsconfig.json`
+- `next-env.d.ts`
+- `app/layout.tsx`
+- `app/page.tsx`
+- `app/globals.css`
+- `.github/workflows/ci.yml`
+- `IMPLEMENTATION-STATUS.md`
+
+Stack choice for this initial UI shell: Next.js 16.5.3 / React 19 / TypeScript, with Node.js 20.9+ baseline. Next.js 16 is Active LTS per official support policy; verify patched versions/security advisories before each release. The first page is an admin navigation/overview shell only. It intentionally displays no live data and labels unfinished modules. This is not the complete product.
+
+Next mandatory actions: generate and commit package lockfile using npm, run typecheck/build, inspect the browser output at desktop/tablet/mobile widths, add automated component/E2E/accessibility tests, then implement auth/RBAC and database before real data or operational actions.
