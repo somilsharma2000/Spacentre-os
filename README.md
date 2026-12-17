@@ -68,3 +68,4 @@ The repository is currently public. Keep credentials, tokens, personal data, cus
 - Integrations Hub is under Administration > Settings for Super Admin; real account connections are deferred until the final integration phase.
 - See the Master Product Blueprint, Domain Completeness Matrix, UX & Navigation, Automation Engine, AI Copilot Charter, Integration Strategy and Phase Roadmap for the integrated specifications.
 - [Brand identity and visual design system](04-experience-design/BRAND-AND-DESIGN-SYSTEM.md)
+- [Creative, brand applications and UI visual system](04-experience-design/CREATIVE-AND-UI-VISUAL-SYSTEM.md)
