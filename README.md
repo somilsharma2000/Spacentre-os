@@ -58,3 +58,12 @@ Read the constitution before changing scope or architecture. Every material chan
 
 ## Important
 The repository is currently public. Keep credentials, tokens, personal data, customer records, exports and production logs out of Git. Use GitHub Secrets / a secrets manager for credentials and synthetic data for tests.
+
+## Product improvement and navigation rules
+
+- Product enhancements are integrated into the existing domain map; no disconnected mini-products or duplicate data stores.
+- The five-value review (time saved, tool/subscription consolidation, ease of use, business impact, feasibility/trust) is mandatory for new feature proposals.
+- Automation is embedded contextually in Booking, CRM, Growth, Inventory, Operations and Finance; shared execution controls remain centralized behind authorized administration.
+- Social Media Studio belongs in Growth. Owner Daily Briefing belongs in Command Center. Customer self-service belongs in Website/Customer Experience.
+- Integrations Hub is under Administration > Settings for Super Admin; real account connections are deferred until the final integration phase.
+- See the Master Product Blueprint, Domain Completeness Matrix, UX & Navigation, Automation Engine, AI Copilot Charter, Integration Strategy and Phase Roadmap for the integrated specifications.
