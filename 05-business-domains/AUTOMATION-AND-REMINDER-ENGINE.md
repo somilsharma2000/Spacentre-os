@@ -45,3 +45,17 @@ Automation is shared infrastructure, not a separate standalone product that frag
 The underlying engine, audit history, retry controls, pause/kill switch and failure queue remain centralized for authorized administrators. Ordinary staff should see only the controls and status relevant to their role and task. Do not add a separate top-level Automations destination unless later usability testing proves it is necessary.
 
 Automation may draft or prepare work, but financial changes, external publishing, purchases, refunds and sensitive customer communications require the configured approval and permission policy.
+
+
+## Owner assistant reminders and proactive follow-through
+
+The automation engine must support personal-assistant workflows as well as spa operations:
+- One-time, recurring and event-triggered reminders.
+- Owner tasks, delegated team tasks, due dates, recurrence, snooze, escalation and completion evidence.
+- Daily agenda, opening/closing briefings, pending approvals and end-of-day wrap-up.
+- Follow-up reminders for enquiries, customer complaints, suppliers, staff actions and unresolved decisions.
+- Weekly/monthly reports and business review delivery.
+- Alert thresholds configurable by owner; quiet hours and channel preferences.
+- Deduplicate reminders and prevent reminder loops. Re-check current state before sending; cancel obsolete reminders after booking changes, task completion or opt-out.
+- Support in-app first, then connected email/WhatsApp/push channels only after permissions, consent and provider verification.
+- Every reminder records schedule, recipient, trigger, delivery state, retries, suppression reason and audit event.
