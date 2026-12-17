@@ -304,3 +304,22 @@ The binding step-by-step instructions for the coding/research agent are in `13-f
 The signboard image now provides an owner-sourced address transcription: **2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India.** The displayed spa contact line reads 0141-2236455 and 9664332173. Adjacent upper-board numbers 7340102305 and 9137771777 are not attributed to the spa.
 
 This advances the business location from unknown to **OWNER-SOURCED / MAP NOT YET VERIFIED**. Next verify exact map pin, postal code, entrance/parking directions, contact ownership and opening hours with owner-approved evidence before public launch. Local competitor research may proceed at area level but must distinguish map listings from confirmed direct competitors.
+
+
+## Additional domain implementation order — CRM, calls, follow-ups and website intelligence
+
+Before production AI messaging or social automation, complete:
+1. Canonical customer identity, contact points, purpose-specific consent and suppression.
+2. Lead pipeline, source attribution, owner assignment, activity history and mandatory next action.
+3. Website forms and first-party attribution capture.
+4. Follow-up queue, SLA, reminders, quiet hours, dedupe and stale-task cancellation.
+5. Telephony provider adapter, inbound/missed call webhook, callback workflow and test evidence.
+6. Booking/customer lifecycle, attendance and payment reconciliation.
+7. Feedback, complaint handling and honest review request.
+8. Approved offer catalogue and controlled re-engagement.
+9. Omnichannel inbox and staff handoff.
+10. GA4/GTM/Search Console staging instrumentation and OS-native analytics.
+11. Official WhatsApp/Meta integrations after consent, account eligibility, API scopes and provider health checks.
+12. AI intelligence and execution only after brain governance and adversarial tests pass.
+
+See `05-business-domains/LEAD-TO-CUSTOMER-LIFECYCLE.md`, `04-experience-design/WEBSITE-ANALYTICS-AND-CONVERSION-INTELLIGENCE.md` and `06-ai-copilot/AI-BRAIN-GOVERNANCE-AND-VERIFICATION.md`.
