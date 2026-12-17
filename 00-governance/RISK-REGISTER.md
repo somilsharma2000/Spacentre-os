@@ -25,3 +25,6 @@
 | R-019 | AI-generated creative fabricates spa premises, reviews, offers or treatment claims | High | Brand DNA negative rules, approved source facts, human approval and creative QA scorecard | Open |
 | R-020 | AI pentest tool targets systems outside authorization scope | Critical | Written authorization, explicit target allowlist, staging-only default and human supervision | Open |
 | R-021 | Team capability gaps or author self-approves high-risk work | High | Independent review for security, privacy, finance, booking integrity and AI action changes | Open |
+
+
+| R-022 | Signboard text or contact details may be misread / stale | Medium | Preserve source transcription, separate adjacent signboard numbers, verify map pin and phone ownership with owner before publishing or enabling customer contact | Open |
