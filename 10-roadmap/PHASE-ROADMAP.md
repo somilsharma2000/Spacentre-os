@@ -26,3 +26,20 @@ Phases are gated; dates and effort are not estimated until business discovery, t
 
 ## Priority rule
 Protect booking, payment, customer privacy and daily operations before advanced social automation or autonomous AI. No timeline commitment without evidence-based estimates.
+
+## Owner-efficiency and growth feature sequencing
+
+These capabilities are integrated into existing phases; they are not separate product launches or disconnected repositories.
+
+| Capability | Planned phase | Dependency / exit evidence |
+|---|---|---|
+| Owner Command Center and daily briefing | Core operations + commercial core | Verified metric definitions, freshness, role filtering and exception tests |
+| Customer retention workflows | Communications & automations | CRM identity, consent, visit history, opt-out and frequency-cap tests |
+| Smart room/staff allocation | Core operations | Confirmed service requirements, staff skills/shifts, room/equipment map and concurrency tests |
+| Social Media Studio | Digital presence & growth | Content rights, brand approval, provider capability review, OAuth scopes and per-channel sandbox evidence |
+| Inventory/purchase assistant | Commercial core, then enhancement | Stock ledger, service consumption, suppliers, reorder rules and purchase approvals |
+| Profit-leakage detection | Commercial core, then intelligence | Reconciled POS/ledger/stock data and explainable exception rules |
+| Customer self-service | Digital presence & growth | Secure identity, booking policy enforcement, payment and privacy tests |
+| Operations task orchestration | Core operations | Role/task model, room turnover and checklist acceptance tests |
+
+Do not build speculative autonomous AI or paid external publishing before deterministic workflows, owner policies and provider access are validated. Each capability must pass the five-value review in the Master Product Blueprint.
