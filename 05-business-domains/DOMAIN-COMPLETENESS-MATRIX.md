@@ -57,3 +57,18 @@ Record expected time saved, external tool/subscription impact, usability/trainin
 
 ### Cross-domain integration rule
 A capability has one canonical home and may surface contextually in other screens. Shared automation infrastructure is embedded behind domain workflows; it is not a separate business product. Do not duplicate customer, booking, payment, content or stock records across feature areas.
+
+
+## Proactive intelligence, reviews and communications completeness additions
+
+| Capability | Canonical domain | Required behaviour | Guardrails |
+|---|---|---|---|
+| Owner personal assistant | AI Copilot / Command Center | Daily agenda, reminders, pending decisions, delegated tasks and reports | Owner-configured cadence, quiet hours, permissions and audit |
+| Continuous business research | AI Copilot / Research | Source-backed market, competitor, policy and growth insights | Fresh sources, location verification, uncertainty labels; no auto-spend |
+| Leak and loophole detection | Finance / Operations / AI | Find missed leads, unfilled capacity, cancellation patterns, stock variance, reconciliation issues and broken workflows | Explain source records; recommendations only until approved |
+| Improvement backlog | AI Copilot / Command Center | Rank recommendations by impact, confidence, effort, cost and risk; track outcomes | Baseline first; no invented ROI |
+| Review collection and response | CRM / Growth | Neutral post-visit feedback, complaint routing, draft replies and trend analysis | No review gating, fake reviews or positive-only incentives |
+| WhatsApp communications | CRM / Inbox / Automation | Approved templates, consent-aware reminders, support and follow-up | Official API/provider, opt-out, quiet hours, rate limits |
+| Instagram/social engagement | Growth / Inbox | Calendar, creative drafts, approved publishing, comment/DM triage where API supports it | Official Meta permissions, app review and human approval |
+| Omnichannel inbox | CRM / Inbox | Unified enquiries, identity matching, assignment, SLA and handoff | No unsafe identity merge; channel consent and data minimization |
+| Business reports and exports | Analytics / AI Copilot | Source-linked reports with definitions, periods and drill-down | RBAC, freshness, privacy masking and verified calculations |
