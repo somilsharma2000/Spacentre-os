@@ -28,3 +28,33 @@ Domain and Search Console verified; sitemap/robots/canonical/status tests pass; 
 
 ## Owner inputs
 Official domain, exact address, service menu, prices/durations, hours, phone, booking URL, team credentials, GBP ownership, Search Console/analytics, brand voice and image rights.
+
+## Reviews, social engagement and WhatsApp operations
+
+### Customer feedback and reviews
+- Use verified completed appointments as the trigger for a neutral, honest feedback request.
+- Apply consistent eligibility rules; never review-gate, suppress negative feedback or reward positive reviews.
+- Private feedback and public reviews remain distinct records.
+- Route complaints to a manager with SLA, assignment, resolution status and audit trail.
+- AI drafts replies in the approved brand voice; publishing requires authorized review until official API permissions and policy are confirmed.
+- Review summaries must quote/link evidence, mask customer PII and distinguish themes from direct customer statements.
+
+### Social Media Studio execution
+- Content calendar across Instagram posts, carousels, Reels, Stories, status/short-form updates and other approved channels.
+- Reusable brand-safe creative templates, copy variants, campaign brief, CTA, hashtags, alt text, format/size presets and approval workflow.
+- Recommend content timing only from actual channel analytics; otherwise label it a hypothesis.
+- Track content status: idea → brief → draft → creative review → owner approval → scheduled → published (provider-confirmed) → measured.
+- Monitor comments, mentions and DMs only where official APIs and permissions expose them. Draft responses; human approval for public replies and sensitive cases.
+- Use official Meta publishing/messaging APIs and respect account type, scopes, app review, rate limits and current platform policies. Never rely on unofficial scraping, credential sharing or session-cookie automation.
+- Track reach, impressions, engagement, profile actions, link clicks, leads and attributed bookings where the platform actually provides the metric. Do not treat vanity metrics as revenue.
+
+### WhatsApp operations
+- Approved template library and template status/locale/category.
+- Explicit opt-in source/time/purpose, opt-out handling and suppression list.
+- Booking confirmations/reminders, service follow-ups, feedback requests and support replies only under channel policy and consent.
+- Respect current WhatsApp Business Platform conversation/template rules, rate limits, provider costs and quality ratings; verify current rules before enabling.
+- Track queued/sent/delivered/read/failed only when provider webhook confirms each state.
+- Escalate failed or sensitive conversations to staff; provide manual fallback.
+
+### Campaign measurement
+Every campaign stores objective, audience basis, consent rule, channels, creative version, spend cap, approval, UTM/attribution plan, schedule, result and learning. Do not start paid campaigns or spend budget without explicit owner approval.
