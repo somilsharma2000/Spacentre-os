@@ -37,3 +37,34 @@ AI Copilot is globally accessible; it is not a substitute for clear workflows.
 
 ## Screen inventory (initial)
 Command Center; calendar/day view; booking create/edit; customer 360; lead pipeline; service catalogue; staff/skills/shifts; rooms/equipment; check-in queue; POS/checkout; payment/refund; daily close; packages/memberships; stock ledger; supplier/purchase order; content library; social calendar; campaign detail; inbox; reviews; website CMS; report builder; automation builder; approvals; AI activity/control; integrations hub; users/roles; privacy requests; audit log; system health.
+
+## Navigation and integration placement decisions
+
+### Primary navigation (single coherent product)
+- Command Center
+- Bookings
+- Customers
+- Operations
+- Sales & Finance
+- Growth
+- Inbox
+- Website
+- Reports
+- Administration
+
+**Automations are not a separate top-level product destination.** Users encounter the relevant automation controls inside the workflow they are configuring: booking reminders in Bookings, customer follow-ups in CRM, low-stock rules in Inventory, content scheduling in Growth, and opening/closing tasks in Operations. A shared automation execution log and admin controls may be reached contextually by authorized roles.
+
+### Administration > Settings
+Super Admin-only settings include:
+- Business profile and operating rules
+- Users, roles and permissions
+- Security and access
+- Notifications and communication preferences
+- **Integrations Hub** (provider accounts, scopes, connection health, reconnect/disconnect and usage)
+- Data, retention and audit settings
+- System health and operational controls
+
+The Integrations Hub is a settings capability, not a separate product or a public staff navigation item. Owner-controlled account connections are deferred to the final integration phase. Before then, show only planned/not connected states; never imply a live connection.
+
+### Contextual design rule
+Each capability has one canonical module, one source-of-truth record and clear role permissions. Dashboards may summarize or deep-link to the canonical workflow, but must not create parallel versions of the same task or data.
