@@ -27,3 +27,9 @@
 | DEC-012 | Automation is shared infrastructure embedded in domain workflows, not a separate top-level product by default | Approved | Booking, CRM, Inventory, Growth, Operations and Finance expose contextual controls; centralized engine and admin logs remain behind the scenes. |
 | DEC-013 | Social Media Studio and owner-efficiency capabilities belong inside existing Growth, Command Center, CRM and Operations domains | Approved direction | No disconnected mini-apps, duplicate data stores or separate repository links. |
 | DEC-014 | Integrations Hub belongs under Administration > Settings and is Super Admin-controlled | Approved | Actual credentials and provider connections are deferred to the final integration phase; no false Connected state. |
+
+
+| DEC-015 | Physical business location remains unverified until owner-approved signboard/banner source is available | Open / Unverified | Do not infer Jaipur or use unconfirmed public listings. Record exact address only after extracting and owner-confirming the original business source. Until then local SEO and location-specific claims remain blocked. |
+| DEC-016 | The Master Agent Execution Directive governs agent implementation work | Approved | Agent must implement and verify code, not produce documentation-only progress; all phase claims require evidence. |
+| DEC-017 | Engineering team roles are required capabilities, not existing hires | Approved | No claim of staff/agents being hired or connected without evidence. |
+| DEC-018 | Selected open-source tools are evaluation candidates only | Proposed | Adoption requires maintenance, licence, security, compatibility, cost and operational-owner review. |
