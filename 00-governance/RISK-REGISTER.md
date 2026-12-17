@@ -17,3 +17,11 @@
 | R-013 | Scope becomes unmanageable | High | Phase gates, MVP prioritization, change control | Open |
 | R-014 | Fake metrics or demo data mistaken for live | High | Explicit data provenance and demo banners | Open |
 | R-015 | AI-generated content violates brand/platform rules | Medium | Brand checks, human approval, platform-specific validation | Open |
+
+
+| R-016 | Incorrect business address or local identity inferred from profile/public lookalike | High | Keep location UNVERIFIED; extract original signboard/banner only when accessible and obtain owner approval before public use | Open |
+| R-017 | Documentation-only progress mistaken for working software | Critical | Require executable source, reproducible build, tests, staging evidence and owner UAT; audit repo tree and release gates | Open |
+| R-018 | Agent introduces excessive frameworks/tools or insecure dependencies | High | Evaluate necessity, maintenance, licence, advisories, data exposure and operational burden before adoption | Open |
+| R-019 | AI-generated creative fabricates spa premises, reviews, offers or treatment claims | High | Brand DNA negative rules, approved source facts, human approval and creative QA scorecard | Open |
+| R-020 | AI pentest tool targets systems outside authorization scope | Critical | Written authorization, explicit target allowlist, staging-only default and human supervision | Open |
+| R-021 | Team capability gaps or author self-approves high-risk work | High | Independent review for security, privacy, finance, booking integrity and AI action changes | Open |
