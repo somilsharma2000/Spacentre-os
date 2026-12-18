@@ -218,3 +218,24 @@ Only approved source assets go in `approved/`; generated explorations stay in `d
 
 ## Agency creative production and identity governance
 The creative director must use this document and the approved brand reference as the source of truth. Build a complete identity system: logo lockups, palette, type, iconography, photo direction, graphic language, motion, layout, tone of voice, copy rules, social templates, website art direction, service menu, brochures, gift/membership collateral, signage and digital campaign kits. Keep original references immutable; label explorations DRAFT; only owner-approved files enter approved assets. All images require source/licence/consent and accurate representation. AI-generated mood imagery must never be presented as actual premises, staff, customers or treatment outcomes. No unlicensed fonts, stock photos, video or music. Preserve the approved BS monogram/ribbon/leaf/wordmark/SPA composition; no unrelated redesign.
+
+## 10. Owner-confirmed exact logo lock — 2026-12-18 (highest-priority creative constraint)
+
+The owner explicitly selected **Concept B — B3**. This is the one and only approved logo master direction. Any prior mention of C3, Concept C, generic BS exploration or an AI-refined/recreated mark is not an approval and must not be used.
+
+**Preserve B3 exactly.** The original B3 artwork must be placed as supplied. Do not redraw or regenerate the B/S monogram, letterforms, ribbon, leaf, BLACK SCISSOR wordmark, SPA descriptor, spacing, geometry or composition. Do not ask an image model to create a new logo. For any image generation, create the photographic/background asset with a clean logo-safe area; composite the exact original B3 asset afterwards using a design tool. If the exact source asset is not available in the working repository, leave the logo area blank and record SOURCE ASSET REQUIRED.
+
+The existing SVGs in public/brand/drafts/ are unapproved draft reconstructions and must not be treated as the approved B3 source or used in published assets.
+
+## 11. Owner approval of Brand Visual Board direction — 2026-12-18
+
+The owner accepted the overall Brand Visual Board direction after Devil's Advocate review. This is direction approval only. The following remain open production checks: exact colour sampling, digital contrast/accessibility, print CMYK/proof, font licence and glyph coverage, responsive type scale, icon grid/stroke consistency, logo clear-space/minimum-size tests using the true source, and permissions/provenance for any real photography. Mockups are illustrative and must not imply unverified business facts.
+
+## 12. Website creative asset production guardrails
+
+- Produce clean photographic backgrounds first; do not render the B3 logo or text inside generated images.
+- Composite only the exact original B3 source after recovery. Never approximate it.
+- Desktop and mobile hero compositions are separate artboards/crops, not stretched versions.
+- Use verified business facts only. Until verified, omit address, phone, opening hours, prices, offers, service durations, testimonials, staff credentials and availability.
+- Generic illustrative spa interiors must not be represented as Black Scissor Spa's actual premises.
+- Every asset needs an asset ID, placement, dimensions, format, source/provenance, rights status, factual-copy approval, QA result and owner approval.
