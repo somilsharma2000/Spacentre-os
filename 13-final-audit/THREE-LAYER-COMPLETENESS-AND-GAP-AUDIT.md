@@ -191,3 +191,10 @@ Vendor feature-page review (Fresha, Zenoti) was used only to validate common spa
 - Owner configuration and CA/legal decisions: pending.
 
 The documentation and research handoff is stronger; the application remains not production-ready.
+
+
+## 11. Asset and identifier verification delta — 2026-12-18
+- Inspected Library binary `Black Scissor Spa Brand Identity Board.png` (1536×1024; SHA-256 `d0e595583afb28dd33d7a1e03c6855c54210aed47b514e8930660bb8a947bc90`). Exact B3 logo composition is visible within the composite; standalone transparent logo export remains unlocated.
+- Inspected standalone `Luxurious Warmly Lit Spa Retreat.png` (1672×941; SHA-256 `9b7783e070fe718256f276ed4cb5e7bf202073be21cae8b81a95bfe75dcb8f4c`). This is the accepted wide desktop hero candidate. Both are Library sources, not yet Git binary assets.
+- Added `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`; it maps D01–D22 to S01–S22 and new WF IDs to existing Core Workflow A–F. The existing S01–S22 screen IDs remain canonical; the earlier reserved SCR namespace is superseded.
+- Requirement-level source import and API/entity/test crosswalk remain pending. The current `BS-Dxx-nnn` ranges are reserved only; they are not evidence of complete atomic traceability.
