@@ -36,3 +36,10 @@
 | R-026 | Integration sync overwrites canonical booking/payment/consent data | Critical | Explicit field ownership, version checks, conflict queue, append-only audit and reconciliation; never silent last-write-wins for money/booking/consent | Open |
 | R-027 | Public website publishes unverified location, hours, service, price or treatment claims | High | Owner evidence/approval gate and publication checklist; keep unconfigured facts hidden or clearly unavailable | Open |
 | R-028 | Agency-style team chart is mistaken for actual staff/agents | Medium | Label roles as capabilities; report actual tool/agent instantiation only with runtime evidence; independent human approval for high-risk work | Open |
+
+
+| R-029 | Technology sprawl increases cost and operational burden | High | Use single-business modular monolith, one ORM, one queue strategy, dependency adoption ADR, license/advisory review and measured need; no premature microservices/Redis/Kubernetes | Open |
+| R-030 | Incomplete booking/payment state transitions cause paid-but-unconfirmed or double allocation | Critical | Implement separate booking/payment state machines, DB constraints, idempotency, webhook reconciliation and real PostgreSQL concurrency tests | Open |
+| R-031 | Unknown owner configuration is silently replaced by plausible defaults | High | Use Owner Discovery Register; draft/unconfigured state; explicit owner/CA/legal activation gates | Open |
+| R-032 | Asset ingestion or crop changes approved B3 artwork | High | Immutable source preservation, SHA-256, crop provenance, no redraw/vector trace/recolour; visual owner comparison | Open |
+| R-033 | New documentation IDs conflict with older canonical requirement/screen IDs | High | Reconcile ID mapping before implementation; preserve existing IDs and record supersession/mapping | Open |
