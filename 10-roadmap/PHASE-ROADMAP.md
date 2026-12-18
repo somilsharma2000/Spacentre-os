@@ -355,3 +355,7 @@ See `13-final-audit/REPOSITORY-AUDIT-2026-12-18.md` for the latest source-tree i
 
 ## Agency delivery and website/integration dependencies — 2026-12-18
 The agency-grade blueprint, public website/two-way sync, Integration Hub and frontend specifications are canonical inputs for future phases. Add gates in order: recover/approve brand source assets; owner discovery; architecture and data/API ownership; secure auth/RBAC; booking vertical slice; POS/finance; website CMS and booking funnel; provider integrations; SEO/reviews; growth automation; AI. Do not parallelize tasks with unresolved shared schema/API dependencies. Google review integration is not a launch dependency if API ownership/scopes are unavailable; use a compliant official review link/manual workflow instead.
+
+
+## Architecture and team traceability addendum — 2026-12-18
+Use the canonical workflow registry, three-layer experience architecture, navigation/domain ownership map, 22-domain requirements traceability master, benchmark-to-test mapping and delivery squad model linked from README and MUSE-START-HERE. These artifacts clarify the single Black Scissor Spa product architecture; they do not alter the meaning or sequence of roadmap Phase 0–11. Workstream parallelization must respect shared schema/API and transactional dependencies. Documentation IDs require reconciliation before implementation.
