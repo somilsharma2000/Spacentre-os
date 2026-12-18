@@ -144,3 +144,11 @@ Each component needs states: default, hover, focus, active, disabled, loading, s
 - Final vector master and export pack: **Not yet produced**.
 - Trademark review: **Not yet completed**.
 - Website/app/OS brand implementation: **Not yet implemented**.
+
+## 11. Owner decision supersession — 2026-12-18
+
+The earlier exploratory instructions in Sections 3 and 9 to explore multiple logo directions and ask which monogram/wordmark style the owner prefers are **superseded**. The owner selected **Concept B, variation B3**. Do not reopen logo exploration unless the owner explicitly asks.
+
+B3 must remain exactly as the owner-approved original artwork. No AI recreation, redraw, reinterpretation, letterform/ribbon/leaf/wordmark/layout alteration or substitution is allowed. The exact original source binary is not yet in the repository; do not use the unapproved draft SVGs as production artwork. See BRAND-ASSET-MANIFEST.md and MASTER-BRAND-DNA-AND-AI-PROMPTS.md.
+
+The owner also accepted the overall Brand Visual Board direction after Devil's Advocate review. This does not approve generated logo recreations or establish final production colour, font licence, accessibility, print or real-world mockup readiness. See BRAND-VISUAL-BOARD-AUDIT-AND-APPROVAL.md.
