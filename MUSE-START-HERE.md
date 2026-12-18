@@ -146,3 +146,8 @@ Before website or end-to-end product implementation, read `13-final-audit/MUSE-W
 
 ## Latest reconciliation and scope correction — 2026-12-18
 Read `13-final-audit/REPOSITORY-RECONCILIATION-AND-OWNER-DECISIONS-2026-12-18.md` before further execution. Binding Phase-1 scope is massage spa only; salon/hair/nails/makeup/general beauty references are superseded. Repository stays public by owner decision, but exact street address and phone numbers are omitted from current tracked docs pending verification/publication approval. One repo is the source of truth; do not create one giant duplicate master document. Do not merge PR #1; it is the older branch. Current handoff branch is `docs/master-os-muse-execution-upgrade`.
+
+
+## Owner-operated Admin Control Plane — added 2026-12-18
+
+Read `13-final-audit/ADMIN-CONTROL-PLANE-PERMISSIONS-INTEGRATIONS-AND-API-MANAGEMENT.md` before implementing settings, RBAC, provider integrations, API credentials, webhooks, automation controls or AI settings. The binding intent is that normal business and provider configuration is manageable from authenticated Admin; infrastructure/root secrets remain protected outside ordinary UI. Implement server-side least-privilege authorization, audit, approval, secret isolation, provider-neutral adapters, health verification and the acceptance tests in that specification. Never show a provider as connected merely because credentials were entered.
