@@ -40,3 +40,13 @@ Added to branch `docs/master-os-muse-execution-upgrade`:
 - Three-layer audit updated to distinguish documentation gaps now addressed from remaining implementation/evidence gaps.
 
 No runtime application code, database, backend, authentication, integrations or live business workflows were implemented by this update. No CI/test run is claimed. Planning IDs are not production contracts until reconciled with existing specifications.
+
+
+## Technical and business-model alignment upgrade — 2026-12-18
+- Added `03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md` with single-business modular monolith recommendation, PostgreSQL/ORM/queue/auth/validation/UI/testing/accessibility/observability choices, no-go list and adoption gate.
+- Added `05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md` covering booking/resource, payment, customer/consent, stock, communications, AI and service session lifecycles.
+- Added `00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md` with 24 real-world decisions and activation controls.
+- Added `04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md` for exact accepted asset ingestion without logo redraw/regeneration.
+- Updated decision/risk/status registers, README, MUSE-START-HERE and MUSE-EXECUTION-PACK. Current handoff branch is explicitly named.
+- Web research references include official Next.js authentication/testing/production guidance, PostgreSQL constraints/transactions, Prisma-vs-Drizzle, pg-boss and Playwright accessibility. Recommendations are not installed dependencies or live test results.
+- No runtime application code, provider connection, production data, package installation or CI pass is claimed.
