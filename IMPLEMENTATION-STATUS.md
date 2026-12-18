@@ -68,3 +68,5 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Added frontend engineering specification covering admin, public website, customer self-service, staff mobile, typed API, component system, accessibility, performance and tests.
 - Updated existing master brand, SEO, integration and execution authorities with the new requirements and links.
 - All added content is design/engineering specification only. No live website, Google review connection, provider connection, two-way sync, production brand export or functional backend is claimed. CI/build status must be checked independently.
+
+- Added two editable SVG draft artworks under `public/brand/drafts/`: primary lockup and favicon concept. They are explicitly draft reconstructions based on the approved written direction, not the recovered original image and not owner-approved final assets. Designer QA, exact-reference recovery and owner approval remain open.
