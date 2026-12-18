@@ -134,3 +134,9 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - B3 exact composition is visible in the board; standalone transparent logo binary remains unlocated. The hero source is standalone and suitable as a desktop hero candidate.
 - Neither source has been committed to the Git binary tree by this documentation update. Asset ingestion is still pending.
 - Added canonical ID crosswalk D01–D22 ↔ S01–S22 ↔ WF IDs; existing S01–S22 remain canonical. Atomic requirement source import and API/entity/test mapping remain pending.
+
+
+## Atomic requirements and UX protocol — 2026-12-18 (documentation only)
+- Allocated first stable atomic IDs in `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`: 88 total requirements (4 for each of 22 domains plus 6 cross-domain invariants).
+- Added D01–D22/S01–S22/WF ID crosswalk and role-based usability test protocol.
+- Requirement IDs are designed, not implemented; exhaustive source import and API/entity/test execution remain pending. No user testing has been conducted.
