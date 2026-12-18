@@ -3,7 +3,7 @@
 Repository: https://github.com/somilsharma2000/Spacentre-os
 Latest documentation handoff branch: docs/master-os-muse-execution-upgrade
 Previous source branch: docs/autonomous-delivery-operating-model (reconcile only; do not use as the latest handoff)
-Product: Black Scissor Spa — single-business Spa & Salon Business OS.
+Product: Black Scissor Spa — single-business Massage Spa Business OS.
 
 This is an execution handoff, not another planning request. Inspect, implement, test, verify, commit and report. Read this with the Master Agent Execution Directive and all relevant source-of-truth specifications.
 
@@ -14,8 +14,8 @@ This is an execution handoff, not another planning request. Inspect, implement, 
 3. Palette: Onyx Black #0B0B0B, Champagne Bronze #B8995B, Warm Beige #E9D8C6, Ivory #F9F6F2. Supporting Deep Mocha #3B2A1F and Sage Olive #7A8F6A. Bronze restrained; contrast and print QA still required.
 4. Type roles: Playfair Display for display/headings, Montserrat for marketing/subheadings, Inter for admin/body/UI. Check licensing and glyph coverage. Avoid unpinned remote font imports in production.
 5. Public website is not implemented. app/page.tsx is an admin preview shell. Public website must own /; admin shell moves to /admin.
-6. Working address transcription: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Owner-selected transcription; map pin/postcode pending.
-7. Phone candidates: 0141-2236455 and 9664332173. Do not publish until current spa ownership/control is verified.
+6. An owner-sourced street-address transcription exists in project context. Keep exact street address out of this public repository; verify map pin/postcode and owner publication approval before public use.
+7. Phone candidates exist in owner-supplied source material. Keep exact numbers out of this public repository; verify current ownership/control and owner publication approval before use.
 8. Unknown: opening hours, verified email/domain/social handles, exact legal entity, service catalogue, prices, durations, offers, policies, staff details and genuine reviews.
 9. The boards contain synthetic placeholders: +91 98765 43210, connect@blackscissorspa.in, www.blackscissorspa.in, @blackscissorsspa, 4.7/128 reviews, 24 bookings, ₹56,800 revenue, 87% utilization, 30% OFF and sample membership benefits. Never publish these as facts.
 10. Repository is the single source of truth. Do not merge PR #1 or push to main unless owner authorizes it. Do not deploy, purchase services, connect providers or publish listings without owner approval.
@@ -61,7 +61,7 @@ Homepage order:
 1. Responsive header with B3, nav and Book Appointment.
 2. Hero with HTML headline, concise support copy, CTA(s), accepted photo and safe space.
 3. Verified trust/value strip only.
-4. Services cards: candidate Body Spa/Massage, Hair Care, Skin Care/Facial, Salon Services; match final catalogue.
+4. Services cards: massage-spa modalities only; exact names and service descriptions require owner approval. Do not add salon, hair, nail, makeup or unrelated beauty services.
 5. Featured treatments with approved descriptions, inclusions, duration and price only when available.
 6. About/brand story.
 7. Gallery with accepted generated photos; mark them illustrative, not actual premises.
