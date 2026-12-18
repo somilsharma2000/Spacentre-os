@@ -11,6 +11,9 @@ A single-business, spa-specific Business Operating System intended to connect cu
 This repository is the source of truth for product decisions and engineering evidence. A documented design is not an implementation. A code change is not tested. A passing test is not production verification. No feature may be marked live without evidence.
 
 ## Start here
+1. [Muse build architecture and phase playbook](13-final-audit/MUSE-BUILD-ARCHITECTURE-AND-PHASE-PLAYBOOK.md) — binding implementation direction for Muse.
+2. [Production completion master register](13-final-audit/PRODUCTION-COMPLETION-MASTER-REGISTER.md) — actual gaps and release evidence gates.
+3. [Muse start here](MUSE-START-HERE.md) — agent entry point.
 1. [Project constitution](00-governance/PROJECT-CONSTITUTION.md)
 2. [Master product blueprint](01-product-blueprint/MASTER-PRODUCT-BLUEPRINT.md)
 3. [Decision register](00-governance/DECISION-REGISTER.md)
