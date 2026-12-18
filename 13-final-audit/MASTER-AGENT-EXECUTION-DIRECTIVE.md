@@ -1020,3 +1020,6 @@ This latest owner instruction supersedes earlier recovery-only, source-missing, 
 
 
 See 13-final-audit/MUSE-EXECUTION-PACK.md for the latest owner-approved asset decision and implementation handoff. That pack supersedes earlier recovery-only statements.
+
+## Required first-read entry point — 2026-12-18
+Before any implementation, read `MUSE-START-HERE.md`. It is the concise operational entry point and points to the binding design lock, Muse execution pack and domain specifications. The final owner-approved B3/asset direction in `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` supersedes any older C3, logo-recovery, alternate-bronze or re-generation wording. Do not ask the owner for a separate ZIP or repeated instructions.
