@@ -1,7 +1,8 @@
 # Muse Execution Pack — Black Scissor Spa (Binding)
 
 Repository: https://github.com/somilsharma2000/Spacentre-os
-Working branch: docs/autonomous-delivery-operating-model
+Latest documentation handoff branch: docs/master-os-muse-execution-upgrade
+Previous source branch: docs/autonomous-delivery-operating-model (reconcile only; do not use as the latest handoff)
 Product: Black Scissor Spa — single-business Spa & Salon Business OS.
 
 This is an execution handoff, not another planning request. Inspect, implement, test, verify, commit and report. Read this with the Master Agent Execution Directive and all relevant source-of-truth specifications.
@@ -130,3 +131,14 @@ Report objective, files changed, actual binaries copied and checksums, routes/UI
 7. Implement backend/database/auth and workflows in dependency order.
 8. QA, security, accessibility and deployment gates.
 9. External providers last, with owner approval.
+
+
+## Latest handoff update — 2026-12-18
+Read `MUSE-START-HERE.md` first. Current documentation handoff branch is `docs/master-os-muse-execution-upgrade`. Before implementation, read and reconcile:
+- `03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md`
+- `05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md`
+- `00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md`
+- `04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md`
+- Three-layer architecture, workflow registry, benchmark traceability, D01–D22 requirements master and delivery workstream model linked from README.
+
+The stack document is a researched recommendation, not approval to install packages or purchase providers. The first implementation spike must validate PostgreSQL booking constraints, ORM migrations, auth/DAL, and PostgreSQL-backed background jobs with actual versions and CI. Do not adopt Prisma 8 release candidate, Redis, NestJS as a duplicate API server, microservices or an AI framework without an ADR and measured reason. Keep the system single-business, modular-monolith-first.
