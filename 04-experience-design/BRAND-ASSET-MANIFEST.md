@@ -66,3 +66,22 @@ Two editable SVG draft files have now been committed on the PR branch:
 - `public/brand/drafts/black-scissor-spa-favicon-draft.svg` — compact monogram/favicon concept.
 
 These are original vector draft reconstructions based on the approved written composition, **not recovered copies of the original generated raster** and not final approved logo masters. The letterforms use system serif fallbacks; final typography, interlocking geometry, leaf/ribbon craft, optical spacing, small-size rendering, contrast and print behavior require designer QA and owner approval. Do not move them to an approved asset folder or use as final public brand artwork until approved. Keep exact original reference recovery open.
+
+## 9. Owner clarification — exact selected master (2026-12-18)
+
+**Selected logo:** Concept B, variation **B3**. This supersedes ambiguous references to Concept C/C3 or a generic BS direction.
+
+**Immutable master rule:** B3 is the approved master artwork. Do not redraw, reinterpret, regenerate, trace into a new interpretation, alter, simplify, stylize, or replace its B/S letter geometry, interlocking relationship, ribbon path, leaf position, wordmark, SPA descriptor, proportions or composition. Every future placement must use the exact supplied B3 source file unchanged. If the exact source artwork is unavailable, stop logo export work and request/recover the original; do not substitute the draft SVGs.
+
+The repository's two files in public/brand/drafts/ are unapproved draft reconstructions only. They are not B3 masters, must not be used in website/social/print/UI production, and must not be relabelled as approved. Keep them quarantined in drafts/ until the owner explicitly decides their disposition after exact source recovery.
+
+The conversation contains B3 presentation-board references, but a presentation-board image is not the same as an isolated original logo master. Do not crop or extract a mockup and claim it is the source/vector master.
+
+## 10. Brand Visual Board V1.0 audit disposition
+
+- Owner accepted the overall visual direction after Devil's Advocate review.
+- Acceptance applies to the direction and specification, not to AI-rendered logo variations, fake contact details, illustrative mockups, sampled colour accuracy, font licensing, print readiness or real business premises.
+- Proposed digital palette for working mockups only: Onyx Black #0B0B0B, Champagne Bronze #B8995B, Warm Beige #E9D8C6, Ivory #F9F6F2. Values remain provisional pending exact source sampling and contrast/print checks.
+- Proposed type roles: Playfair Display (display/headings), Montserrat (marketing/subheadings), Inter (Spa OS UI/body). Font licence, weight, glyph coverage (including Hindi/Devanagari if required) and rendering must be checked before production embedding.
+- Board imagery and brand applications are references/mockups, not evidence of actual premises, staff, uniforms, packaging, signage or products.
+- Record the detailed audit in BRAND-VISUAL-BOARD-AUDIT-AND-APPROVAL.md.
