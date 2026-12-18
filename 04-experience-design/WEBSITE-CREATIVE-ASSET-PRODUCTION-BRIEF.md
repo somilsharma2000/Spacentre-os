@@ -1,9 +1,9 @@
 # Website Creative Asset Production Brief — Black Scissor Spa
 
 **Category:** 03 — Website Creative Assets  
-**Status:** Production brief approved for bounded design work; individual assets require owner approval.  
+**Status:** Owner-approved creative direction. B3 and generated photography are accepted; binary ingestion and technical QA remain.  
 **Brand source:** MASTER-BRAND-DNA-AND-AI-PROMPTS.md  
-**Logo source:** exact owner-approved Concept B / B3 master only. If unavailable, leave logo-safe space and mark SOURCE ASSET REQUIRED.
+**Logo source:** accepted generated Concept B / B3 artwork and variations from the owner-shared brand boards. Crop carefully if needed and label raster crops accurately. No external recovery blocker.
 
 ## 1. Scope
 
@@ -105,8 +105,7 @@ The accepted generated B3 artwork and variations are final creative sources. The
 - Visual approach: warm amber/bronze light, ivory linens, dark negative space on the left for later approved copy and exact B3 logo placement.
 - Embedded logo/text: none by design.
 - Business representation: illustrative concept only; not a photograph of the actual Black Scissor Spa premises.
-- Status: generated preview awaiting owner review; not yet owner-approved and not committed as a binary repository asset.
-- Required next step: owner review. If approved, create a separately composed mobile version and complete image QA/export. Do not proceed to the next website asset family before approval.
+- Status: owner accepts the generated spa photography/hero direction. The source binary is not yet committed in Git. Muse must use the existing accepted image from shared project assets, not regenerate it. Create a separately composed mobile version only if the existing approved set has no suitable portrait composition.
 
 # OWNER CLARIFICATION — CATEGORY 03 HOMEPAGE AND ASSET SOURCE (2026-12-18)
 
