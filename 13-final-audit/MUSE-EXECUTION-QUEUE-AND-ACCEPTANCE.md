@@ -88,3 +88,7 @@ Stop affected task for missing owner policy, ambiguous business identity, unknow
 
 ## Muse completion report
 For each MQ task report: branch/base SHA; task IDs; files changed; requirement/workflow/screen/benchmark IDs; decisions made vs pending; exact commands; CI/test links; artifacts/screenshots; security/accessibility findings; known limitations; rollback; owner sign-off; status. Never summarize planned work as implemented.
+
+
+## Canonical ID source
+Use `09-quality-assurance/CANONICAL-ID-CROSSWALK.md` before creating IDs. Existing S01–S22 are canonical; the reserved SCR namespace in earlier planning text is superseded. Existing D01–D22 and Core Workflow A–F remain authoritative source identifiers.
