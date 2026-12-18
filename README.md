@@ -183,3 +183,10 @@ The MVP is spa-first and single-business. Do not implement multi-tenant SaaS, ma
 
 - [Atomic Business Requirements Register (D01–D22 + cross-domain)](09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md)
 - [UX Research & Usability Validation Plan](04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md)
+
+
+## Latest scope and repository reconciliation
+- [Repository reconciliation, massage-spa scope correction, merge decision and owner activation gates](13-final-audit/REPOSITORY-RECONCILIATION-AND-OWNER-DECISIONS-2026-12-18.md)
+- [Website and complete product acceptance contract](13-final-audit/MUSE-WEBSITE-AND-PRODUCT-COMPLETION-CONTRACT.md)
+
+**Binding Phase-1 scope:** massage spa only. Older salon, hair care, nails, makeup and general beauty references are superseded. This repository is the single source of truth, not one monolithic document. Do not merge PR #1; see the reconciliation record for current branch facts and merge gate.
