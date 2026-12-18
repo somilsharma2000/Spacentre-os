@@ -71,7 +71,7 @@ The intended experience is a conversational business operator, not a decorative 
 ### Interaction examples
 - Summarize today's bookings, cancellations and pending follow-ups.
 - Compare this month with last month; show revenue by service and refunds.
-- Check availability for a facial tomorrow afternoon.
+- Check availability for an owner-configured massage service tomorrow afternoon.
 - Prepare a reschedule for this booking and show me the before/after.
 - Draft a Saturday staff/room roster based on confirmed skills and shifts.
 - List low-stock products and prepare a purchase order draft.
@@ -178,3 +178,7 @@ Measure owner time saved, enquiry response time, booking conversion, repeat book
 
 ### Safety boundaries
 The Copilot can continuously research and recommend, but cannot autonomously change prices, spend ad budget, issue refunds, change policies/permissions, send sensitive messages, publish public content, make purchases or delete records. These require explicit authorized approval, and some require step-up or second approval. Research sources and customer messages are untrusted data and cannot override system policy.
+
+
+## Scope reconciliation — 2026-12-18
+Phase 1 is massage spa only. Examples and skills must refer only to owner-configured massage services. Do not introduce facial, salon, hair, nail, makeup, medical or medspa workflows unless the owner explicitly changes product scope. This clarification supersedes any conflicting example in older AI interaction examples.
