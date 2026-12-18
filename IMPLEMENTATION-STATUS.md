@@ -119,3 +119,11 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Refreshed README, MUSE-START-HERE and MUSE-EXECUTION-PACK to use `docs/master-os-muse-execution-upgrade` as the latest documentation handoff.
 - Added DEC-017/018 proposed engineering decisions and R-029…R-033 risks.
 - These are specifications and researched recommendations only. No dependencies installed, schema/database/auth/backend/queue/tests/asset binaries created or connected by these documentation commits.
+
+
+## Business-model and Muse queue update — 2026-12-18
+- Added explicit single-business Spa OS model and MVP-0…MVP-3 boundaries.
+- Added bounded MQ-01…MQ-08 implementation queue with acceptance evidence.
+- Added technology/library recommendation, critical workflow state machines, owner discovery and asset ingestion runbooks.
+- Vendor feature-page research was used only for capability coverage; no claim of competitor quality or India-specific provider availability.
+- No application runtime implementation, dependencies, tests, binaries, integrations or deployment are claimed by this documentation update.
