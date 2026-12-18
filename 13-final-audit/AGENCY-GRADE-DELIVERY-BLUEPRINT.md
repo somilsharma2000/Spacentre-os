@@ -154,7 +154,7 @@ Never treat a document, mockup, generated asset, code merge, passing build, stag
 ### H. SEO, GEO and reputation
 - [ ] Keyword/topic research based on real services and service area.
 - [ ] Unique helpful page per genuine service; no doorway/city-page spam.
-- [ ] LocalBusiness/BeautySalon/Spa schema only when factual and schema-eligible.
+- [ ] Use only an accurate schema.org type appropriate to the verified massage-spa business (evaluate DaySpa/Spa/LocalBusiness eligibility at implementation time); never use BeautySalon schema unless owner later expands scope.
 - [ ] Name/address/phone consistency after owner verification.
 - [ ] Google Business Profile category, services, photos, hours and booking URL after access/owner approval.
 - [ ] Review request flow only to genuine customers; no gating, incentives or fake reviews.
