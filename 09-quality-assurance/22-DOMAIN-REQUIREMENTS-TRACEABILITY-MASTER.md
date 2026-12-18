@@ -78,3 +78,12 @@ Until code evidence exists, API/entity/screen/test references are not to be mark
 ## Completion gate
 
 A domain is not complete because its row is filled. It is complete only when all applicable requirements have a verified end-to-end path from user task to persisted state, permission, audit, failure recovery, automated test, operational monitoring and owner acceptance. Domain completion is the weakest required critical workflow, not an average score.
+
+
+## Atomic requirement allocation — 2026-12-18
+The first controlled atomic requirements are now allocated in `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`:
+- Four stable IDs per domain: BS-D01-001…BS-D22-004.
+- Six cross-domain requirements BS-X-001…BS-X-006.
+- Each requirement has an observable acceptance outcome and initial test ID.
+- These are Designed requirements. They are not yet fully cross-linked to actual implemented API operations, physical DB tables, automated tests or owner acceptance.
+- Preserve IDs; if source reconciliation finds duplicate/overlapping rules, map and supersede explicitly rather than renumbering.
