@@ -97,3 +97,13 @@ Minimum review:
 ## 7. Current dependency
 
 The exact B3 source image/vector is not yet present in the audited repository. Website background production may proceed without the logo; final logo placement and any brand lockup export must wait for exact source recovery.
+
+## 8. First hero concept preview — generated 2026-12-18
+
+- Asset ID: BSS-WEB-HERO-001
+- Subject: illustrative premium spa treatment room, wide desktop composition.
+- Visual approach: warm amber/bronze light, ivory linens, dark negative space on the left for later approved copy and exact B3 logo placement.
+- Embedded logo/text: none by design.
+- Business representation: illustrative concept only; not a photograph of the actual Black Scissor Spa premises.
+- Status: generated preview awaiting owner review; not yet owner-approved and not committed as a binary repository asset.
+- Required next step: owner review. If approved, create a separately composed mobile version and complete image QA/export. Do not proceed to the next website asset family before approval.
