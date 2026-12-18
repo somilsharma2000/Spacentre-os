@@ -167,3 +167,14 @@ These are Black Scissor Spa-specific architecture/specification artifacts. WF ID
 - `05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md`: detailed state and failure rules for booking, payments, identity/consent, inventory, communications, AI actions and service delivery.
 - `00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md`: 24 owner/professional discovery decisions; unknown real-business facts must remain draft/unconfigured.
 - `04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md`: exact B3/photo asset ingestion, hashing, derivatives and approval evidence; no redraw or regeneration.
+
+
+## Business model and final execution control
+- [Business Model Validation & MVP Boundary](01-product-blueprint/BUSINESS-MODEL-VALIDATION-AND-MVP-BOUNDARY.md)
+- [Technology Stack & Library Decisions](03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md)
+- [Critical Workflow State Machines](05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md)
+- [Owner Discovery & Configuration Register](00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md)
+- [Approved Asset Ingestion Runbook](04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md)
+- [Muse Execution Queue & Acceptance Gates](13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md)
+
+The MVP is spa-first and single-business. Do not implement multi-tenant SaaS, marketplace, medical/medspa, enterprise payroll or autonomous financial actions without separate owner decisions.
