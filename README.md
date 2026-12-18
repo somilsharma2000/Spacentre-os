@@ -108,3 +108,9 @@ The approved BS monogram direction is preserved. The original generated logo/das
 - [Brand asset manifest](04-experience-design/BRAND-ASSET-MANIFEST.md)
 
 The website and admin must use one authoritative Spa OS backend; two-way sync must be explicit, field-owned, idempotent, reconciled and permission/consent-safe. All providers are configured under Administration → Settings → Integrations. Specifications do not imply implementation or live connection.
+
+
+### Draft logo artwork (not final approval)
+- [Primary BS logo SVG draft](public/brand/drafts/black-scissor-spa-primary-draft.svg)
+- [BS favicon SVG draft](public/brand/drafts/black-scissor-spa-favicon-draft.svg)
+These are editable vector draft reconstructions based on the approved written direction. They are not the recovered original image or final approved logo masters. See the Brand Asset Manifest for QA and approval gates.
