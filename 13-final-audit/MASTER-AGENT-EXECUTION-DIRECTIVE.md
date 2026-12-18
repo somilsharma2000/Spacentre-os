@@ -1023,3 +1023,19 @@ See 13-final-audit/MUSE-EXECUTION-PACK.md for the latest owner-approved asset de
 
 ## Required first-read entry point — 2026-12-18
 Before any implementation, read `MUSE-START-HERE.md`. It is the concise operational entry point and points to the binding design lock, Muse execution pack and domain specifications. The final owner-approved B3/asset direction in `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` supersedes any older C3, logo-recovery, alternate-bronze or re-generation wording. Do not ask the owner for a separate ZIP or repeated instructions.
+
+
+
+## CANONICAL THREE-LAYER / WORKFLOW / TEAM TRACEABILITY ADDENDUM — 2026-12-18
+
+The following documents are now required implementation authorities alongside the existing domain decomposition and screen/API specifications:
+- `05-business-domains/WORKFLOW-REGISTRY.md` — canonical spa workflow IDs WF-001…WF-036.
+- `04-experience-design/THREE-LAYER-EXPERIENCE-ARCHITECTURE.md` — role journeys and screen acceptance contract.
+- `03-architecture/THREE-LAYER-NAVIGATION-AND-INFORMATION-ARCHITECTURE.md` — module ownership and cross-layer dependencies.
+- `09-quality-assurance/22-DOMAIN-REQUIREMENTS-TRACEABILITY-MASTER.md` — D01–D22 requirement baseline.
+- `09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md` — proposed metrics and executable evidence requirements.
+- `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md` — capability teams, dependency-aware parallelization and independent Devil's Advocate.
+
+Before broad execution, reconcile all IDs against existing canonical specs; do not create duplicate screens, entities, requirements or workflows. Keep the three product layers distinct from roadmap Phase 0–11 and execution Phase A–M. Reserved IDs are planning baselines until mapped.
+
+Team roles are capability requirements, not proof of actual hires. Owner and qualified human reviewers retain policy, financial, legal, security and release approval boundaries. Parallelize only independent work; serialize shared schema/contracts, booking/payment integrity, migrations and release-critical work.
