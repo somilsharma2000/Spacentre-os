@@ -137,6 +137,6 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 
 
 ## Atomic requirements and UX protocol — 2026-12-18 (documentation only)
-- Allocated first stable atomic IDs in `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`: 88 total requirements (4 for each of 22 domains plus 6 cross-domain invariants).
+- Allocated first stable atomic IDs in `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`: 94 total requirements (88 domain requirements plus 6 cross-domain invariants).
 - Added D01–D22/S01–S22/WF ID crosswalk and role-based usability test protocol.
 - Requirement IDs are designed, not implemented; exhaustive source import and API/entity/test execution remain pending. No user testing has been conducted.
