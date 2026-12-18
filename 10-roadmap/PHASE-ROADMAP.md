@@ -69,9 +69,9 @@ Business discovery means learning how this particular spa actually operates befo
 - Map every feature to an owner outcome and one canonical module.
 
 ### Brand identity and visual design (must happen before production UI coding)
-- Explore multiple original Black Scissor Spa logo directions; owner selects/refines one before finalization.
-- Define logo lockups, icon/monogram, clear space, minimum sizes, monochrome and light/dark variants.
-- Define color palette with accessible contrast, typography, spacing, grid, borders, shadows, radii, icon style, imagery and motion.
+- Preserve the owner-approved Concept B / B3 logo as immutable; do not explore, generate, redraw or reinterpret alternative logos.
+- Prepare only exact-source B3 placements/exports that preserve the approved artwork; record raster/vector truth, crop provenance, clear space, minimum sizes and approved light/dark variants.
+- Apply the locked palette (#0B0B0B, #B8995B, #E9D8C6, #F9F6F2), Playfair Display / Montserrat / Inter role mapping, and validate contrast, spacing, grid, borders, shadows, radii, icon style, imagery and motion.
 - Decide the product's visual personality: premium, calm, modern, clean, trustworthy and easy for non-technical staff.
 - Create reusable UI components: buttons, inputs, tables, cards, navigation, calendar, status, dialogs, notifications and charts.
 - Create key screen mockups/prototypes for Owner, Manager, Front Desk and Staff; validate tablet and mobile use.
