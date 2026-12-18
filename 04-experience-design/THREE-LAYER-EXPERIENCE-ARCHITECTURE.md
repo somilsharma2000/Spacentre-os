@@ -40,19 +40,36 @@ These are role archetypes, not evidence of current hires. Owner must confirm sta
 5. Staff day → shift → assigned schedule → room/equipment checklist → service → consumable usage → incident/escalation → shift close.
 
 ## Screen contract
-Every screen receives a stable SCR ID and maps to role, layer, route, task/outcome, entry/exit, source-of-truth data and freshness, actions/API/permission/audit event, validation/state transitions, destructive confirmation, empty/error/offline states, responsive layout, accessibility, privacy-safe analytics, tests, owner acceptance and evidence.
+Every screen maps to role, layer, route, task/outcome, entry/exit, source-of-truth data and freshness, actions/API/permission/audit event, validation/state transitions, destructive confirmation, empty/error/offline states, responsive layout, accessibility, privacy-safe analytics, tests, owner acceptance and evidence.
 
-Initial screen families (planning IDs; reconcile existing canonical IDs before coding):
-- SCR-001..009: Owner Command Center, Today, approvals, alerts, daily close, action tracker, reports, assistant, settings.
-- SCR-010..019: Customer search/profile/history/consent, lead inbox/pipeline, call/message history, customer self-service.
-- SCR-020..029: Services, booking calendar/detail/availability, staff schedule/profile, room/equipment, check-in, service session, room turnover.
-- SCR-030..039: POS, invoice, payment, refund, expenses, ledger, reconciliation, cash close, finance reports, tax settings.
-- SCR-040..049: Packages, memberships, gift cards, loyalty, inventory, stock movement, purchase orders, suppliers, stock count, wastage.
-- SCR-050..059: Website, SEO/local presence, campaigns, social calendar, creative approval, publishing status, reviews, feedback, complaints, referrals.
-- SCR-060..069: Integrations, provider health, webhook events, automation rules, queue/DLQ, audit log, roles, privacy requests, backup/restore, system health.
-- SCR-070..079: AI Copilot, evidence drawer, action approval, evaluation dashboard, private assistant, improvement backlog, incident center, help/training, onboarding, accessibility preferences.
+Canonical existing screen IDs from `ADMIN-PANEL-SCREEN-SPECIFICATION.md` are S01–S22. Preserve these IDs; do not introduce a parallel SCR namespace.
 
-Do not duplicate or renumber existing IDs. Reconcile with ADMIN-PANEL-SCREEN-SPECIFICATION.md and UX-AND-NAVIGATION-SPECIFICATION.md before implementation.
+| Existing ID | Canonical screen | Layer / role emphasis |
+|---|---|---|
+| S01 | Command Center | Intelligence / Owner |
+| S02 | Booking Calendar | Operations / Owner, Manager, Reception |
+| S03 | Quick Booking / Booking Detail | Operations / Reception, Customer |
+| S04 | Customer 360 | Operations / Reception, Manager |
+| S05 | Leads & Reception Inbox | Growth / Reception |
+| S06 | Services & Pricing | Operations / Owner, Manager |
+| S07 | Staff & Shifts | Operations / Manager |
+| S08 | Rooms, Equipment & Facilities | Operations / Manager, Staff |
+| S09 | Service Delivery / Front Desk | Operations / Reception, Therapist |
+| S10 | POS & Checkout | Operations / Reception |
+| S11 | Finance & Reconciliation | Operations / Owner, Finance |
+| S12 | Inventory & Procurement | Operations / Manager, Staff |
+| S13 | Packages, Memberships & Loyalty | Operations / Owner, Reception |
+| S14 | Growth Studio | Growth / Marketing, Owner |
+| S15 | Customer Success & Reputation | Growth / Manager, Reception |
+| S16 | Website & Booking Experience | Growth / Marketing, Customer |
+| S17 | Reports & Analytics | Intelligence / Owner, Manager |
+| S18 | Automation Centre | Shared control / Owner, Manager |
+| S19 | Integrations Hub | Shared Administration / Owner, Technical Admin |
+| S20 | Users, Roles & Administration | Shared Administration / Owner, Technical Admin |
+| S21 | AI Copilot | Intelligence / authorized roles |
+| S22 | Owner Personal Assistant (private) | Intelligence / Owner only |
+
+Public customer routes (home, services, about, gallery, contact, enquiry/booking, privacy/terms) are separately mapped in the public website specification; the 22 admin screens do not replace the public sitemap.
 
 ## Experience quality
 - Conduct task-based usability tests with owner, manager, receptionist and staff; personas remain hypotheses until validated.
