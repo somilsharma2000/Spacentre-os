@@ -70,3 +70,12 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - All added content is design/engineering specification only. No live website, Google review connection, provider connection, two-way sync, production brand export or functional backend is claimed. CI/build status must be checked independently.
 
 - Added two editable SVG draft artworks under `public/brand/drafts/`: primary lockup and favicon concept. They are explicitly draft reconstructions based on the approved written direction, not the recovered original image and not owner-approved final assets. Designer QA, exact-reference recovery and owner approval remain open.
+
+## Brand and creative production update — 2026-12-18
+
+- Owner-selected logo: Concept B / B3; immutable exact-source rule recorded in the brand manifest and master brand DNA.
+- Brand Visual Board V1.0 overall direction: owner-accepted after Devil's Advocate review; production validation remains pending.
+- Added brand audit/approval record and website creative asset production brief.
+- The SVG files under public/brand/drafts/ remain unapproved reconstructions; they are not final B3 logo assets and must not be used in production.
+- First homepage hero background concept generated for owner review; it is illustrative, not the actual spa premises, not yet approved and not yet committed as a binary repository asset.
+- Binary creative exports and exact original B3 source are not yet present in the repository. Do not report the brand asset pack or Category 3 as complete.
