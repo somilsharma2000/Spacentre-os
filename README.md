@@ -157,3 +157,5 @@ Use branch `docs/master-os-muse-execution-upgrade` as the current documentation-
 - [Benchmark-to-test traceability](09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md)
 
 These are Black Scissor Spa-specific architecture/specification artifacts. WF IDs and requirement ID ranges are planning baselines, not implemented workflows. Reconcile screen IDs and requirement IDs against existing canonical specs before coding. Runtime implementation and verification remain separate gates.
+
+- [Delivery squad, specialist roles, parallel workstreams and Devil's Advocate review](11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md)
