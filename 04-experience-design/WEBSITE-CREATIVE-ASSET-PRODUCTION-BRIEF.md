@@ -107,3 +107,47 @@ The exact B3 source image/vector is not yet present in the audited repository. W
 - Business representation: illustrative concept only; not a photograph of the actual Black Scissor Spa premises.
 - Status: generated preview awaiting owner review; not yet owner-approved and not committed as a binary repository asset.
 - Required next step: owner review. If approved, create a separately composed mobile version and complete image QA/export. Do not proceed to the next website asset family before approval.
+
+# OWNER CLARIFICATION — CATEGORY 03 HOMEPAGE AND ASSET SOURCE (2026-12-18)
+
+B3 and the generated logo variations / spa photography in the owner-shared boards are accepted. Do not require external original logo recovery. Do not generate replacements. Ingest existing binaries into the repo, preserve sources and optimize derivatives.
+
+## Public homepage structure
+
+1. Header: B3 logo, Home, Services, About, Gallery, Contact, Book Appointment.
+2. Hero: editorial serif headline, concise support copy, primary booking CTA, secondary contact CTA, accepted treatment-room / massage photography. Keep text as HTML, not baked into the image.
+3. Trust strip: only verified statements; no invented therapist credentials, hygiene certifications or guarantees.
+4. Services overview: candidate groups Body Spa/Massage, Hair Care, Skin Care/Facial, Salon Services; confirm exact catalogue and labels before public price/booking claims.
+5. Featured treatments: descriptions, inclusions, duration and prices only from approved service records.
+6. About / brand story.
+7. Gallery: accepted generated photos, later actual premises photos clearly distinguished.
+8. Offers / packages / membership: hidden until owner-approved live terms exist. Board's 30% OFF and sample membership benefits are mockup-only.
+9. Genuine reviews only from permitted, approved source; no synthetic rating/count.
+10. Location/contact: address is owner-selected transcription, map pin/postcode pending verification. Phone candidates 0141-2236455 and 9664332173 require ownership verification. Hours/email/domain/social remain unknown.
+11. FAQ: approved policies only.
+12. Footer: verified contact channels, privacy/terms, navigation and booking.
+
+## Hero implementation
+
+- Desktop composition target 1920×900; mobile separately art-directed around 1080×1350. Never stretch desktop for mobile.
+- Dark negative space for headline and logo; photographic focal point on right; warm amber/bronze lighting and ivory linens.
+- Use actual accepted B3 artwork; no generic lotus/scissors replacement.
+- Keep copy and CTA in HTML; never bake fake text, phone, logo, signage, offers or badges into generated photography.
+- Use Next Image with dimensions/sizes, hero priority for LCP, lazy-load below-fold images, alt text for meaningful images and empty alt for decorative imagery.
+- Test 360, 390, 430, tablet, 1366 and 1920 widths; verify crop, focus, contrast and no horizontal overflow.
+
+## Route split — current website gap
+
+Current app/page.tsx is an admin preview shell, not a public marketing website. The public website is not implemented.
+- Public website owns /, /services, /services/[slug], /about, /gallery, /contact, /book, /privacy, /terms.
+- Move existing admin preview to /admin and nested admin routes. Preserve no-live-data safeguards.
+- Keep one shared brand token system and shared B3 assets.
+- Booking CTA must not imply live booking until availability, booking integrity, confirmation and cancellation policies work end-to-end. Until then use a clearly labelled enquiry/request flow.
+
+## Homepage acceptance gates
+
+- Exact accepted B3 asset used consistently; no substitute logo.
+- No synthetic ratings, reviews, offer, phone, email, domain, social handle, staff claims, prices, duration or availability.
+- Mobile and desktop are art-directed separately.
+- Metadata, canonical, sitemap, robots, OG and local schema contain verified facts only.
+- Lint, typecheck, build, visual, accessibility, keyboard, image and link checks pass before claiming implementation.
