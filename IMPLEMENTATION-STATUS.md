@@ -59,3 +59,12 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Critical asset finding: audited Git tree had no original logo/dashboard/brand-board binaries. Historical filenames are recorded in manifest; exact originals must be recovered from authorized conversation attachments or reattached. No replacement has been falsely labelled as the approved original.
 - These are documentation/specification changes only. Admin UI remains a preview shell; no new backend, authentication, database, real workflows, logo export files, or screen implementation is claimed. Tests/build were not run for this documentation-only update.
 - Branch: `docs/autonomous-delivery-operating-model`; PR #1 remains unmerged. Main remains unchanged.
+
+
+## Agency-grade expansion — 2026-12-18 (PR branch only)
+- Added agency delivery blueprint with executive, creative, product, engineering, growth, QA, security, finance and independent Devil's Advocate workstreams plus a comprehensive deliverable checklist.
+- Added public website sitemap/page templates, customer journeys, SEO/GEO, CMS governance, booking funnel and website↔OS two-way sync contract.
+- Added Admin → Settings → Integrations specification, provider capability matrix, Google Business Profile/reviews safeguards, field ownership, webhook/outbox, conflict/retry/reconciliation/disconnect behavior.
+- Added frontend engineering specification covering admin, public website, customer self-service, staff mobile, typed API, component system, accessibility, performance and tests.
+- Updated existing master brand, SEO, integration and execution authorities with the new requirements and links.
+- All added content is design/engineering specification only. No live website, Google review connection, provider connection, two-way sync, production brand export or functional backend is claimed. CI/build status must be checked independently.
