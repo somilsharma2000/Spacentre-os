@@ -58,3 +58,11 @@ The dashboard concept is a visual direction only: Command Center with schedule, 
 
 ## 7. Release gate
 Do not mark Brand Assets as Implemented/Verified until the actual original reference has been recovered, final editable vector artwork exported, all variants checked at practical sizes, colour/contrast and print proofs reviewed, fonts licensed, provenance recorded and owner has approved final exports. A screenshot or generated raster is not a vector master.
+
+
+## 8. Draft vector artwork created in repository — owner review required
+Two editable SVG draft files have now been committed on the PR branch:
+- `public/brand/drafts/black-scissor-spa-primary-draft.svg` — stacked primary lockup concept.
+- `public/brand/drafts/black-scissor-spa-favicon-draft.svg` — compact monogram/favicon concept.
+
+These are original vector draft reconstructions based on the approved written composition, **not recovered copies of the original generated raster** and not final approved logo masters. The letterforms use system serif fallbacks; final typography, interlocking geometry, leaf/ribbon craft, optical spacing, small-size rendering, contrast and print behavior require designer QA and owner approval. Do not move them to an approved asset folder or use as final public brand artwork until approved. Keep exact original reference recovery open.
