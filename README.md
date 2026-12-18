@@ -159,3 +159,11 @@ Use branch `docs/master-os-muse-execution-upgrade` as the current documentation-
 These are Black Scissor Spa-specific architecture/specification artifacts. WF IDs and requirement ID ranges are planning baselines, not implemented workflows. Reconcile screen IDs and requirement IDs against existing canonical specs before coding. Runtime implementation and verification remain separate gates.
 
 - [Delivery squad, specialist roles, parallel workstreams and Devil's Advocate review](11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md)
+
+
+
+## Technology, workflow, discovery and asset authorities — 2026-12-18
+- `03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md`: recommended modular-monolith architecture, dependency shortlist, no-go technologies, adoption gate and research links. These are recommendations, not installed dependencies or final provider approvals.
+- `05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md`: detailed state and failure rules for booking, payments, identity/consent, inventory, communications, AI actions and service delivery.
+- `00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md`: 24 owner/professional discovery decisions; unknown real-business facts must remain draft/unconfigured.
+- `04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md`: exact B3/photo asset ingestion, hashing, derivatives and approval evidence; no redraw or regeneration.
