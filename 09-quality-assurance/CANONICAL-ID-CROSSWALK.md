@@ -9,9 +9,9 @@
 - Admin screens: S01–S22 in `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md`.
 - Core workflow headings: A–F in `05-business-domains/CORE-WORKFLOWS.md` (not numbered WF IDs).
 - API/data contracts: logical API families and entity groups in `03-architecture/DATA-MODEL-AND-API-CONTRACTS.md`; no final versioned OpenAPI operations or physical schema IDs verified.
-- Existing requirement matrix is capability/test-category based and does not expose a complete stable atomic requirement-ID catalogue.
+- Existing requirement matrix was capability/test-category based. A first atomic catalogue is now allocated in `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md` (four IDs per domain, plus six cross-domain IDs). It is a controlled first pass, not yet exhaustive of every source clause.
 
-Therefore WF-001…WF-036 and BS-Dxx-nnn are new index identifiers, not replacements for prior numbered IDs. SCR-001… namespace must not be used; canonical screens are S01–S22.
+WF-001…WF-036 are new workflow registry IDs linked to existing Core Workflow A–F and D01–D22. BS-D01-001…BS-D22-004 and BS-X-001…BS-X-006 are now allocated atomic requirement IDs. They supplement, not replace, source specifications. SCR-001… namespace must not be used; canonical screens are S01–S22.
 
 ## 2. Domain-to-screen crosswalk
 
@@ -91,3 +91,7 @@ Do not infer final physical schema directly from the logical entity list.
 - [ ] No duplicate or conflicting requirement/screen/workflow IDs.
 - [ ] API/data operations are real contracts, not guessed from names.
 - [ ] Independent Devil's Advocate review completed for booking, money, privacy, inventory and AI.
+
+
+## 7. Atomic requirement allocation update
+The first requirement register is now live at `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`. It allocates four stable requirements per domain and six cross-domain invariants, each with acceptance and initial test IDs. MQ-01 must continue extracting any additional atomic clauses from all source documents and map them to these IDs or add new IDs only after duplicate/conflict review. Existing IDs must never be renumbered.
