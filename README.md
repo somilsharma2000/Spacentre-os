@@ -3,7 +3,7 @@
 **Project codename:** Spacentre OS  
 **Business:** Black Scissor Spa  
 **Repository:** https://github.com/somilsharma2000/Spacentre-os  
-**Status:** Documentation plus initial frontend foundation; not production-ready.
+**Status:** Planning/specification plus initial frontend preview shell; not build-complete or production-ready.
 
 A single-business, spa-specific Business Operating System intended to connect customer acquisition, enquiries, bookings, front desk, service delivery, customer relationships, payments, finance, inventory, workforce, reputation, marketing and controlled AI assistance.
 
@@ -29,11 +29,12 @@ This repository is the source of truth for product decisions and engineering evi
 16. [Technical research addendum](02-research/RESEARCH-ADDENDUM-2026-12-18.md)
 
 ## Current project state
+- Authoritative production gap and release evidence register: [Production Completion Master Register](13-final-audit/PRODUCTION-COMPLETION-MASTER-REGISTER.md). This is the current implementation truth; read it before treating any capability as complete.
 - Product scope and operating principles: documented baseline.
 - External research: initial source-backed baseline; several account-, location- and provider-specific checks remain open.
 - Business discovery: incomplete. Services, prices, duration, rooms, staff, policies and hours must be confirmed by the owner.
 - Architecture: proposed; executable backend architecture and runtime verification remain pending.
-- Application code: initial Next.js admin shell exists; GitHub Actions install, typecheck and production build passed through run 37. Browser/E2E verification is not evidenced. Backend, database and real workflows remain unimplemented.
+- Application code: only an initial Next.js admin preview shell exists. Latest audited branch head has no verified CI run/status; the current CI is install/typecheck/build only. No lockfile, automated test suite, backend, database, authentication or real business workflows are implemented.
 - Integrations: not connected.
 - Production readiness: **NOT READY**.
 
