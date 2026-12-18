@@ -51,3 +51,11 @@ Synthetic board placeholders that must not be published: +91 98765 43210, connec
 4. Create optimized derivatives separately; retain originals.
 5. Record SHA-256, size, dimensions, format, source, crop coordinates, illustrative status and owner approval.
 6. Verify every path in local build. If inaccessible, request exact missing filename; never regenerate.
+
+## Additional standalone approved hero source found in conversation assets
+- Filename: `a_luxurious_spa_treatment_room_interior_moody_war.png`
+- Description: wide landscape premium spa treatment room; deliberately dark negative-space area on left; massage bed and warm amber-lit vanity/shelves on right; ivory linens, bronze fixtures, candle, amber bottle, flower and greenery.
+- Intended use: desktop homepage hero source (not yet committed to Git binary tree).
+- Status: owner accepts this generated visual direction. Use the existing image; do not regenerate. Create a separately composed mobile version only if no accepted portrait source is present.
+- Do not use the 320px preview as a production image. Do not upscale a low-resolution crop to claim high resolution.
+- Other accepted photography subjects (reception, treatment room, facial, massage, products) are visible in the generated visual boards. Extract/crop only when the binary board is accessible and the crop resolution is sufficient. Record parent board and crop bounds.
