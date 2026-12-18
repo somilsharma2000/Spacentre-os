@@ -128,9 +128,9 @@ If a command cannot run because environment/tool access is missing, record `NOT 
 
 ### Phase C — Brand asset production
 Use `04-experience-design/MASTER-BRAND-DNA-AND-AI-PROMPTS.md` as the brand source.
-- Reconstruct approved logo as clean vector paths; do not auto-trace noisy raster artefacts without inspection.
-- Deliver SVG source, transparent PNG, PDF vector export, stacked/horizontal/monogram, black/white/reversed and favicon/app-icon variants.
-- Verify spelling, small-size legibility, clear space, contrast and print proof.
+- Use the accepted generated B3 artwork and generated logo variations as the approved creative source. Do not regenerate or redesign the mark.
+- Ingest accepted source binaries into the repository, preserve them unchanged, and create documented crops/optimized derivatives. Label raster crops accurately.
+- Vectorization is optional future design work only if separately approved; it is not a prerequisite to implement the website or OS.
 - Select licensed fonts and record licence evidence.
 - Sample exact colour tokens from owner-approved reference, then validate WCAG contrast and print reproduction.
 - Build an asset manifest with version, source, creator, licence, consent/release, dimensions and approval state.
