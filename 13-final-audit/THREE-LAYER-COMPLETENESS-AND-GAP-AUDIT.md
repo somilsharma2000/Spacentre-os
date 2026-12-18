@@ -198,3 +198,10 @@ The documentation and research handoff is stronger; the application remains not 
 - Inspected standalone `Luxurious Warmly Lit Spa Retreat.png` (1672×941; SHA-256 `9b7783e070fe718256f276ed4cb5e7bf202073be21cae8b81a95bfe75dcb8f4c`). This is the accepted wide desktop hero candidate. Both are Library sources, not yet Git binary assets.
 - Added `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`; it maps D01–D22 to S01–S22 and new WF IDs to existing Core Workflow A–F. The existing S01–S22 screen IDs remain canonical; the earlier reserved SCR namespace is superseded.
 - Requirement-level source import and API/entity/test crosswalk remain pending. The current `BS-Dxx-nnn` ranges are reserved only; they are not evidence of complete atomic traceability.
+
+
+## 12. Atomic requirement and UX validation update — 2026-12-18
+- Added `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`: first stable allocation of four requirements per D01–D22 plus six cross-domain invariants, each with acceptance criteria and initial test IDs.
+- Added `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`: explicit D01–D22 ↔ S01–S22 ↔ WF registry mapping; existing S01–S22 remain canonical.
+- Added `04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md`: real role-based research protocol, critical tasks, metrics and accessibility matrix.
+- Requirement coverage is improved but not exhaustive: MQ-01 must still import all remaining atomic MUST/SHALL clauses from specialist docs and map actual API/entity/test IDs. User sessions have not been conducted.
