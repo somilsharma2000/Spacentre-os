@@ -158,3 +158,11 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Branch protection is disabled on this branch. Do not merge PR #1; it targets main from a different older branch. No merge/deploy was performed.
 - Added `13-final-audit/PRODUCTION-COMPLETION-MASTER-REGISTER.md` as the authoritative exhaustive implementation and release evidence register. It supersedes older status summaries wherever they conflict with this live-branch re-audit.
 - Current verdict remains **NOT BUILD-COMPLETE / NOT PRODUCTION-READY**. The register lists P0 foundation, core operational vertical slice, growth, automation, AI, integrations, security/compliance, operational readiness and owner discovery gates.
+
+
+## Admin control plane specification — 2026-12-18
+- Added `13-final-audit/ADMIN-CONTROL-PLANE-PERMISSIONS-INTEGRATIONS-AND-API-MANAGEMENT.md`.
+- Specifies owner-managed business settings, team/roles/permissions, provider registry and connection lifecycle, API clients, webhook security, notification/automation/AI controls, approvals, system health and audit screens.
+- Defines least-privilege RBAC/ABAC boundaries, secret isolation, credential rotation, provider health states, failure recovery and 17 automated acceptance tests.
+- Linked from `MUSE-START-HERE.md`.
+- **Documentation only:** no settings screens, RBAC runtime, secret vault, integration adapters, API credential service or webhook processor are claimed implemented or verified.
