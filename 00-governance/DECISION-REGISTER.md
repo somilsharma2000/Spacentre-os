@@ -41,3 +41,8 @@
 ## Owner-confirmed decisions — 2026-12-18
 - Repository visibility: PUBLIC by owner choice. No visibility change is authorized by this decision. Any future change requires a separate explicit instruction.
 - Business address source: use the existing signboard transcription as the working address. This does not mean the map pin or contact numbers have been independently verified. Next actions are map-pin matching, phone ownership confirmation and owner-approved opening-hours/entrance details before public local SEO or listing publication.
+
+
+| DEC-020 | Preserve owner-approved BS logo and visual direction | Owner-approved 2026-12-18 | Interlocking BS monogram, flowing champagne-bronze ribbon, restrained leaf, BLACK SCISSOR serif wordmark and tracked SPA descriptor; deep black/champagne bronze/warm ivory. Do not redesign without owner instruction. Exact reference binaries were not present in audited Git tree; recover original attachment before claiming asset delivery. Exact colour values and final export pack remain pending. |
+| DEC-021 | Canonical complete domain and admin-screen specifications | Approved scope consolidation | `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md` and `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md` are the canonical indexes. They are design specifications, not implementation evidence. |
+| DEC-022 | Independent Devil's Advocate review | Approved governance requirement | Feature author cannot approve own high-risk work. Record objections and residual risks; qualified human review remains required for security, legal, tax and production release. |
