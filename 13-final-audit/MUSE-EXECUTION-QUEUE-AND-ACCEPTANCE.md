@@ -92,3 +92,8 @@ For each MQ task report: branch/base SHA; task IDs; files changed; requirement/w
 
 ## Canonical ID source
 Use `09-quality-assurance/CANONICAL-ID-CROSSWALK.md` before creating IDs. Existing S01–S22 are canonical; the reserved SCR namespace in earlier planning text is superseded. Existing D01–D22 and Core Workflow A–F remain authoritative source identifiers.
+
+
+## Atomic requirements and UX research update
+- First atomic catalogue now exists: `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md` (4 per D01–D22 + 6 cross-domain). MQ-01 must import remaining source clauses and add only reviewed IDs.
+- Usability protocol now exists: `04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md`. MQ-04 must conduct actual sessions and retests; a written protocol is not validation evidence.
