@@ -125,3 +125,7 @@ The MVP is spa-first and single-business. Do not implement multi-tenant SaaS, ma
 
 ## Required execution queue
 Use `13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md` as the bounded task queue. Start with MQ-01 reconciliation, MQ-02 owner discovery preparation, MQ-03 asset search, MQ-04 experience validation and MQ-05 technical spike in parallel only where safe. MQ-07 core vertical slice is blocked until the relevant owner decisions, architecture contracts and tests are ready. Do not jump directly to AI or external integrations.
+
+
+## Canonical ID rule
+Read `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`. Existing domain IDs D01–D22 and admin screen IDs S01–S22 remain authoritative. Existing Core Workflow sections A–F remain in place. New WF and BS-D requirement IDs are indexing baselines only until reconciled. Do not invent a second screen namespace.
