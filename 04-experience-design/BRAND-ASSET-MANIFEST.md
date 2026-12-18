@@ -85,3 +85,32 @@ The conversation contains B3 presentation-board references, but a presentation-b
 - Proposed type roles: Playfair Display (display/headings), Montserrat (marketing/subheadings), Inter (Spa OS UI/body). Font licence, weight, glyph coverage (including Hindi/Devanagari if required) and rendering must be checked before production embedding.
 - Board imagery and brand applications are references/mockups, not evidence of actual premises, staff, uniforms, packaging, signage or products.
 - Record the detailed audit in BRAND-VISUAL-BOARD-AUDIT-AND-APPROVAL.md.
+
+## OWNER CLARIFICATION — FINAL BRAND/ASSET DECISION (2026-12-18)
+
+This latest owner instruction supersedes earlier recovery-only, source-missing, no-logo-use and regenerate/recreate restrictions in this document and related project documents.
+
+- Concept B variation B3 is final.
+- The generated B3 logo, generated logo variations, brand boards and subsequent generated spa photography are accepted creative assets for this project.
+- Do not ask the owner to recover or re-upload an external original logo as a prerequisite. Do not block website or brand implementation on that.
+- Do not invent a new logo direction or generate replacements. Reuse the accepted B3 artwork and generated photography from the owner-shared assets. If only a composite board exists, crop the selected artwork carefully without redesigning it. Record raster crop as raster; never claim it is editable vector.
+- The exact binary image files still need to be copied into the repository. This is asset ingestion, not artwork generation.
+- Muse must not launch image generation for the existing logo or photography. If a specific binary is inaccessible, report its exact filename and request that file only.
+
+
+## Accepted owner-shared visual families
+
+- B3 primary lockup and generated logo variations.
+- Reception/interior, treatment room, facial treatment, body massage and spa product still-life photography.
+- Dark marble, warm stone, leaf-shadow and bronze wave textures.
+- Botanical dividers and iconography.
+- Business card, towel, product label, uniform and packaging mockups.
+- Website hero, service-card, social and promotional visual references.
+
+Preserve source boards unchanged under public/brand/source/boards/. Copy individual generated photos and logo variants to public/brand/source/ and create optimized derivatives separately. Record parent source, crop coordinates, dimensions and checksum.
+
+**Mockup-data warning:** boards contain synthetic figures and placeholders: 4.7 rating/128 reviews, 24 bookings, ₹56,800 revenue, 87% utilization, 30% offer, sample membership benefits, sample names, QR code, email, domain, social handle and +91 98765 43210. None is verified business data. Never publish these values.
+
+Working owner-selected address transcription: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Map pin/postcode not yet verified.
+
+Phone candidates: 0141-2236455 and 9664332173. Do not publish until current business ownership/control is verified. Opening hours, email, domain and social handles remain unverified.
