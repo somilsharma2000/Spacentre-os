@@ -140,3 +140,9 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Allocated first stable atomic IDs in `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md`: 94 total requirements (88 domain requirements plus 6 cross-domain invariants).
 - Added D01–D22/S01–S22/WF ID crosswalk and role-based usability test protocol.
 - Requirement IDs are designed, not implemented; exhaustive source import and API/entity/test execution remain pending. No user testing has been conducted.
+
+
+## Reconciliation update — 2026-12-18
+- Phase-1 scope corrected to massage spa only; older salon/hair/nails/makeup/general beauty scope is superseded by DEC-029.
+- Public repo current-tree contact/address redaction and merge decision are recorded in `13-final-audit/REPOSITORY-RECONCILIATION-AND-OWNER-DECISIONS-2026-12-18.md`.
+- No website/backend/auth/database/real operational workflow completion is claimed. The latest documentation commit has not yet been confirmed by a CI run.
