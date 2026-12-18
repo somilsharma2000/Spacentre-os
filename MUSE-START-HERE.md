@@ -98,3 +98,15 @@ Do not treat planning IDs as existing production contracts. First reconcile with
 
 ## Team and workstream execution
 Read `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md` before creating broad task plans. It defines capability-based team roles, parallel-safe work, serialized dependencies, human approval boundaries and mandatory Devil's Advocate review. Do not claim these roles are hired; identify human review dependencies explicitly.
+
+
+
+## Technology, workflow, discovery and asset authorities — 2026-12-18
+- `03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md`: recommended modular-monolith architecture, dependency shortlist, no-go technologies, adoption gate and research links. These are recommendations, not installed dependencies or final provider approvals.
+- `05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md`: detailed state and failure rules for booking, payments, identity/consent, inventory, communications, AI actions and service delivery.
+- `00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md`: 24 owner/professional discovery decisions; unknown real-business facts must remain draft/unconfigured.
+- `04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md`: exact B3/photo asset ingestion, hashing, derivatives and approval evidence; no redraw or regeneration.
+
+
+## Current working branch — owner-approved documentation handoff
+**Use:** `docs/master-os-muse-execution-upgrade` as the latest documentation handoff branch for this task. It is based on the approved documentation line and is 0 commits behind main at last comparison. Do not switch to the older `docs/autonomous-delivery-operating-model` branch for new work without reconciling commits first. Do not merge or push to main without owner approval.
