@@ -35,9 +35,9 @@ These are composite boards, not individual final exports. Preserve originals and
 
 ## Business data status
 
-Working address transcription: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Map pin and postcode pending verification.
+An owner-sourced street-address transcription exists in project context. Exact street address is intentionally omitted from this public repository; map pin and postcode remain unverified.
 
-Phone candidates: 0141-2236455 and 9664332173; do not publish until current ownership/control is verified.
+Phone candidates exist in owner-supplied source material. Exact numbers are intentionally omitted from this public repository pending verification and publication approval.
 
 Unknown: opening hours, map pin, postcode, email, domain, social handle, legal entity, services, prices, durations, offers, staff credentials, policies and genuine reviews.
 
