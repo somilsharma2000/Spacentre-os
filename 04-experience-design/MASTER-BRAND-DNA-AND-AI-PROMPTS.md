@@ -214,3 +214,7 @@ Only approved source assets go in `approved/`; generated explorations stay in `d
 - Final SVG logo and print proof.
 - Campaign goals, budget, target geography, booking link and offer terms.
 - Image/model/property releases and music/video licensing process.
+
+
+## Agency creative production and identity governance
+The creative director must use this document and the approved brand reference as the source of truth. Build a complete identity system: logo lockups, palette, type, iconography, photo direction, graphic language, motion, layout, tone of voice, copy rules, social templates, website art direction, service menu, brochures, gift/membership collateral, signage and digital campaign kits. Keep original references immutable; label explorations DRAFT; only owner-approved files enter approved assets. All images require source/licence/consent and accurate representation. AI-generated mood imagery must never be presented as actual premises, staff, customers or treatment outcomes. No unlicensed fonts, stock photos, video or music. Preserve the approved BS monogram/ribbon/leaf/wordmark/SPA composition; no unrelated redesign.
