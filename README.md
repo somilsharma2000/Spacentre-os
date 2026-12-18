@@ -180,3 +180,6 @@ These are Black Scissor Spa-specific architecture/specification artifacts. WF ID
 The MVP is spa-first and single-business. Do not implement multi-tenant SaaS, marketplace, medical/medspa, enterprise payroll or autonomous financial actions without separate owner decisions.
 
 - [Canonical ID Crosswalk (D01–D22, S01–S22, WF registry)](09-quality-assurance/CANONICAL-ID-CROSSWALK.md)
+
+- [Atomic Business Requirements Register (D01–D22 + cross-domain)](09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md)
+- [UX Research & Usability Validation Plan](04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md)
