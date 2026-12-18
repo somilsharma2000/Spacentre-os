@@ -116,7 +116,7 @@ B3 and the generated logo variations / spa photography in the owner-shared board
 1. Header: B3 logo, Home, Services, About, Gallery, Contact, Book Appointment.
 2. Hero: editorial serif headline, concise support copy, primary booking CTA, secondary contact CTA, accepted treatment-room / massage photography. Keep text as HTML, not baked into the image.
 3. Trust strip: only verified statements; no invented therapist credentials, hygiene certifications or guarantees.
-4. Services overview: candidate groups Body Spa/Massage, Hair Care, Skin Care/Facial, Salon Services; confirm exact catalogue and labels before public price/booking claims.
+4. Massage-spa service overview only. Do not add hair care, salon, nails, makeup or unrelated beauty categories. Exact massage modalities and labels require owner-approved catalogue.
 5. Featured treatments: descriptions, inclusions, duration and prices only from approved service records.
 6. About / brand story.
 7. Gallery: accepted generated photos, later actual premises photos clearly distinguished.
