@@ -166,3 +166,10 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Defines least-privilege RBAC/ABAC boundaries, secret isolation, credential rotation, provider health states, failure recovery and 17 automated acceptance tests.
 - Linked from `MUSE-START-HERE.md`.
 - **Documentation only:** no settings screens, RBAC runtime, secret vault, integration adapters, API credential service or webhook processor are claimed implemented or verified.
+
+
+## Business intelligence and growth intelligence specification — 2026-12-18
+- Added `06-ai-copilot/BUSINESS-INTELLIGENCE-GROWTH-AND-CONTINUOUS-IMPROVEMENT-BLUEPRINT.md`.
+- Specifies Operations/Growth/Intelligence relationship, owner command centre, domain-level intelligence opportunities, governed metric definitions, recommendation/experiment lifecycle, AI skill orchestration, Admin controls and evaluation/release gates.
+- Linked from `MUSE-START-HERE.md`.
+- **Documentation only:** no analytics warehouse, metric engine, forecasting, recommendation runtime, experimentation service, AI agent or automated decision is claimed implemented.
