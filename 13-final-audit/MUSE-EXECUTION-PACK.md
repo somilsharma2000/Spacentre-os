@@ -5,7 +5,7 @@ Latest documentation handoff branch: docs/master-os-muse-execution-upgrade
 Previous source branch: docs/autonomous-delivery-operating-model (reconcile only; do not use as the latest handoff)
 Product: Black Scissor Spa — single-business Massage Spa Business OS.
 
-This is an execution handoff, not another planning request. Inspect, implement, test, verify, commit and report. Read this with the Master Agent Execution Directive and all relevant source-of-truth specifications.
+This is an execution handoff, not another planning request. Inspect, implement, test, verify, commit and report. The binding implementation map is `MUSE-BUILD-ARCHITECTURE-AND-PHASE-PLAYBOOK.md`; the actual gaps and release evidence are in `PRODUCTION-COMPLETION-MASTER-REGISTER.md`. Read both before implementation. Muse builds the website, CRM, lifecycle, backend, database, automations and AI; the owner is not expected to supply technical architecture.
 
 ## 1. Latest owner decisions
 
@@ -146,3 +146,8 @@ The stack document is a researched recommendation, not approval to install packa
 
 ## Latest business-model and Muse execution instructions
 The current branch is `docs/master-os-muse-execution-upgrade`. Read `01-product-blueprint/BUSINESS-MODEL-VALIDATION-AND-MVP-BOUNDARY.md` and `13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md` before implementation. Execute MQ-01…MQ-08 with the stated dependencies. Do not expand into multi-tenant SaaS, marketplace, medical/medspa, enterprise payroll or autonomous money movement. The technology guide is a recommendation and research record, not approval to install every library or purchase services.
+
+
+## Implementation architecture and phase authority
+
+Follow `MUSE-BUILD-ARCHITECTURE-AND-PHASE-PLAYBOOK.md` for the target architecture, module boundaries, data integrity rules, UI/UX rules, automation/AI architecture, resource skills, phased build order, common failure modes and definition of done. Follow `PRODUCTION-COMPLETION-MASTER-REGISTER.md` for the complete gap list and release gates. Do not treat this execution pack alone as sufficient technical detail, and do not produce another high-level plan instead of implementation.
