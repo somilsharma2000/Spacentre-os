@@ -110,3 +110,18 @@ Read `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md` before creating broad ta
 
 ## Current working branch — owner-approved documentation handoff
 **Use:** `docs/master-os-muse-execution-upgrade` as the latest documentation handoff branch for this task. It is based on the approved documentation line and is 0 commits behind main at last comparison. Do not switch to the older `docs/autonomous-delivery-operating-model` branch for new work without reconciling commits first. Do not merge or push to main without owner approval.
+
+
+## Business model and final execution control
+- [Business Model Validation & MVP Boundary](01-product-blueprint/BUSINESS-MODEL-VALIDATION-AND-MVP-BOUNDARY.md)
+- [Technology Stack & Library Decisions](03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md)
+- [Critical Workflow State Machines](05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md)
+- [Owner Discovery & Configuration Register](00-governance/OWNER-DISCOVERY-AND-CONFIGURATION-REGISTER.md)
+- [Approved Asset Ingestion Runbook](04-experience-design/ASSET-INGESTION-AND-PROVENANCE-RUNBOOK.md)
+- [Muse Execution Queue & Acceptance Gates](13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md)
+
+The MVP is spa-first and single-business. Do not implement multi-tenant SaaS, marketplace, medical/medspa, enterprise payroll or autonomous financial actions without separate owner decisions.
+
+
+## Required execution queue
+Use `13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md` as the bounded task queue. Start with MQ-01 reconciliation, MQ-02 owner discovery preparation, MQ-03 asset search, MQ-04 experience validation and MQ-05 technical spike in parallel only where safe. MQ-07 core vertical slice is blocked until the relevant owner decisions, architecture contracts and tests are ready. Do not jump directly to AI or external integrations.
