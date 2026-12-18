@@ -143,3 +143,16 @@ Before adding a dependency, record: exact problem, alternatives including no dep
 - Next.js instrumentation: https://nextjs.org/docs/app/guides/instrumentation
 
 These links are research inputs, not endorsements or proof of compatibility. Re-check release channels, advisories, licensing and current docs at implementation time.
+
+
+## 14. Security and release-channel recheck — 2026-12-18
+- Repository package.json pins Next.js `16.5.3`. A December 15, 2026 security advisory reported fixes for the listed Next.js 16 vulnerabilities from `16.5.2` onward; the currently pinned `16.5.3` is above that fixed floor. This is a version comparison only, not a full dependency audit or proof that the app is secure. Recheck the official Next.js security advisories and package lock at implementation/release.
+- If deployed on Netlify, also verify the Next.js adapter version; the cited advisory notes a separate adapter fix. Hosting provider is not yet selected, so do not assume Netlify.
+- Prisma ORM 8 remains a release candidate in the current official release-status page; Prisma 7 is still maintained. Keep the production recommendation on Prisma 7 unless a later stable Prisma 8 release is verified and a migration spike justifies it.
+- Existing package.json has no lockfile at audit time. Generate a genuine lockfile using the chosen package manager, commit it, and use deterministic CI install (`npm ci` only if npm is chosen). Do not fabricate lockfile content.
+- Next.js 16 authentication documentation recommends using a maintained auth library and centralizing secure authorization near data access. Follow this rather than hand-rolling session cryptography or relying on route/UI guards.
+
+Sources:
+- Next.js security update summary (Dec 15, 2026): https://www.netlify.com/changelog/2026-12-15-nextjs-security-vulnerabilities/
+- Prisma ORM release status: https://www.prisma.io/docs/orm/release-status
+- Next.js authentication guide: https://nextjs.org/docs/app/guides/authentication
