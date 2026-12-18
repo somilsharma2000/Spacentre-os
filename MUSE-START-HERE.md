@@ -138,3 +138,7 @@ Read `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`. Existing domain IDs D01�
 
 ## Website and whole-product completion contract — 2026-12-18
 Before website or end-to-end product implementation, read `13-final-audit/MUSE-WEBSITE-AND-PRODUCT-COMPLETION-CONTRACT.md`. It defines the public route map, homepage acceptance, website-to-OS data contracts, complete OS scope, business-fact activation gate, engineering quality and evidence required before any 100% claim. This contract does not claim implementation; it prevents mockups and placeholders being marked complete.
+
+
+## Latest reconciliation and scope correction — 2026-12-18
+Read `13-final-audit/REPOSITORY-RECONCILIATION-AND-OWNER-DECISIONS-2026-12-18.md` before further execution. Binding Phase-1 scope is massage spa only; salon/hair/nails/makeup/general beauty references are superseded. Repository stays public by owner decision, but exact street address and phone numbers are omitted from current tracked docs pending verification/publication approval. One repo is the source of truth; do not create one giant duplicate master document. Do not merge PR #1; it is the older branch. Current handoff branch is `docs/master-os-muse-execution-upgrade`.
