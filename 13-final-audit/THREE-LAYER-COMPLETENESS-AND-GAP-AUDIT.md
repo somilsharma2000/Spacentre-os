@@ -172,3 +172,22 @@ The following documentation gaps have been partially closed on branch `docs/mast
 6. Only then widen Muse implementation scope beyond bounded vertical slices.
 
 The new documents improve specification structure and handoff readiness. They do not make the repository production-ready or justify unrestricted autonomous implementation.
+
+
+## 10. Business-model and execution validation update — 2026-12-18
+
+Added:
+- `01-product-blueprint/BUSINESS-MODEL-VALIDATION-AND-MVP-BOUNDARY.md`: explicitly protects the single-business spa/salon model, maps Operations/Growth/Intelligence, sets MVP-0…MVP-3 and defers multi-tenant, marketplace, medspa/clinical, complex payroll and autonomous actions.
+- `13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md`: MQ-01…MQ-08 bounded work queue, dependencies, specialist skills, parallel-safe vs serialized tasks and acceptance evidence.
+- `03-architecture/TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md`, `05-business-domains/CRITICAL-WORKFLOW-STATE-MACHINES.md`, owner discovery and asset ingestion runbooks were added in the same upgrade.
+
+Vendor feature-page review (Fresha, Zenoti) was used only to validate common spa software capability categories (scheduling/resources, CRM, POS/payments, staff, inventory, communications, retention/reporting). Vendor claims are not independent quality ratings. The Black Scissor MVP remains deliberately narrower and single-business.
+
+### Remaining honest status
+- Requirements ID reconciliation and screen ID crosswalk: not yet performed against every source file.
+- High-fidelity screen prototypes and real user usability sessions: not performed.
+- B3/photo binary ingestion: not verified.
+- Technical spike, backend, database, auth, queue, tests, security/performance/accessibility/restore execution: not performed.
+- Owner configuration and CA/legal decisions: pending.
+
+The documentation and research handoff is stronger; the application remains not production-ready.
