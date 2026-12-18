@@ -87,3 +87,12 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Public website routes are not implemented. Admin shell must move to /admin; public marketing site must own /.
 - Category 03 homepage scope is in WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
 - Muse implementation handoff and asset intake instructions are in 13-final-audit/MUSE-EXECUTION-PACK.md.
+
+## Final owner visual lock and Muse entry point — 2026-12-18
+- Added `MUSE-START-HERE.md` as the single first-read entry point for Muse. It establishes authority order, final decisions, read list, execution queue, prohibited mistakes and completion report.
+- Added `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` with final B3 logo composition rules, canonical palette, font roles, image subjects, homepage art direction, section rhythm, public/admin visual split and anti-patterns.
+- Canonical Champagne Bronze is confirmed as `#B8995B` from the clearest accepted B3 visual board. Older `#B9895B` reference is superseded.
+- `app/globals.css` now uses canonical brand colour tokens and no longer imports DM Sans from Google Fonts. Font binaries/self-hosted font configuration still require implementation QA; CSS fallback names alone do not prove fonts are loaded.
+- Owner accepts the standalone generated hero image `a_luxurious_spa_treatment_room_interior_moody_war.png` and generated photography direction. It is dark/negative-space left with warm treatment-room focal point right; use as desktop hero source, do not regenerate.
+- **Binary limitation:** the accepted original image files are present in the conversation asset context, but this GitHub connection currently exposes text-file writes and Git blobs only as text/base64, not a direct local-file upload. No high-resolution source image has been falsely marked committed. Muse must not use a tiny preview as production hero. Keep source binary ingestion explicitly pending and do not ask owner for a general ZIP; request an exact individual asset only if absolutely required by the actual execution environment.
+- The website remains not implemented; current `app/page.tsx` remains admin preview shell until Muse performs the route split and builds public routes.
