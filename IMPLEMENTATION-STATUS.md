@@ -49,3 +49,13 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - GitHub Actions run 46 passed after that UI change: dependency install, typecheck and production build. https://github.com/somilsharma2000/Spacentre-os/actions/runs/50161910196
 - GST and DPDP research addenda were added to pricing and security/privacy specifications. These are planning inputs, not CA/legal approval.
 - Latest source tree remains a frontend shell plus documentation. No backend, auth, database, test suite or lockfile is present.
+
+
+## Consolidated scope and visual/domain audit — 2026-12-18 (PR branch only)
+- Added `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md`: 22-domain business lifecycle decomposition, state machines, target entities, cross-domain invariants, roles, discovery gaps, failure paths and independent Devil's Advocate checklist.
+- Added `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md`: 22 screen definitions, role home screens, navigation, responsive interaction states and acceptance journeys.
+- Added `04-experience-design/BRAND-ASSET-MANIFEST.md`: approved BS logo composition, required production export matrix and original visual recovery instructions.
+- Updated master execution directive with binding references, logo preservation, visual implementation, domain traceability and independent Devil's Advocate governance.
+- Critical asset finding: audited Git tree had no original logo/dashboard/brand-board binaries. Historical filenames are recorded in manifest; exact originals must be recovered from authorized conversation attachments or reattached. No replacement has been falsely labelled as the approved original.
+- These are documentation/specification changes only. Admin UI remains a preview shell; no new backend, authentication, database, real workflows, logo export files, or screen implementation is claimed. Tests/build were not run for this documentation-only update.
+- Branch: `docs/autonomous-delivery-operating-model`; PR #1 remains unmerged. Main remains unchanged.
