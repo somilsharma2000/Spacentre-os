@@ -979,3 +979,30 @@ The canonical domain and screen specifications are now:
 - README links the canonical decomposition, screen specification and asset manifest. Update implementation status and decision/risk registers when state changes.
 - Do not duplicate the same specification in new master documents. Existing specialist docs remain subordinate domain references and must be reconciled to this index.
 - Status labels remain Planned → Designed → Implemented → Tested → Verified → Released → Monitored, each backed by evidence.
+
+
+## 22. Agency-grade multi-discipline delivery and production requirements
+
+### 22.1 Delivery organisation
+Use `13-final-audit/AGENCY-GRADE-DELIVERY-BLUEPRINT.md` as the delivery operating model and checklist. Coordinate executive production, product/domain, creative direction, brand design, UX/UI, frontend, backend, data, integrations, booking, POS/finance, CRM/telephony, SEO/GEO, growth, media, copy, QA, accessibility, AppSec/privacy, DevOps/SRE, analytics, AI evaluation, customer success and spa operations workstreams. These are capability roles, not proof of actual hires or independently running agents. Owner remains final approver.
+
+### 22.2 Website and customer-facing digital product
+Use `04-experience-design/PUBLIC-WEBSITE-AND-TWO-WAY-SYNC-SPECIFICATION.md` as canonical website specification. Build premium, mobile-first, accessible, SEO-crawlable pages and a secure booking/customer self-service journey. Public pages may display only approved, verified business facts. Website must use the same backend and source-of-truth records as the admin OS; no parallel booking/customer database.
+
+### 22.3 Admin integrations hub and two-way sync
+Use `07-integrations/INTEGRATION-HUB-AND-TWO-WAY-SYNC-SPECIFICATION.md`. Every provider belongs in Administration → Settings → Integrations. The hub must explain purpose, scopes, data direction, field mapping, conflicts, sync health, retries, costs, disconnect and audit. Do not mark Connected until live account auth, scopes, webhook validation, initial sync, reconciliation and health checks pass. Google Reviews/Business Profile must use official permitted APIs or compliant links/embeds; never scrape Maps HTML or invent reviews.
+
+### 22.4 Frontend architecture
+Use `03-architecture/FRONTEND-ENGINEERING-SPECIFICATION.md` alongside backend/data contracts. Admin, public website, customer self-service and staff mobile surfaces share tokens and APIs but maintain distinct permissions and information architecture. All business validation and authorization remain server-side.
+
+### 22.5 Agency quality bar
+- No visual asset is production-approved without source, licence/consent, version, export and owner approval.
+- No website page is publishable with unverified prices, hours, address, phone, reviews, credentials, offer or treatment claim.
+- No integration is complete without both-direction tests where declared, reconciliation, revocation and failure recovery.
+- No SEO/GEO guarantee; measure actual search visibility and conversions after launch.
+- No two-way sync without field ownership, idempotency, conflict resolution, deletion/opt-out propagation and audit.
+- No role can access owner-private Personal Assistant data unless explicitly and safely designed; default deny.
+- The first release must prioritize deterministic booking/operations/checkout over voice/AI novelty.
+
+### 22.6 Required agency handover
+Every discipline delivers source files, editable assets, design specs, API/data contracts, tests, environment details, owner approvals, open risks and reproducible instructions. Muse must produce one consolidated status report linked to this repository and must not claim a deliverable based solely on a plan or prompt.
