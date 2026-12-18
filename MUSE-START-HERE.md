@@ -129,3 +129,8 @@ Use `13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md` as the bounded task 
 
 ## Canonical ID rule
 Read `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`. Existing domain IDs D01–D22 and admin screen IDs S01–S22 remain authoritative. Existing Core Workflow sections A–F remain in place. New WF and BS-D requirement IDs are indexing baselines only until reconciled. Do not invent a second screen namespace.
+
+
+## Atomic requirements and UX validation
+- Read `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md` for the first stable BS-D01…BS-D22 requirement allocation and BS-X invariants. Extend by source reconciliation; never renumber IDs.
+- Read `04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md` before finalizing screens. The protocol is ready; real owner/staff/customer sessions remain to be conducted.
