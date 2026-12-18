@@ -95,3 +95,6 @@ Before broad execution, read and reconcile:
 - `09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md` — proposed thresholds mapped to reproducible tests and release gates.
 
 Do not treat planning IDs as existing production contracts. First reconcile with current domain specs, screen IDs, API/data contracts and test matrix; document explicit mappings/conflicts. Expand reserved requirement ranges into atomic requirements. Never claim a benchmark passed without run evidence. Use Devil's Advocate review for booking integrity, payments/finance, privacy/security, inventory and AI tool actions. Keep the three product layers distinct from roadmap phases 0–11 and execution phases A–M.
+
+## Team and workstream execution
+Read `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md` before creating broad task plans. It defines capability-based team roles, parallel-safe work, serialized dependencies, human approval boundaries and mandatory Devil's Advocate review. Do not claim these roles are hired; identify human review dependencies explicitly.
