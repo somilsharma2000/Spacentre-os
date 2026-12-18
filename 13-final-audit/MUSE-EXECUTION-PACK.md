@@ -142,3 +142,7 @@ Read `MUSE-START-HERE.md` first. Current documentation handoff branch is `docs/m
 - Three-layer architecture, workflow registry, benchmark traceability, D01–D22 requirements master and delivery workstream model linked from README.
 
 The stack document is a researched recommendation, not approval to install packages or purchase providers. The first implementation spike must validate PostgreSQL booking constraints, ORM migrations, auth/DAL, and PostgreSQL-backed background jobs with actual versions and CI. Do not adopt Prisma 8 release candidate, Redis, NestJS as a duplicate API server, microservices or an AI framework without an ADR and measured reason. Keep the system single-business, modular-monolith-first.
+
+
+## Latest business-model and Muse execution instructions
+The current branch is `docs/master-os-muse-execution-upgrade`. Read `01-product-blueprint/BUSINESS-MODEL-VALIDATION-AND-MVP-BOUNDARY.md` and `13-final-audit/MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md` before implementation. Execute MQ-01…MQ-08 with the stated dependencies. Do not expand into multi-tenant SaaS, marketplace, medical/medspa, enterprise payroll or autonomous money movement. The technology guide is a recommendation and research record, not approval to install every library or purchase services.
