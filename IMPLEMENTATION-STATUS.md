@@ -127,3 +127,10 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Added technology/library recommendation, critical workflow state machines, owner discovery and asset ingestion runbooks.
 - Vendor feature-page research was used only for capability coverage; no claim of competitor quality or India-specific provider availability.
 - No application runtime implementation, dependencies, tests, binaries, integrations or deployment are claimed by this documentation update.
+
+
+## Asset and identifier audit delta — 2026-12-18
+- Located and inspected the accepted B3 composite brand board and standalone wide hero image in the user's Library; source hashes and dimensions are recorded in `ASSET-CATALOGUE-AND-PROVENANCE.md`.
+- B3 exact composition is visible in the board; standalone transparent logo binary remains unlocated. The hero source is standalone and suitable as a desktop hero candidate.
+- Neither source has been committed to the Git binary tree by this documentation update. Asset ingestion is still pending.
+- Added canonical ID crosswalk D01–D22 ↔ S01–S22 ↔ WF IDs; existing S01–S22 remain canonical. Atomic requirement source import and API/entity/test mapping remain pending.
