@@ -67,11 +67,11 @@ These are original vector draft reconstructions based on the approved written co
 
 **Selected logo:** Concept B, variation **B3**. This supersedes ambiguous references to Concept C/C3 or a generic BS direction.
 
-**Immutable master rule:** B3 is the approved master artwork. Do not redraw, reinterpret, regenerate, trace into a new interpretation, alter, simplify, stylize, or replace its B/S letter geometry, interlocking relationship, ribbon path, leaf position, wordmark, SPA descriptor, proportions or composition. Every future placement must use the exact supplied B3 source file unchanged. If the exact source artwork is unavailable, stop logo export work and request/recover the original; do not substitute the draft SVGs.
+**Immutable master rule:** B3 is the approved final artwork/direction. Do not redraw, reinterpret, regenerate, alter, simplify, stylize or replace its B/S geometry, interlocking relationship, ribbon, leaf, wordmark, SPA descriptor, proportions or composition. Use the accepted generated B3 artwork from the shared brand boards. If only a composite board is available, crop the exact approved panel carefully and record crop provenance; label it raster. Do not block website implementation on external recovery and do not substitute the draft SVGs.
 
 The repository's two files in public/brand/drafts/ are unapproved draft reconstructions only. They are not B3 masters, must not be used in website/social/print/UI production, and must not be relabelled as approved. Keep them quarantined in drafts/ until the owner explicitly decides their disposition after exact source recovery.
 
-The conversation contains B3 presentation-board references, but a presentation-board image is not the same as an isolated original logo master. Do not crop or extract a mockup and claim it is the source/vector master.
+The owner explicitly accepts the B3 artwork/variations shown in the generated boards. Cropping the selected artwork from an accepted board is permitted when necessary, but the result must be labelled as a raster crop, not an original vector master.
 
 ## 10. Brand Visual Board V1.0 audit disposition
 
