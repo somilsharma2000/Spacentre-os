@@ -939,3 +939,43 @@ At the end of each unattended work session provide:
 - Never invent staffing, customer feedback, ROI, bookings, revenue, integrations, cloud deployment or test results.
 - Keep the repository public by owner decision; assume all committed content is publicly readable and do not add secrets or sensitive operational/customer data.
 - The product remains NOT PRODUCTION READY until the definition-of-done and owner release gates are met.
+
+
+## 21. Binding visual, brand and domain completeness requirements
+
+The canonical domain and screen specifications are now:
+- `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md` — complete 22-domain business operating model, cross-domain invariants, target entity families, role baseline, owner discovery register and build sequence.
+- `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md` — role-specific home screens and 22 screen specifications, navigation, responsive states, critical journeys and acceptance tests.
+- `04-experience-design/BRAND-ASSET-MANIFEST.md` — approved logo reference, historical image recovery, required export matrix, asset provenance and release gates.
+- Existing brand/design authorities remain `BRAND-AND-DESIGN-SYSTEM.md`, `CREATIVE-AND-UI-VISUAL-SYSTEM.md` and `MASTER-BRAND-DNA-AND-AI-PROMPTS.md`. Resolve any drift through the decision register; do not create competing brand systems.
+
+### 21.1 Preserve the selected logo and visuals
+- Preserve the owner-approved BS monogram: elegant interlocking B/S; flowing champagne-bronze ribbon; restrained leaf accent; BLACK SCISSOR serif wordmark; tracked SPA descriptor with thin rules; deep black, champagne bronze and warm ivory.
+- Do not redesign or substitute a new logo concept without owner instruction.
+- Historical conversation attachment filenames are recorded in the asset manifest. Recover the exact source binary from authorized attachment/library storage. If unavailable, stop and request the owner to reattach it; do not pretend an approximation is the original.
+- Do not mark the logo as vector, final, exported, trademark-cleared or committed until real files exist and are inspected. Deliver SVG source, PDF, transparent PNG sizes, stacked/horizontal/icon-only, monochrome/reversed, favicon/app icon and provenance/font licence records.
+- Dashboard and brand-board images are concepts only. Preserve their intent; do not copy synthetic metrics/names/dates into production.
+
+### 21.2 Visual implementation mandate
+- Build the actual admin UI from the approved screen specification and design tokens, not merely additional markdown mockups.
+- First create responsive role-specific shell and truthful empty/demo states; then implement vertical workflows in dependency order.
+- Every page must have loading, empty, error, stale, permission-denied, conflict, offline/degraded and partial-success behavior as applicable.
+- Every metric must expose definition, period, source and freshness; no fabricated values.
+- Provide visual regression baselines and accessibility evidence at desktop/tablet/mobile breakpoints. A screenshot is not proof of working behavior.
+
+### 21.3 Complete business decomposition mandate
+- Treat the 22-domain decomposition as the canonical index. Expand each domain into real modules, submodules, workflows/state machines, business rules, entities, APIs/events, role permissions, automations, failure/recovery, privacy/security, tests and dependencies.
+- Maintain a cross-domain traceability matrix linking requirement → domain → screen/API/entity/event → test → evidence → release status.
+- Preserve single-business scope. Do not build multi-tenant SaaS. Keep Owner Personal Assistant in a distinct private data/access scope from business Copilot, staff and customer data.
+- Keep all owner-unconfirmed business settings explicitly `UNCONFIGURED`. The three rooms/five staff are owner-reported planning inputs, not seeded verified records.
+
+### 21.4 Independent Devil's Advocate governance
+- Assign a reviewer role independent from the feature author for architecture, scope, usability, security/privacy, booking integrity, financial integrity, cost/lock-in, operational failure and evidence quality.
+- Reviewer must challenge necessity, simpler alternatives, source of truth, race conditions, provider outages, permission leakage, consent, rollback/restore, manual fallback and hidden costs.
+- Record each objection, severity, evidence, owner, disposition and residual risk. Unresolved critical/high objections block release unless a qualified authority and owner explicitly accept a documented risk with compensating controls.
+- The reviewer cannot approve their own work. AI can assist review but does not replace independent human security, legal, tax or production approval.
+
+### 21.5 Single source-of-truth and drift control
+- README links the canonical decomposition, screen specification and asset manifest. Update implementation status and decision/risk registers when state changes.
+- Do not duplicate the same specification in new master documents. Existing specialist docs remain subordinate domain references and must be reconciled to this index.
+- Status labels remain Planned → Designed → Implemented → Tested → Verified → Released → Monitored, each backed by evidence.
