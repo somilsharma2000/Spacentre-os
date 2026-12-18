@@ -301,7 +301,7 @@ The binding step-by-step instructions for the coding/research agent are in `13-f
 
 ## Location discovery update — owner signboard supplied
 
-The signboard image now provides an owner-sourced address transcription: **2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India.** The displayed spa contact line reads 0141-2236455 and 9664332173. Adjacent upper-board numbers 7340102305 and 9137771777 are not attributed to the spa.
+The signboard image now provides an owner-sourced address transcription: **owner-sourced street-address transcription (exact address intentionally omitted from this public repository)** The signboard source includes phone candidates; exact numbers are intentionally omitted from this public repository pending current ownership verification and owner publication approval.
 
 This advances the business location from unknown to **OWNER-SOURCED / MAP NOT YET VERIFIED**. Next verify exact map pin, postal code, entrance/parking directions, contact ownership and opening hours with owner-approved evidence before public launch. Local competitor research may proceed at area level but must distinguish map listings from confirmed direct competitors.
 
@@ -329,7 +329,7 @@ See `05-business-domains/LEAD-TO-CUSTOMER-LIFECYCLE.md`, `04-experience-design/W
 
 Before Muse receives implementation tasks, use FINAL-PRE-MUSE-GATES.md as the gate checklist, STAFFING-PLAN-AND-ENGINEERING-BENCHMARKS.md for capability/staffing planning, and AI-INTELLIGENCE-AND-EVALUATION-SPECIFICATION.md for AI requirements. The master execution directive remains binding.
 
-**Location status — owner decision 2026-12-18:** The owner selected the existing signboard address transcription as the working address source: 2nd Floor, Plot No. 37, Shri Ram Colony, Opp. Sector 2, Vidhyadhar Nagar, Sikar Road, Jaipur, Rajasthan, India. Do not ask the owner to resend the signboard merely to repeat this decision. Still verify the map pin, postal code, entrance/parking, phone ownership (0141-2236455 and 9664332173) and opening hours before public SEO, Google Business Profile or customer-facing publication. The address is owner-selected transcription, not independently map-verified.
+**Location status — owner decision 2026-12-18:** The owner selected the existing signboard address transcription as the working address source: owner-sourced street-address transcription (exact address intentionally omitted from this public repository) Do not ask the owner to resend the signboard merely to repeat this decision. Still verify the map pin, postal code, entrance/parking, phone ownership and opening hours before public SEO, Google Business Profile or customer-facing publication. The address is owner-selected transcription, not independently map-verified.
 
 **Current CI evidence:** Runs 23, 24 and 25 completed successfully for install, typecheck and production build. Lockfile reproducibility remains open; no committed package-lock was found. See implementation status and final audit.
 
