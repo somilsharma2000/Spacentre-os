@@ -1006,3 +1006,17 @@ Use `03-architecture/FRONTEND-ENGINEERING-SPECIFICATION.md` alongside backend/da
 
 ### 22.6 Required agency handover
 Every discipline delivers source files, editable assets, design specs, API/data contracts, tests, environment details, owner approvals, open risks and reproducible instructions. Muse must produce one consolidated status report linked to this repository and must not claim a deliverable based solely on a plan or prompt.
+
+## OWNER CLARIFICATION — FINAL BRAND/ASSET DECISION (2026-12-18)
+
+This latest owner instruction supersedes earlier recovery-only, source-missing, no-logo-use and regenerate/recreate restrictions in this document and related project documents.
+
+- Concept B variation B3 is final.
+- The generated B3 logo, generated logo variations, brand boards and subsequent generated spa photography are accepted creative assets for this project.
+- Do not ask the owner to recover or re-upload an external original logo as a prerequisite. Do not block website or brand implementation on that.
+- Do not invent a new logo direction or generate replacements. Reuse the accepted B3 artwork and generated photography from the owner-shared assets. If only a composite board exists, crop the selected artwork carefully without redesigning it. Record raster crop as raster; never claim it is editable vector.
+- The exact binary image files still need to be copied into the repository. This is asset ingestion, not artwork generation.
+- Muse must not launch image generation for the existing logo or photography. If a specific binary is inaccessible, report its exact filename and request that file only.
+
+
+See 13-final-audit/MUSE-EXECUTION-PACK.md for the latest owner-approved asset decision and implementation handoff. That pack supersedes earlier recovery-only statements.
