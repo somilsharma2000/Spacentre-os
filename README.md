@@ -120,3 +120,10 @@ These are editable vector draft reconstructions based on the approved written di
 - Brand Visual Board V1.0 direction accepted; production checks remain open. See 04-experience-design/BRAND-VISUAL-BOARD-AUDIT-AND-APPROVAL.md.
 - Website creative production brief: 04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
 - Generated backgrounds must leave a clean logo-safe area. Composite the exact B3 master only after its original source file is recovered.
+
+## Latest owner decisions — 2026-12-18
+- B3 (Concept B, variation B3) and generated logo/photo assets are accepted; no external original-source recovery required.
+- Muse's binding instructions: 13-final-audit/MUSE-EXECUTION-PACK.md.
+- Asset inventory and ingestion: 04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md.
+- Homepage and public/admin route requirements: 04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
+- The current root app is an admin preview shell; the public marketing website is not implemented. Move admin to /admin and build public /.
