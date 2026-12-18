@@ -50,3 +50,10 @@ No runtime application code, database, backend, authentication, integrations or 
 - Updated decision/risk/status registers, README, MUSE-START-HERE and MUSE-EXECUTION-PACK. Current handoff branch is explicitly named.
 - Web research references include official Next.js authentication/testing/production guidance, PostgreSQL constraints/transactions, Prisma-vs-Drizzle, pg-boss and Playwright accessibility. Recommendations are not installed dependencies or live test results.
 - No runtime application code, provider connection, production data, package installation or CI pass is claimed.
+
+
+## Business-model and execution queue addition — 2026-12-18
+- Added business-model validation and MVP boundary; explicitly keeps Phase 1 single-business, spa-first, not multi-tenant SaaS or a consumer marketplace.
+- Added MQ-01…MQ-08 Muse execution queue with dependencies, skills, acceptance gates and parallel/serialized work rules.
+- Reviewed Fresha and Zenoti public feature pages as vendor-authored capability references only; no vendor performance claims copied as independent benchmarks.
+- Remaining gaps and non-implementation status are explicitly recorded in the three-layer audit.
