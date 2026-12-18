@@ -145,3 +145,5 @@ These are editable vector draft reconstructions based on the approved written di
 - [Upgrade change log](13-final-audit/UPGRADE-CHANGELOG-2026-12-18.md)
 
 Use branch `docs/master-os-muse-execution-upgrade` as the current documentation-upgrade handoff. It is based on `docs/autonomous-delivery-operating-model`; PR #1 remains unmerged and must not be merged without owner authorization. Documentation upgrade only; no claim of runtime feature implementation.
+
+- [Three-layer completeness and gap audit](13-final-audit/THREE-LAYER-COMPLETENESS-AND-GAP-AUDIT.md)
