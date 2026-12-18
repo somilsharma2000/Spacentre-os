@@ -46,3 +46,12 @@ Formatting/lint/typecheck/build; unit/domain; migration and PostgreSQL integrati
 
 ## Current evidence
 Documentation defines proposed targets and test categories. Runtime backend, DB, load/security/accessibility/restore/AI evaluation suites are not evidenced complete. Update rows only with reproducible report and commit.
+
+
+## 23. Standards and benchmark source register
+- Core Web Vitals thresholds (LCP ≤2.5s, INP ≤200ms, CLS ≤0.1 at p75): Google Search Console official metric definitions: https://support.google.com/webmasters/answer/9205520
+- WCAG 2.2 conformance: W3C Recommendation and conformance requirements: https://www.w3.org/WAI/standards-guidelines/wcag/ and https://www.w3.org/TR/WCAG22/
+- OWASP ASVS 5.0.0: stable release published 30 May 2025; use as a verification requirement catalogue, not a certification badge: https://asvs.owasp.org/
+- Next.js production checklist and testing guides are linked in `TECHNOLOGY-STACK-AND-LIBRARY-DECISIONS.md`.
+
+Use the stable published standards, not bleeding-edge drafts, for release criteria unless an owner-approved ADR explicitly chooses otherwise. WCAG conformance applies to complete pages and all responsive variations; automated axe scans alone do not establish conformance. ASVS target level and applicable controls must be selected after threat modelling and AppSec review.
