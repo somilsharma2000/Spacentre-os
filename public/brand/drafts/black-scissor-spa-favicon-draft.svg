@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Black Scissor Spa BS monogram draft</title>
+  <rect width="512" height="512" rx="72" fill="#171513"/>
+  <text x="246" y="335" fill="#F5F0E7" text-anchor="middle" font-family="Bodoni 72, Didot, 'Times New Roman', serif" font-size="310" letter-spacing="-35">BS</text>
+  <path d="M92 235 C180 165 255 205 325 235 C370 254 405 237 438 208" fill="none" stroke="#C2A07A" stroke-width="16" stroke-linecap="round"/>
+  <path d="M382 105 C407 73 441 68 467 78 C451 108 423 124 382 105Z" fill="#C2A07A"/>
+</svg>
