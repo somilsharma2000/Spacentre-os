@@ -79,3 +79,11 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - The SVG files under public/brand/drafts/ remain unapproved reconstructions; they are not final B3 logo assets and must not be used in production.
 - First homepage hero background concept generated for owner review; it is illustrative, not the actual spa premises, not yet approved and not yet committed as a binary repository asset.
 - Binary creative exports and exact original B3 source are not yet present in the repository. Do not report the brand asset pack or Category 3 as complete.
+
+## Owner clarification — accepted generated brand assets and website status (2026-12-18)
+- Owner confirms B3 and generated logo variations / spa photography in shared boards are accepted. External original-source recovery is not a blocker; binary ingestion into repository remains.
+- Previous wording requiring original-source recovery before use is superseded.
+- Current app/page.tsx is an admin preview shell with no auth/backend/live data. It is not the public marketing website.
+- Public website routes are not implemented. Admin shell must move to /admin; public marketing site must own /.
+- Category 03 homepage scope is in WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
+- Muse implementation handoff and asset intake instructions are in 13-final-audit/MUSE-EXECUTION-PACK.md.
