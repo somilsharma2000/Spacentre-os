@@ -116,10 +116,10 @@ The website and admin must use one authoritative Spa OS backend; two-way sync mu
 These are editable vector draft reconstructions based on the approved written direction. They are not the recovered original image or final approved logo masters. See the Brand Asset Manifest for QA and approval gates.
 
 ## Brand & creative production — current owner decisions
-- Selected logo: **Concept B / B3**. Exact original artwork only; no AI recreation or logo redraw. See 04-experience-design/BRAND-ASSET-MANIFEST.md.
+- Selected logo: **Concept B / B3**. Owner accepts the generated B3 artwork and generated variations in the shared brand boards. No external recovery blocker; see 04-experience-design/BRAND-ASSET-MANIFEST.md.
 - Brand Visual Board V1.0 direction accepted; production checks remain open. See 04-experience-design/BRAND-VISUAL-BOARD-AUDIT-AND-APPROVAL.md.
 - Website creative production brief: 04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
-- Generated backgrounds must leave a clean logo-safe area. Composite the exact B3 master only after its original source file is recovered.
+- Use the accepted generated spa photography and B3 artwork. Do not regenerate accepted assets; if cropping a composite board, label the crop as raster.
 
 ## Latest owner decisions — 2026-12-18
 - B3 (Concept B, variation B3) and generated logo/photo assets are accepted; no external original-source recovery required.
