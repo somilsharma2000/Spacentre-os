@@ -151,3 +151,8 @@ Read `13-final-audit/REPOSITORY-RECONCILIATION-AND-OWNER-DECISIONS-2026-12-18.md
 ## Owner-operated Admin Control Plane — added 2026-12-18
 
 Read `13-final-audit/ADMIN-CONTROL-PLANE-PERMISSIONS-INTEGRATIONS-AND-API-MANAGEMENT.md` before implementing settings, RBAC, provider integrations, API credentials, webhooks, automation controls or AI settings. The binding intent is that normal business and provider configuration is manageable from authenticated Admin; infrastructure/root secrets remain protected outside ordinary UI. Implement server-side least-privilege authorization, audit, approval, secret isolation, provider-neutral adapters, health verification and the acceptance tests in that specification. Never show a provider as connected merely because credentials were entered.
+
+
+## Business intelligence and growth intelligence — added 2026-12-18
+
+Read `06-ai-copilot/BUSINESS-INTELLIGENCE-GROWTH-AND-CONTINUOUS-IMPROVEMENT-BLUEPRINT.md` with the existing AI Copilot Charter and AI Intelligence & Evaluation Specification. It defines the Owner Command Centre, domain-specific intelligence, governed metric catalogue, evidence-backed recommendations, experiments, AI skills, Admin controls and release-blocking evaluations. Treat all recommendations as design until mapped to atomic requirements, data/API/screen/permission contracts and executable tests. Keep Phase 1 strictly massage-spa scope; do not introduce facial/salon/medical/medspa capabilities.
