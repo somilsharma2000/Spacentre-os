@@ -63,3 +63,25 @@ List missing decisions, secrets, external permissions, destructive changes or ri
 - Known gaps:
 - Rollback:
 - Status: Planned / Designed / Implemented / Tested / Verified / Released / Monitored
+
+
+
+## Workstream ownership and Devil's Advocate
+- Workstream ID (WS-01…WS-08):
+- Accountable implementation owner/capability:
+- Independent reviewer:
+- Devil's Advocate findings (Blocker/High/Medium/Low):
+- Human sign-off required (Owner / Spa Ops / CA / Legal / AppSec):
+- Parallel-safe or serialized dependency:
+
+## Canonical traceability
+- Domain IDs (D01–D22):
+- Requirement IDs (BS-Dxx-nnn / BS-X-nnn):
+- Workflow IDs (WF-001…):
+- Screen IDs (existing SCR IDs; reconcile before adding):
+- Benchmark IDs (BMK-001…):
+- API/data/event contracts:
+- Failure/recovery scenarios:
+- Test IDs and evidence location:
+
+Do not treat reserved planning IDs as implementation contracts until reconciled with existing source specifications. No author self-approval for critical booking, finance, security/privacy or AI-action changes.
