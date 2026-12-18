@@ -147,3 +147,13 @@ These are editable vector draft reconstructions based on the approved written di
 Use branch `docs/master-os-muse-execution-upgrade` as the current documentation-upgrade handoff. It is based on `docs/autonomous-delivery-operating-model`; PR #1 remains unmerged and must not be merged without owner authorization. Documentation upgrade only; no claim of runtime feature implementation.
 
 - [Three-layer completeness and gap audit](13-final-audit/THREE-LAYER-COMPLETENESS-AND-GAP-AUDIT.md)
+
+
+## Canonical architecture and traceability — added 2026-12-18
+- [Canonical workflow registry (WF-001…WF-036)](05-business-domains/WORKFLOW-REGISTRY.md)
+- [Three-layer experience architecture and role journeys](04-experience-design/THREE-LAYER-EXPERIENCE-ARCHITECTURE.md)
+- [Three-layer navigation and domain ownership map](03-architecture/THREE-LAYER-NAVIGATION-AND-INFORMATION-ARCHITECTURE.md)
+- [22-domain requirements traceability master](09-quality-assurance/22-DOMAIN-REQUIREMENTS-TRACEABILITY-MASTER.md)
+- [Benchmark-to-test traceability](09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md)
+
+These are Black Scissor Spa-specific architecture/specification artifacts. WF IDs and requirement ID ranges are planning baselines, not implemented workflows. Reconcile screen IDs and requirement IDs against existing canonical specs before coding. Runtime implementation and verification remain separate gates.
