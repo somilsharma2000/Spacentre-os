@@ -84,3 +84,14 @@ Before assigning a broad task, Muse must read:
 **Execution strategy:** First make Black Scissor Spa work as one real single-business OS. Do not build multi-tenant SaaS now. Prove and stabilize the real workflows before extracting a reusable framework. The owner is the final product/creative approver. Do not merge PR #1, deploy, change public visibility, purchase, connect providers or publish externally without explicit owner authorization.
 
 **Logo correction:** The most recent malformed generated logo attempt is rejected and must not replace the owner-approved B3 master. Do not generate or redraw a logo. Reuse the exact approved B3 source/variation only; if its binary is inaccessible, report the exact missing file and continue non-logo tasks.
+
+
+## Mandatory architecture/traceability artifacts — added 2026-12-18
+Before broad execution, read and reconcile:
+- `05-business-domains/WORKFLOW-REGISTRY.md` — canonical spa workflows WF-001…WF-036, state/failure/idempotency rules.
+- `04-experience-design/THREE-LAYER-EXPERIENCE-ARCHITECTURE.md` — Operations/Growth/Intelligence journeys, roles and screen acceptance contract.
+- `03-architecture/THREE-LAYER-NAVIGATION-AND-INFORMATION-ARCHITECTURE.md` — module ownership, navigation and cross-layer data paths.
+- `09-quality-assurance/22-DOMAIN-REQUIREMENTS-TRACEABILITY-MASTER.md` — D01–D22 requirements and cross-domain invariants.
+- `09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md` — proposed thresholds mapped to reproducible tests and release gates.
+
+Do not treat planning IDs as existing production contracts. First reconcile with current domain specs, screen IDs, API/data contracts and test matrix; document explicit mappings/conflicts. Expand reserved requirement ranges into atomic requirements. Never claim a benchmark passed without run evidence. Use Devil's Advocate review for booking integrity, payments/finance, privacy/security, inventory and AI tool actions. Keep the three product layers distinct from roadmap phases 0–11 and execution phases A–M.
