@@ -134,3 +134,7 @@ Read `09-quality-assurance/CANONICAL-ID-CROSSWALK.md`. Existing domain IDs D01�
 ## Atomic requirements and UX validation
 - Read `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md` for the first stable BS-D01…BS-D22 requirement allocation and BS-X invariants. Extend by source reconciliation; never renumber IDs.
 - Read `04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md` before finalizing screens. The protocol is ready; real owner/staff/customer sessions remain to be conducted.
+
+
+## Website and whole-product completion contract — 2026-12-18
+Before website or end-to-end product implementation, read `13-final-audit/MUSE-WEBSITE-AND-PRODUCT-COMPLETION-CONTRACT.md`. It defines the public route map, homepage acceptance, website-to-OS data contracts, complete OS scope, business-fact activation gate, engineering quality and evidence required before any 100% claim. This contract does not claim implementation; it prevents mockups and placeholders being marked complete.
