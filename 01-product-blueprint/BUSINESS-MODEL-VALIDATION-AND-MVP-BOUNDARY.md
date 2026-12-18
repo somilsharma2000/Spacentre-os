@@ -1,7 +1,7 @@
 # Business Model Validation & MVP Boundary — Black Scissor Spa OS
 
-**Owner's intended model:** One dedicated operating system for Black Scissor Spa, a spa/salon/beauty business. This is not a SaaS product for other businesses, a marketplace, a franchise platform or a multi-tenant system in Phase 1.
-**Owner-reported baseline:** 3 treatment rooms, 5 staff; service categories spa, salon, skincare and beauty. Confirm before live configuration.
+**Owner's intended model:** One dedicated operating system for Black Scissor Spa, scoped to massage-spa operations only in Phase 1. This is not a SaaS product for other businesses, a marketplace, a franchise platform or a multi-tenant system in Phase 1.
+**Owner-reported baseline:** 3 treatment rooms, 5 staff; service scope is massage-spa-only; exact massage modalities, durations, prices, contraindication handling and room requirements remain owner-approved configuration. Confirm before live configuration.
 **Status:** Product direction baseline; detailed operations and service menu still need owner discovery.
 
 ## 1. Business lifecycle the OS must support
