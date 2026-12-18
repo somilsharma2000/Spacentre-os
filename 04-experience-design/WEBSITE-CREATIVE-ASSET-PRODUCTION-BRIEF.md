@@ -96,7 +96,7 @@ Minimum review:
 
 ## 7. Current dependency
 
-The exact B3 source image/vector is not yet present in the audited repository. Website background production may proceed without the logo; final logo placement and any brand lockup export must wait for exact source recovery.
+The accepted generated B3 artwork and variations are final creative sources. Their binary files still need repository ingestion; this is not an external recovery blocker. Muse should use accepted files from the owner-shared asset handoff and must not regenerate replacements.
 
 ## 8. First hero concept preview — generated 2026-12-18
 
