@@ -88,3 +88,11 @@ Repository visibility: PUBLIC by explicit owner decision (2026-12-18). Do not ch
 - [Latest repository audit](13-final-audit/REPOSITORY-AUDIT-2026-12-18.md)
 
 Current evidence: GitHub Actions runs 23, 24 and 25 passed install, typecheck and build. This is not production readiness. See implementation status for exact scope.
+
+
+## Canonical complete product specifications
+- [Complete 22-domain business decomposition](05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md)
+- [Admin panel screen-by-screen specification](04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md)
+- [Brand asset manifest and original visual recovery register](04-experience-design/BRAND-ASSET-MANIFEST.md)
+
+The approved BS monogram direction is preserved. The original generated logo/dashboard/brand-board binaries were not present in the audited Git tree; recover the exact conversation attachments before claiming those assets are committed. These documents are design specifications, not proof that the screens or backend have been implemented.
