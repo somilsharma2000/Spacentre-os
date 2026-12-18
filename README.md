@@ -135,3 +135,13 @@ These are editable vector draft reconstructions based on the approved written di
 4. Use [Asset Catalogue](./04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md) for accepted visual inventory and provenance.
 
 **Owner's latest direction:** do not require a separate ZIP or repeated prompt. Keep the repository self-describing. B3 and the generated spa photography are approved; no replacement generation. The current public website is not yet implemented.
+
+
+## Master OS upgrade and Muse execution controls
+- [Master OS upgrade and implementation plan](13-final-audit/MASTER-OS-UPGRADE-AND-IMPLEMENTATION-PLAN.md)
+- [Domain intelligence and automation matrix](05-business-domains/DOMAIN-INTELLIGENCE-AUTOMATION-MATRIX.md)
+- [Muse quality and creative direction handbook](13-final-audit/MUSE-QUALITY-AND-CREATIVE-DIRECTION-HANDBOOK.md)
+- [Muse task card template](13-final-audit/MUSE-TASK-CARD-TEMPLATE.md)
+- [Upgrade change log](13-final-audit/UPGRADE-CHANGELOG-2026-12-18.md)
+
+Use branch `docs/master-os-muse-execution-upgrade` as the current documentation-upgrade handoff. It is based on `docs/autonomous-delivery-operating-model`; PR #1 remains unmerged and must not be merged without owner authorization. Documentation upgrade only; no claim of runtime feature implementation.
