@@ -4,11 +4,12 @@
 
 ## Authority order
 1. Owner's latest explicit instruction in the conversation.
-2. `00-governance/PROJECT-CONSTITUTION.md` and `00-governance/DECISION-REGISTER.md`.
-3. `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` for brand, logo, palette, fonts, photography and website art direction.
-4. `13-final-audit/MUSE-EXECUTION-PACK.md` for execution order, technical rules, tests and delivery reporting.
-5. Domain/architecture specifications for the exact feature being implemented.
-6. Older documents and mockups only where they do not conflict with the above.
+2. `13-final-audit/MUSE-BUILD-ARCHITECTURE-AND-PHASE-PLAYBOOK.md` — how to architect, design, build, test and release the entire product.
+3. `00-governance/PROJECT-CONSTITUTION.md` and `00-governance/DECISION-REGISTER.md`.
+4. `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` for brand, logo, palette, fonts, photography and website art direction.
+5. `13-final-audit/MUSE-EXECUTION-PACK.md` for current handoff and guardrails.
+6. Domain/architecture specifications for the exact feature being implemented.
+7. Older documents and mockups only where they do not conflict with the above.
 
 If two repository documents disagree, do not guess. The latest dated owner decision wins; update the decision register and both affected documents in the same change.
 
@@ -23,6 +24,8 @@ If two repository documents disagree, do not guess. The latest dated owner decis
 - Do not merge PR #1, deploy, buy services, connect live providers, publish listings or change production data without owner approval.
 
 ## Read these before coding
+- `13-final-audit/PRODUCTION-COMPLETION-MASTER-REGISTER.md` — current actual gaps and release gates.
+- `13-final-audit/MUSE-BUILD-ARCHITECTURE-AND-PHASE-PLAYBOOK.md` — complete implementation architecture, module contracts, phases, resource skills, mistakes and definition of done.
 - `README.md`
 - `00-governance/PROJECT-CONSTITUTION.md`
 - `00-governance/DECISION-REGISTER.md`
@@ -44,6 +47,7 @@ If two repository documents disagree, do not guess. The latest dated owner decis
 - `IMPLEMENTATION-STATUS.md`
 
 ## First implementation queue — execute in order
+0. Read the Production Completion Master Register and Muse Build Architecture & Phase Playbook. Treat them as the implementation map; do not create another planning-only document. Start Phase 0 then Phase 1 of the playbook and continue dependency-safe implementation.
 1. Audit current branch, status, package manager, route tree, app code, tests and CI. Do not overwrite uncommitted owner work.
 2. Reconcile stale logo-recovery/C3/palette instructions and update decision/status docs.
 3. Ingest the already accepted B3/logo/photo source files available in the project asset context. Do not request a general ZIP. If the environment cannot access one specific binary, report its exact name and keep working on other tasks. Do not generate a replacement.
