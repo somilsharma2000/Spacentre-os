@@ -96,3 +96,17 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Owner accepts the standalone generated hero image `a_luxurious_spa_treatment_room_interior_moody_war.png` and generated photography direction. It is dark/negative-space left with warm treatment-room focal point right; use as desktop hero source, do not regenerate.
 - **Binary limitation:** the accepted original image files are present in the conversation asset context, but this GitHub connection currently exposes text-file writes and Git blobs only as text/base64, not a direct local-file upload. No high-resolution source image has been falsely marked committed. Muse must not use a tiny preview as production hero. Keep source binary ingestion explicitly pending and do not ask owner for a general ZIP; request an exact individual asset only if absolutely required by the actual execution environment.
 - The website remains not implemented; current `app/page.tsx` remains admin preview shell until Muse performs the route split and builds public routes.
+
+
+
+## Documentation architecture upgrade — 2026-12-18 (docs branch only)
+
+Added canonical planning artifacts:
+- 36-workflow registry: `05-business-domains/WORKFLOW-REGISTRY.md`.
+- Three-layer experience and role journey architecture: `04-experience-design/THREE-LAYER-EXPERIENCE-ARCHITECTURE.md`.
+- Three-layer navigation/domain ownership: `03-architecture/THREE-LAYER-NAVIGATION-AND-INFORMATION-ARCHITECTURE.md`.
+- D01–D22 requirements traceability master: `09-quality-assurance/22-DOMAIN-REQUIREMENTS-TRACEABILITY-MASTER.md`.
+- Proposed benchmark-to-test mapping: `09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md`.
+- Specialist delivery squad/workstream and Devil's Advocate model: `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md`.
+
+These are specifications only. Workflow details, requirement IDs and screen IDs must be reconciled with existing canonical contracts before implementation. No runtime capability, test execution, human hiring/sign-off or production readiness is implied. Latest documentation branch CI status must be checked separately.
