@@ -127,3 +127,11 @@ These are editable vector draft reconstructions based on the approved written di
 - Asset inventory and ingestion: 04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md.
 - Homepage and public/admin route requirements: 04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
 - The current root app is an admin preview shell; the public marketing website is not implemented. Move admin to /admin and build public /.
+
+## Start here for Muse
+1. Read [MUSE-START-HERE.md](./MUSE-START-HERE.md) before every implementation task.
+2. Use [Final Visual Design Lock](./04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md) as the authority for B3, palette, typography, photography and homepage design.
+3. Use [Muse Execution Pack](./13-final-audit/MUSE-EXECUTION-PACK.md) for implementation sequence, guardrails and test/report rules.
+4. Use [Asset Catalogue](./04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md) for accepted visual inventory and provenance.
+
+**Owner's latest direction:** do not require a separate ZIP or repeated prompt. Keep the repository self-describing. B3 and the generated spa photography are approved; no replacement generation. The current public website is not yet implemented.
