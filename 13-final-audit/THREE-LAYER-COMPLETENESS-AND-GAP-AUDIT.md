@@ -134,3 +134,41 @@ These are proposed acceptance thresholds, not current results, and are not all e
 **Application implementation:** preview shell only; production OS not implemented.  
 **Production readiness:** NOT READY.  
 **Unrestricted Muse handoff:** NOT READY. Bounded, evidence-gated tasks only.
+
+
+
+## 9. Audit delta — canonical artifacts added (2026-12-18)
+
+The following documentation gaps have been partially closed on branch `docs/master-os-muse-execution-upgrade`:
+
+- `05-business-domains/WORKFLOW-REGISTRY.md`: canonical index of 36 spa workflows (WF-001…WF-036), shared invariants and failure/recovery minimum.
+- `04-experience-design/THREE-LAYER-EXPERIENCE-ARCHITECTURE.md`: role matrix, journeys, screen acceptance contract and usability targets.
+- `03-architecture/THREE-LAYER-NAVIGATION-AND-INFORMATION-ARCHITECTURE.md`: module ownership, navigation, cross-layer data paths and route families.
+- `09-quality-assurance/22-DOMAIN-REQUIREMENTS-TRACEABILITY-MASTER.md`: D01–D22 requirement ID ranges and acceptance-test baseline.
+- `09-quality-assurance/BENCHMARK-TO-TEST-TRACEABILITY.md`: 22 proposed benchmark IDs with methods, gates and evidence rules.
+- `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md`: specialist capability roles, workstreams, parallelization dependencies and Devil's Advocate model.
+- README and MUSE-START-HERE now index these artifacts and require reconciliation before broad Muse execution.
+
+### What is closed vs still open
+
+| Area | Current status |
+|---|---|
+| Three-layer product model and module ownership | Designed and indexed; validate against existing screen specs and actual UI |
+| Workflow registry | Canonical 36-workflow index created; per-workflow detailed state diagrams/API/event/test mappings still need expansion |
+| Requirements traceability | D01–D22 master ranges created; atomic source-requirement import and row-level code/API/entity/screen/test evidence still pending |
+| Benchmark traceability | Proposed benchmark-to-test mapping created; CI wiring and actual measurements not run |
+| Experience architecture | Role/journey/screen acceptance contract created; high-fidelity screen designs and usability tests still pending |
+| Delivery teams | Capability-based squad and workstream model created; not evidence of hired staff or human sign-offs |
+| Asset provenance | Approved asset decisions documented; exact binaries, hashes and repo ingestion must be verified by Muse |
+| Business discovery | Owner inputs still required; never fabricate |
+| Runtime implementation | Backend/database/auth/workflows/integrations still not evidenced |
+
+### Corrected next actions
+1. Reconcile new requirement IDs and screen IDs against existing canonical docs; produce explicit mapping rather than duplicate or renumber.
+2. Expand each critical workflow (booking, payment/refund, customer consent, stock, outbound messaging, AI actions) into detailed state diagrams and executable tests first.
+3. Link every benchmark to actual CI/load/accessibility/security/recovery test implementation and attach results.
+4. Complete high-fidelity screen set and moderated role-based usability sessions.
+5. Complete owner discovery and asset ingestion with provenance.
+6. Only then widen Muse implementation scope beyond bounded vertical slices.
+
+The new documents improve specification structure and handoff readiness. They do not make the repository production-ready or justify unrestricted autonomous implementation.
