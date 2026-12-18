@@ -110,3 +110,12 @@ Added canonical planning artifacts:
 - Specialist delivery squad/workstream and Devil's Advocate model: `11-team/SPA-OS-DELIVERY-SQUAD-AND-WORKSTREAMS.md`.
 
 These are specifications only. Workflow details, requirement IDs and screen IDs must be reconciled with existing canonical contracts before implementation. No runtime capability, test execution, human hiring/sign-off or production readiness is implied. Latest documentation branch CI status must be checked separately.
+
+
+## Technical architecture and implementation contracts — 2026-12-18 (documentation only)
+- Added technology/library decision guide with modular-monolith recommendations, ORM/queue/auth/testing/observability options and explicit defer list.
+- Added critical workflow state machines for booking, payments, customer consent, inventory, messaging, AI actions and service delivery.
+- Added 24-item owner discovery/configuration register and approved asset ingestion/provenance runbook.
+- Refreshed README, MUSE-START-HERE and MUSE-EXECUTION-PACK to use `docs/master-os-muse-execution-upgrade` as the latest documentation handoff.
+- Added DEC-017/018 proposed engineering decisions and R-029…R-033 risks.
+- These are specifications and researched recommendations only. No dependencies installed, schema/database/auth/backend/queue/tests/asset binaries created or connected by these documentation commits.
