@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Black Scissor Spa — BS logo concept</title>
+  <desc id="desc">Draft vector reconstruction following the owner-approved direction: interlocking serif B and S monogram, champagne-bronze ribbon and small botanical leaf, BLACK SCISSOR wordmark and SPA descriptor.</desc>
+  <defs>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9C7048"/>
+      <stop offset=".48" stop-color="#D2B18A"/>
+      <stop offset="1" stop-color="#A77C55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#F5F0E7"/>
+  <g fill="#171513" text-anchor="middle" font-family="Bodoni 72, Didot, 'Times New Roman', serif">
+    <text x="565" y="390" font-size="390" letter-spacing="-45">B</text>
+    <text x="665" y="425" font-size="390" letter-spacing="-38">S</text>
+  </g>
+  <path d="M350 318 C470 265 555 285 645 332 C720 372 790 367 858 317 C821 395 737 440 650 410 C548 375 482 328 350 388 C388 352 409 336 450 322" fill="none" stroke="url(#bronze)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M816 192 C850 145 900 131 941 143 C918 188 878 211 816 192Z" fill="url(#bronze)"/>
+  <path d="M820 193 C857 177 891 160 925 147" fill="none" stroke="#F5F0E7" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#171513" text-anchor="middle" font-family="Bodoni 72, Didot, 'Times New Roman', serif">
+    <text x="600" y="605" font-size="83" letter-spacing="9">BLACK SCISSOR</text>
+  </g>
+  <g stroke="#B18A63" stroke-width="2">
+    <path d="M330 682 H485"/>
+    <path d="M715 682 H870"/>
+  </g>
+  <text x="600" y="697" fill="#9E7955" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="35" letter-spacing="22">SPA</text>
+  <text x="600" y="835" fill="#8D8378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">DRAFT VECTOR RECONSTRUCTION · OWNER REVIEW REQUIRED</text>
+</svg>
