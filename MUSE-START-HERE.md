@@ -69,3 +69,15 @@ If two repository documents disagree, do not guess. The latest dated owner decis
 
 ## Required completion report
 For each phase, report exact files changed, assets ingested (path, dimensions, SHA-256), routes/features implemented, commands run and results, screenshots/preview URL only if verified, unresolved blockers, risks, commit SHA and PR URL. Use status words precisely: Planned, Designed, Implemented, Tested, Verified, Released, Monitored. A document or mockup is not an implementation.
+
+
+## Master OS upgrade controls — added 2026-12-18
+Before assigning a broad task, Muse must read:
+- `13-final-audit/MASTER-OS-UPGRADE-AND-IMPLEMENTATION-PLAN.md` — phase strategy, preservation protocol, shared platform capabilities, dependency gates and Definition of Done.
+- `05-business-domains/DOMAIN-INTELLIGENCE-AUTOMATION-MATRIX.md` — domain-by-domain automation/AI opportunities, safety checklist and event catalogue.
+- `13-final-audit/MUSE-QUALITY-AND-CREATIVE-DIRECTION-HANDBOOK.md` — anti-generic creative rules, specialist skill expectations, engineering guardrails, evidence reporting and stop conditions.
+- `13-final-audit/MUSE-TASK-CARD-TEMPLATE.md` — use for every bounded implementation task.
+
+**Execution strategy:** First make Black Scissor Spa work as one real single-business OS. Do not build multi-tenant SaaS now. Prove and stabilize the real workflows before extracting a reusable framework. The owner is the final product/creative approver. Do not merge PR #1, deploy, change public visibility, purchase, connect providers or publish externally without explicit owner authorization.
+
+**Logo correction:** The most recent malformed generated logo attempt is rejected and must not replace the owner-approved B3 master. Do not generate or redraw a logo. Reuse the exact approved B3 source/variation only; if its binary is inaccessible, report the exact missing file and continue non-logo tasks.
