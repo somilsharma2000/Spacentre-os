@@ -351,3 +351,7 @@ See `13-final-audit/REPOSITORY-AUDIT-2026-12-18.md` for the latest source-tree i
 ## Decision alignment — 2026-12-18
 - GitHub visibility: PUBLIC by owner decision; no change without separate explicit instruction.
 - Address: use existing signboard transcription as working source. Do not ask owner to reconfirm the same transcription. Verify map pin, postal code, phone ownership, entrance/parking and opening hours before public-facing use.
+
+
+## Agency delivery and website/integration dependencies — 2026-12-18
+The agency-grade blueprint, public website/two-way sync, Integration Hub and frontend specifications are canonical inputs for future phases. Add gates in order: recover/approve brand source assets; owner discovery; architecture and data/API ownership; secure auth/RBAC; booking vertical slice; POS/finance; website CMS and booking funnel; provider integrations; SEO/reviews; growth automation; AI. Do not parallelize tasks with unresolved shared schema/API dependencies. Google review integration is not a launch dependency if API ownership/scopes are unavailable; use a compliant official review link/manual workflow instead.
