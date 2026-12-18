@@ -72,6 +72,9 @@ For each phase, report exact files changed, assets ingested (path, dimensions, S
 
 
 ## Master OS upgrade controls — added 2026-12-18
+
+- `13-final-audit/THREE-LAYER-COMPLETENESS-AND-GAP-AUDIT.md` — explicit Operations/Growth/Intelligence architecture, cross-cutting quality plane, benchmark status, experience/workflow gaps and release readiness. Read before broad planning or claiming completeness.
+
 Before assigning a broad task, Muse must read:
 - `13-final-audit/MASTER-OS-UPGRADE-AND-IMPLEMENTATION-PLAN.md` — phase strategy, preservation protocol, shared platform capabilities, dependency gates and Definition of Done.
 - `05-business-domains/DOMAIN-INTELLIGENCE-AUTOMATION-MATRIX.md` — domain-by-domain automation/AI opportunities, safety checklist and event catalogue.
