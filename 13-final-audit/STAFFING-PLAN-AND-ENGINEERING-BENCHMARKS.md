@@ -98,3 +98,32 @@ Record method, environment, workload, dataset, versions, date, result and review
 
 ## Current status
 No personnel are confirmed hired, no candidates assessed, no cost proposal approved, and none of these proposed benchmarks has been executed.
+
+---
+## Expanded product delivery roles — aligned with the master directive
+
+The expanded operating model adds product and business capabilities that were not explicit in the initial engineering staffing table. These are role capabilities, not hired people or confirmed agent deployments.
+
+| Added role | When needed | Responsibility | Guardrail |
+|---|---|---|---|
+| Owner Personal Assistant / Chief of Staff | Early, limited scope | Private owner task inbox, briefing drafts, decision/follow-up tracking and personal-vs-business separation | No access to unrelated personal accounts/data unless explicitly connected and approved; never expose owner-private data to staff/customer views |
+| Customer Success & Client Experience Lead | Discovery and pilot onward | Customer journey, feedback/complaint triage, support content, service recovery workflow and customer portal acceptance | No invented feedback, no unauthorized customer outreach, no refund/medical promises |
+| Spa Operations / SOP Analyst | Discovery through rollout | Front desk, therapist, room turnover, shift handover, exception paths and training SOPs | Must validate with owner/staff; AI personas are hypotheses only |
+| Workforce & Resource Planner | Booking/workforce build | Skills, shifts, breaks, leave, room/equipment capacity and utilization rules | No invented staff skills, shifts or commission |
+| CRM / Reception & Telephony Specialist | CRM/call phases | Lead intake, customer identity, consent, missed-call callback, follow-up SLA and inbox | No marketing dispatch without channel-specific consent and send-time checks |
+| Communications / Automation Engineer | Automation phase | Outbox, queues, scheduler, templates, retry/DLQ, opt-out and kill switch | Provider delivery must be verified; no false "sent" status |
+| Data / Analytics Engineer | Data foundation onward | Metric definitions, event dictionary, source lineage, reporting and reconciliation | Analytics is not source of truth for bookings/payments |
+| Integration / Partner Engineer | Integration phase | Provider adapters, OAuth, webhooks, scopes, health checks and disconnect | Real connection only after owner authorization and live health check |
+| AI Product / Evaluation Engineer | After core workflows | Copilot, voice, retrieval, eval sets, tool policy and cost/latency controls | Read-only → drafts → approval-gated actions; no unrestricted agent access |
+| Independent Architecture / Devil's Advocate | Throughout | Challenge complexity, lock-in, cost, risk, evidence and failure recovery | Must not be the sole implementer/approver of high-risk changes |
+
+### Virtual team vs human staffing
+
+- Muse may coordinate these specialist workstreams as bounded agent roles if its runtime supports them. Do not claim separate agents are running unless actually instantiated and observable.
+- A single coding agent can sequence work by role; this does not create parallel capacity or replace independent human review for security, tax, privacy and production release.
+- Combine compatible roles for MVP, but preserve independent review for QA, AppSec, CA/legal and high-risk changes.
+- Staffing allocation, hiring, quotes and timelines require workload discovery and budget approval; do not infer them from role count.
+- Owner Personal Assistant is a distinct private scope. Spa Business Copilot and Customer Success use business/customer permissions; personal memory and private owner tasks are not shared.
+- Customer Success is a spa customer experience function, not an external agency/client workspace or multi-tenant SaaS feature.
+
+See MASTER-AGENT-EXECUTION-DIRECTIVE.md sections 20.2–20.10 for the binding team charter, architecture tree, work distribution, autonomy levels, customer feedback loop and handover report.

@@ -49,3 +49,50 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - GitHub Actions run 46 passed after that UI change: dependency install, typecheck and production build. https://github.com/somilsharma2000/Spacentre-os/actions/runs/50161910196
 - GST and DPDP research addenda were added to pricing and security/privacy specifications. These are planning inputs, not CA/legal approval.
 - Latest source tree remains a frontend shell plus documentation. No backend, auth, database, test suite or lockfile is present.
+
+
+## Consolidated scope and visual/domain audit — 2026-12-18 (PR branch only)
+- Added `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md`: 22-domain business lifecycle decomposition, state machines, target entities, cross-domain invariants, roles, discovery gaps, failure paths and independent Devil's Advocate checklist.
+- Added `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md`: 22 screen definitions, role home screens, navigation, responsive interaction states and acceptance journeys.
+- Added `04-experience-design/BRAND-ASSET-MANIFEST.md`: approved BS logo composition, required production export matrix and original visual recovery instructions.
+- Updated master execution directive with binding references, logo preservation, visual implementation, domain traceability and independent Devil's Advocate governance.
+- Critical asset finding: audited Git tree had no original logo/dashboard/brand-board binaries. Historical filenames are recorded in manifest; exact originals must be recovered from authorized conversation attachments or reattached. No replacement has been falsely labelled as the approved original.
+- These are documentation/specification changes only. Admin UI remains a preview shell; no new backend, authentication, database, real workflows, logo export files, or screen implementation is claimed. Tests/build were not run for this documentation-only update.
+- Branch: `docs/autonomous-delivery-operating-model`; PR #1 remains unmerged. Main remains unchanged.
+
+
+## Agency-grade expansion — 2026-12-18 (PR branch only)
+- Added agency delivery blueprint with executive, creative, product, engineering, growth, QA, security, finance and independent Devil's Advocate workstreams plus a comprehensive deliverable checklist.
+- Added public website sitemap/page templates, customer journeys, SEO/GEO, CMS governance, booking funnel and website↔OS two-way sync contract.
+- Added Admin → Settings → Integrations specification, provider capability matrix, Google Business Profile/reviews safeguards, field ownership, webhook/outbox, conflict/retry/reconciliation/disconnect behavior.
+- Added frontend engineering specification covering admin, public website, customer self-service, staff mobile, typed API, component system, accessibility, performance and tests.
+- Updated existing master brand, SEO, integration and execution authorities with the new requirements and links.
+- All added content is design/engineering specification only. No live website, Google review connection, provider connection, two-way sync, production brand export or functional backend is claimed. CI/build status must be checked independently.
+
+- Added two editable SVG draft artworks under `public/brand/drafts/`: primary lockup and favicon concept. They are explicitly draft reconstructions based on the approved written direction, not the recovered original image and not owner-approved final assets. Designer QA, exact-reference recovery and owner approval remain open.
+
+## Brand and creative production update — 2026-12-18
+
+- Owner-selected logo: Concept B / B3; immutable exact-source rule recorded in the brand manifest and master brand DNA.
+- Brand Visual Board V1.0 overall direction: owner-accepted after Devil's Advocate review; production validation remains pending.
+- Added brand audit/approval record and website creative asset production brief.
+- The SVG files under public/brand/drafts/ remain unapproved reconstructions; they are not final B3 logo assets and must not be used in production.
+- First homepage hero background concept generated for owner review; it is illustrative, not the actual spa premises, not yet approved and not yet committed as a binary repository asset.
+- Binary creative exports and exact original B3 source are not yet present in the repository. Do not report the brand asset pack or Category 3 as complete.
+
+## Owner clarification — accepted generated brand assets and website status (2026-12-18)
+- Owner confirms B3 and generated logo variations / spa photography in shared boards are accepted. External original-source recovery is not a blocker; binary ingestion into repository remains.
+- Previous wording requiring original-source recovery before use is superseded.
+- Current app/page.tsx is an admin preview shell with no auth/backend/live data. It is not the public marketing website.
+- Public website routes are not implemented. Admin shell must move to /admin; public marketing site must own /.
+- Category 03 homepage scope is in WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
+- Muse implementation handoff and asset intake instructions are in 13-final-audit/MUSE-EXECUTION-PACK.md.
+
+## Final owner visual lock and Muse entry point — 2026-12-18
+- Added `MUSE-START-HERE.md` as the single first-read entry point for Muse. It establishes authority order, final decisions, read list, execution queue, prohibited mistakes and completion report.
+- Added `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` with final B3 logo composition rules, canonical palette, font roles, image subjects, homepage art direction, section rhythm, public/admin visual split and anti-patterns.
+- Canonical Champagne Bronze is confirmed as `#B8995B` from the clearest accepted B3 visual board. Older `#B9895B` reference is superseded.
+- `app/globals.css` now uses canonical brand colour tokens and no longer imports DM Sans from Google Fonts. Font binaries/self-hosted font configuration still require implementation QA; CSS fallback names alone do not prove fonts are loaded.
+- Owner accepts the standalone generated hero image `a_luxurious_spa_treatment_room_interior_moody_war.png` and generated photography direction. It is dark/negative-space left with warm treatment-room focal point right; use as desktop hero source, do not regenerate.
+- **Binary limitation:** the accepted original image files are present in the conversation asset context, but this GitHub connection currently exposes text-file writes and Git blobs only as text/base64, not a direct local-file upload. No high-resolution source image has been falsely marked committed. Muse must not use a tiny preview as production hero. Keep source binary ingestion explicitly pending and do not ask owner for a general ZIP; request an exact individual asset only if absolutely required by the actual execution environment.
+- The website remains not implemented; current `app/page.tsx` remains admin preview shell until Muse performs the route split and builds public routes.

@@ -28,3 +28,11 @@
 
 
 | R-022 | Signboard text or contact details may be misread / stale | Medium | Preserve source transcription, separate adjacent signboard numbers, verify map pin and phone ownership with owner before publishing or enabling customer contact | Open |
+
+
+| R-023 | Brand asset source missing from Git tree | Medium | Recover exact owner-approved reference from authorized attachment/library; preserve original; never substitute an unrelated logo; owner approval and provenance required before final export | Open |
+| R-024 | Website and admin data diverge through duplicated databases | Critical | One authoritative backend; shared domain APIs; field ownership, outbox/inbox, idempotency, reconciliation and E2E sync tests | Open |
+| R-025 | Google review display/response violates platform terms or fabricates social proof | High | Official permitted API or compliant official link/embed only; human approval; no scraping, gating or invented review content | Open |
+| R-026 | Integration sync overwrites canonical booking/payment/consent data | Critical | Explicit field ownership, version checks, conflict queue, append-only audit and reconciliation; never silent last-write-wins for money/booking/consent | Open |
+| R-027 | Public website publishes unverified location, hours, service, price or treatment claims | High | Owner evidence/approval gate and publication checklist; keep unconfigured facts hidden or clearly unavailable | Open |
+| R-028 | Agency-style team chart is mistaken for actual staff/agents | Medium | Label roles as capabilities; report actual tool/agent instantiation only with runtime evidence; independent human approval for high-risk work | Open |

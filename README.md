@@ -88,3 +88,50 @@ Repository visibility: PUBLIC by explicit owner decision (2026-12-18). Do not ch
 - [Latest repository audit](13-final-audit/REPOSITORY-AUDIT-2026-12-18.md)
 
 Current evidence: GitHub Actions runs 23, 24 and 25 passed install, typecheck and build. This is not production readiness. See implementation status for exact scope.
+
+
+## Canonical complete product specifications
+- [Complete 22-domain business decomposition](05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md)
+- [Admin panel screen-by-screen specification](04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md)
+- [Brand asset manifest and original visual recovery register](04-experience-design/BRAND-ASSET-MANIFEST.md)
+
+The approved BS monogram direction is preserved. The original generated logo/dashboard/brand-board binaries were not present in the audited Git tree; recover the exact conversation attachments before claiming those assets are committed. These documents are design specifications, not proof that the screens or backend have been implemented.
+
+
+## Agency-grade delivery and complete website/integration specifications
+- [Agency-grade delivery blueprint and master production checklist](13-final-audit/AGENCY-GRADE-DELIVERY-BLUEPRINT.md)
+- [Public website, booking experience and two-way OS sync](04-experience-design/PUBLIC-WEBSITE-AND-TWO-WAY-SYNC-SPECIFICATION.md)
+- [Admin Integrations Hub and two-way provider sync](07-integrations/INTEGRATION-HUB-AND-TWO-WAY-SYNC-SPECIFICATION.md)
+- [Frontend engineering specification](03-architecture/FRONTEND-ENGINEERING-SPECIFICATION.md)
+- [Complete domain decomposition](05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md)
+- [Admin panel screen specification](04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md)
+- [Brand asset manifest](04-experience-design/BRAND-ASSET-MANIFEST.md)
+
+The website and admin must use one authoritative Spa OS backend; two-way sync must be explicit, field-owned, idempotent, reconciled and permission/consent-safe. All providers are configured under Administration → Settings → Integrations. Specifications do not imply implementation or live connection.
+
+
+### Draft logo artwork (not final approval)
+- [Primary BS logo SVG draft](public/brand/drafts/black-scissor-spa-primary-draft.svg)
+- [BS favicon SVG draft](public/brand/drafts/black-scissor-spa-favicon-draft.svg)
+These are editable vector draft reconstructions based on the approved written direction. They are not the recovered original image or final approved logo masters. See the Brand Asset Manifest for QA and approval gates.
+
+## Brand & creative production — current owner decisions
+- Selected logo: **Concept B / B3**. Owner accepts the generated B3 artwork and generated variations in the shared brand boards. No external recovery blocker; see 04-experience-design/BRAND-ASSET-MANIFEST.md.
+- Brand Visual Board V1.0 direction accepted; production checks remain open. See 04-experience-design/BRAND-VISUAL-BOARD-AUDIT-AND-APPROVAL.md.
+- Website creative production brief: 04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
+- Use the accepted generated spa photography and B3 artwork. Do not regenerate accepted assets; if cropping a composite board, label the crop as raster.
+
+## Latest owner decisions — 2026-12-18
+- B3 (Concept B, variation B3) and generated logo/photo assets are accepted; no external original-source recovery required.
+- Muse's binding instructions: 13-final-audit/MUSE-EXECUTION-PACK.md.
+- Asset inventory and ingestion: 04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md.
+- Homepage and public/admin route requirements: 04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md.
+- The current root app is an admin preview shell; the public marketing website is not implemented. Move admin to /admin and build public /.
+
+## Start here for Muse
+1. Read [MUSE-START-HERE.md](./MUSE-START-HERE.md) before every implementation task.
+2. Use [Final Visual Design Lock](./04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md) as the authority for B3, palette, typography, photography and homepage design.
+3. Use [Muse Execution Pack](./13-final-audit/MUSE-EXECUTION-PACK.md) for implementation sequence, guardrails and test/report rules.
+4. Use [Asset Catalogue](./04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md) for accepted visual inventory and provenance.
+
+**Owner's latest direction:** do not require a separate ZIP or repeated prompt. Keep the repository self-describing. B3 and the generated spa photography are approved; no replacement generation. The current public website is not yet implemented.

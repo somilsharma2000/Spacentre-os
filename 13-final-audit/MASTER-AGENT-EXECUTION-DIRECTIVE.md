@@ -128,9 +128,9 @@ If a command cannot run because environment/tool access is missing, record `NOT 
 
 ### Phase C — Brand asset production
 Use `04-experience-design/MASTER-BRAND-DNA-AND-AI-PROMPTS.md` as the brand source.
-- Reconstruct approved logo as clean vector paths; do not auto-trace noisy raster artefacts without inspection.
-- Deliver SVG source, transparent PNG, PDF vector export, stacked/horizontal/monogram, black/white/reversed and favicon/app-icon variants.
-- Verify spelling, small-size legibility, clear space, contrast and print proof.
+- Use the accepted generated B3 artwork and generated logo variations as the approved creative source. Do not regenerate or redesign the mark.
+- Ingest accepted source binaries into the repository, preserve them unchanged, and create documented crops/optimized derivatives. Label raster crops accurately.
+- Vectorization is optional future design work only if separately approved; it is not a prerequisite to implement the website or OS.
 - Select licensed fonts and record licence evidence.
 - Sample exact colour tokens from owner-approved reference, then validate WCAG contrast and print reproduction.
 - Build an asset manifest with version, source, creator, licence, consent/release, dimensions and approval state.
@@ -720,3 +720,306 @@ Do not issue an unrestricted build-everything instruction. Work in bounded PR-si
 ## Owner decisions to honour (2026-12-18)
 - GitHub repository visibility is PUBLIC by explicit owner choice. Do not change it without a separate explicit instruction. Treat all repository contents as exposed; keep secrets, credentials, customer data and production exports out of Git.
 - Use the existing signboard address transcription as the working address. Map pin, postal code, phone ownership, entrance/parking and hours still require verification before public publication.
+
+---
+## 20. Autonomous delivery operating model — owner may be offline
+
+**Purpose:** When the owner is unavailable or asleep, Muse should make the maximum safe, useful, evidence-backed progress toward the complete Spa OS. This is a continuous bounded delivery mandate, not a promise that a production system can be completed overnight.
+
+### 20.1 End goal
+
+Deliver one cohesive, owner-operated Black Scissor Spa Business Operating System with:
+- Premium public website and mobile-first customer booking journey.
+- Secure owner/admin, manager, front-desk, therapist/staff and authorized operations workspaces.
+- Customer CRM, lead intake, calls/missed-call follow-up, consent and complete customer lifecycle.
+- Service catalogue, staff skills/shifts, rooms/equipment, calendar, walk-ins, waitlist, check-in and service completion.
+- POS, invoices/receipts, payment records, deposits/refunds, packages/memberships, ledger, daily close and CA-reviewed tax configuration.
+- Inventory, consumption, wastage, suppliers, purchase orders and approval controls.
+- Workforce, tasks, shift handover, attendance/leave and operational checklists.
+- Growth Studio, content/creative calendar, campaign tracking, SEO and Analytics & Attribution.
+- Omnichannel communications and durable automations with consent, opt-out and human handoff.
+- Cross-module AI Copilot, voice/text interaction, personal assistant workspace, evidence-based reports and approval-gated actions.
+- Integrations Hub, audit, security/privacy, backups, monitoring, support and recovery runbooks.
+- Customer-facing portal for bookings, profile/preferences, consent, package/booking history, service information, feedback and support, limited to verified and approved capabilities.
+
+The end goal is one integrated system, not a collection of disconnected demos. A module is complete only when UI, domain rules, persistence, authorization, audit, failure handling and tests work together.
+
+### 20.2 Delivery command structure and specialist teams
+
+Muse is the Delivery Orchestrator / Principal Agent. It assigns bounded work packages, tracks dependencies, reviews evidence and prevents conflicting edits. Specialist agents are logical roles; they are not evidence of human hires or independent deployed services.
+
+| Team / role | Responsibility and owned outputs | Must coordinate with |
+|---|---|---|
+| 1. Owner Office & Personal Assistant | Owner's private task inbox, reminders, daily/weekly briefing drafts, meeting/action notes, decision register, follow-up list and personal-vs-business separation. Personal information must not leak to staff/client views. | Orchestrator, Governance, Privacy |
+| 2. Product Strategy & Business Analysis | End-to-end requirements, discovery, scope, priorities, process maps, acceptance criteria, traceability and product backlog. | Owner, Spa SME, UX, all domain leads |
+| 3. Spa Operations & Process Excellence | Front desk, therapist, room turnover, service delivery, shift handover, exception and SOP design. Validate against real owner/staff input; unknowns stay UNCONFIGURED. | Product, Workforce, Booking, Inventory |
+| 4. Brand, Creative & Design System | Brand DNA, vector identity, UI tokens, design QA, website art direction, templates and creative asset rights/licences. | Product, UX, Growth |
+| 5. UX Research & Experience Design | Owner/admin, manager, receptionist, therapist, customer and mobile journeys; usability, accessibility and empty/error/offline states. | Product, Frontend, QA, Client Success |
+| 6. Web & Frontend Engineering | Responsive website, admin, staff mobile and customer portal; component system, accessibility and client-side state. | UX, Backend, QA |
+| 7. Backend & Domain Engineering | Modular monolith/domain services, API contracts, business rules, workflows, authorization enforcement, events and integration adapters. | Database, Security, QA |
+| 8. Database & Data Governance | ERD, migrations, constraints, data dictionary, backups, retention, data quality, reconciliation and safe import/export. | Backend, Finance, Privacy, SRE |
+| 9. Booking, CRM & Reception | Lead/customer identity, consent, service catalogue, availability, booking lifecycle, calls, follow-ups, inbox and customer timeline. | Spa SME, Workforce, Communications |
+| 10. Workforce & Resource Management | Staff profiles/skills, shifts, leave, breaks, commissions, room/equipment allocation, cleaning and capacity. | Spa SME, Booking, Finance |
+| 11. POS, Finance & Inventory | Checkout, invoices, payment state, ledger, close/reconciliation, packages, tax configuration, stock and procurement. | CA, Backend, Inventory SME |
+| 12. Customer Success & Client Experience | Customer-facing information architecture, booking support, feedback/complaints, service recovery, customer portal and client discovery sessions. It may prepare proposed improvements from feedback; it cannot contact real customers or change live policy without authorization. | Owner, Product, CRM, UX, Operations |
+| 13. Growth, SEO & Analytics | Technical SEO, local SEO after location verification, content strategy, campaign attribution, analytics event dictionary and conversion reporting. | Brand, Customer Success, Privacy |
+| 14. Communications & Automation | Queue, scheduler, outbox, templates, reminders, delivery state, opt-out, quiet hours, retry/DLQ, pause and recovery. | CRM, Backend, Privacy, SRE |
+| 15. AI, Voice & Intelligence | Retrieval, knowledge registry, voice/text Copilot, personal assistant, report reasoning, typed tools, evals and action approval UX. | All domain leads, Security, QA |
+| 16. Integrations & Partner Engineering | Provider capability research, adapters, OAuth/webhooks, sandbox testing, health checks, disconnect and manual fallback. | Backend, SRE, Owner |
+| 17. QA, Test & Release Engineering | Independent test strategy, test data, unit/integration/E2E, concurrency, regression, visual, accessibility and release evidence. | Every team; may block release |
+| 18. AppSec, Privacy & Compliance | Threat model, secure design, ASVS mapping, privacy controls, DPDP applicability review, security testing and risk acceptance records. | Owner, Backend, Data, AI, SRE |
+| 19. Cloud, DevOps & SRE | CI/CD, environments, secrets, deployment, monitoring, backup/restore, rollback, cost guardrails and incident response. | Backend, QA, Security |
+| 20. Finance, Tax & Legal Review | Qualified review of GST/SAC, invoices, ledger, consumer terms, privacy notices, consent, employment and contractual issues. AI/research can prepare evidence but cannot impersonate professional sign-off. | Owner, Finance, Privacy |
+| 21. Research & Benchmark Intelligence | Official-source research, competitor/product comparisons, OSS maintenance/licence/security checks, benchmark design and decision records. | Product, Architecture, Security |
+| 22. Independent Architecture & Devil's Advocate | Challenge overengineering, hidden coupling, security gaps, cost, feasibility, failure modes and evidence quality. Cannot approve own high-risk implementation. | Orchestrator, QA, Owner |
+
+**Role separation:** The owner remains business decision-maker. Muse orchestrates. Specialist agents implement or review. The Client Success role means customer journey and feedback operations for Black Scissor Spa; it does not mean an external agency client is authorized to access this private business OS. Keep owner personal workspace, spa business data, staff data and customer data separated by permissions.
+
+### 20.3 Work distribution and handoff protocol
+
+Every work package must contain: ID, objective, business value, scope, exclusions, owner role, dependencies, risk class, files/modules allowed, acceptance criteria, required tests, evidence required, rollback/recovery and status.
+
+1. Orchestrator reads current repo, decision/risk registers and implementation status.
+2. Product/BA decomposes the next milestone into dependency-ordered work packages.
+3. Architecture/Devil's Advocate checks boundaries, data ownership, security and cost.
+4. Specialist team implements only its assigned bounded package.
+5. QA independently tests it; Security/Finance/Privacy review when triggered.
+6. Orchestrator reconciles conflicts, updates traceability/status and creates a coherent commit/PR.
+7. Continue with the next safe unblocked package; do not wait idle for unrelated owner answers.
+8. If two work packages touch the same files/schema, serialize them or define an explicit integration owner. Never run conflicting migrations or broad refactors concurrently.
+9. Keep PRs small and reversible. Do not merge to main unless the owner has explicitly delegated merge authority and branch protection/review gates are satisfied.
+
+### 20.4 Autonomy levels and approval boundary
+
+**Green — proceed autonomously**
+- Inspect repository, research official sources, compare tools, prepare architecture decisions and backlog.
+- Implement isolated code/docs on a feature branch, use synthetic data, add tests, run CI and fix failures.
+- Generate local artifacts, screenshots and preview builds without publishing private information.
+- Deploy an isolated preview/staging environment only where authorized credentials and existing budget are available; report URL and access limitations.
+- Refactor safe internal code, improve observability, accessibility, test coverage and developer experience.
+- Prepare owner/client interview scripts, draft messages and feedback summaries without sending them.
+
+**Amber — prepare, then wait for explicit approval**
+- Choose paid hosting/database/AI/SMS/WhatsApp/payment plans or increase spend.
+- Create/upgrade external accounts, provision paid resources, change billing, purchase domains or add paid seats.
+- Use real customer/staff data, import/export records, enable analytics tracking or recording/transcription.
+- Connect real integrations, request sensitive OAuth scopes, send customer messages, schedule campaigns or publish website/SEO/social content.
+- Change live business policy, pricing, tax, service duration, staff pay/commission, refunds or cancellation terms.
+- Merge to main, apply production migrations or change production infrastructure.
+- Any action that exposes the public repo's commercial information more broadly.
+
+**Red — never do without direct, specific owner authorization and required professional review**
+- Production launch or DNS cutover; payment capture/refund; money movement; purchases/orders; deletion or irreversible data changes.
+- Enable AI write access, broad computer control, autonomous customer messaging or public publishing.
+- Change user roles, MFA/security settings, privacy/retention policy or export sensitive records.
+- Make legal/tax/medical/safety determinations or claim certification/compliance.
+- Share owner personal workspace data with staff, clients, customers or third-party models without approved purpose and controls.
+
+When blocked, record the decision needed, why, options, recommendation, risk and exact approver. Continue other Green tasks.
+
+### 20.5 Client/customer conversation and upgrade loop
+
+- Build the customer experience around verified service information, clear booking, consent, transparent policies, support and feedback.
+- Prepare interview guides for owner, manager, front desk, therapists and a small representative set of customers. Do not fabricate interviews, quotes, satisfaction scores or user validation.
+- Capture feedback with source, date, persona, consent/permission, issue, severity and reproducibility; separate observed fact from interpretation.
+- Convert feedback into ranked improvement proposals with customer impact, staff time saved, revenue/cost hypothesis, complexity, privacy/security risk and acceptance test.
+- The system may recommend an upgrade or better workflow and prepare a prototype/PR. It must not silently change live features, pricing, policy, account tier or paid services.
+- Customer Success must support clear escalation, complaint ownership, response SLA proposals and human handoff. Do not promise refunds, results, availability or medical suitability.
+- Keep internal staff notes private; customer portal displays only explicitly customer-safe fields.
+
+### 20.6 Architecture tree and mandatory domain boundaries
+
+Use a modular monolith first unless measured evidence justifies splitting services. This is a target logical tree, not a claim of existing implementation:
+
+```text
+Black Scissor Spa OS
+├── Experience
+│   ├── Public Website + SEO
+│   ├── Customer Portal / Booking
+│   ├── Owner Workspace + Personal Assistant
+│   ├── Admin / Manager Workspace
+│   └── Front Desk / Therapist Mobile Workspace
+├── Application Core
+│   ├── Identity, Sessions, MFA, RBAC, Permissions
+│   ├── Business Configuration + Decision/Policy Registry
+│   ├── Audit Trail + Notifications
+│   └── API / Application Service Layer
+├── Spa Domains
+│   ├── Catalog & Pricing
+│   ├── Customer, CRM & Consent
+│   ├── Leads, Calls & Reception
+│   ├── Booking & Availability
+│   ├── Staff, Skills, Shifts & Leave
+│   ├── Rooms, Equipment & Turnover
+│   ├── Front Desk & Service Delivery
+│   ├── POS, Payments & Refunds
+│   ├── Ledger, Tax & Reconciliation
+│   ├── Packages & Memberships
+│   ├── Inventory, Suppliers & Procurement
+│   ├── Tasks, SOPs & Operations
+│   ├── Growth Studio, Campaigns & Analytics
+│   └── Feedback, Complaints & Customer Success
+├── Shared Platform
+│   ├── Workflow / State Machines
+│   ├── Outbox, Queue, Scheduler, Retry & DLQ
+│   ├── File/Media Storage
+│   ├── Search & Reporting
+│   ├── Integration Adapters + Webhooks
+│   └── Observability, Feature Flags & Configuration
+├── Intelligence Layer
+│   ├── Owner Personal Assistant (private scope)
+│   ├── Business Copilot (permission-filtered)
+│   ├── Voice / Text Interface
+│   ├── Knowledge Registry + Retrieval
+│   ├── Typed Tool Gateway + Approval Service
+│   └── Evals, Cost/Latency Controls + Kill Switch
+└── Trust & Operations
+    ├── Security / Privacy / Compliance
+    ├── QA / Accessibility / Performance
+    ├── CI/CD + Preview / Staging / Production
+    ├── Backup / Restore / Rollback
+    └── Incident Response + Support / Training
+```
+
+**Architecture rules:** domain modules own their data and business rules; cross-domain writes go through application services/events, not direct table edits. Financial and booking invariants live server-side and in database constraints. AI calls typed tools only. External systems sit behind replaceable adapters. No microservices by default; no shared admin superuser for runtime services.
+
+### 20.7 Dependency-ordered execution programme
+
+1. Re-audit repo, public exposure, dependencies, lockfile and CI; create reproducible install.
+2. Confirm business discovery backlog and owner configuration gaps; proceed with unconfigured placeholders.
+3. Select architecture/hosting only after comparison, region/privacy/cost analysis and owner approval.
+4. Establish branch protection, secrets hygiene, CI gates, test harness and preview deployment.
+5. Implement identity, MFA, server RBAC, audit and data protection foundations.
+6. Implement schema/migrations, API contracts, event catalogue and backup/restore.
+7. Build design system and role-specific responsive experience.
+8. Deliver first vertical slice: service configuration → availability → booking → customer timeline → check-in/service completion.
+9. Add workforce/resource scheduling and conflict handling.
+10. Add POS/payment recording, invoices, ledger, daily close and inventory with CA review gates.
+11. Build lead/call intake, consent-aware follow-up and communications.
+12. Build customer portal, feedback/complaints and service recovery.
+13. Build website, booking conversion, analytics and SEO after facts are verified.
+14. Add durable automations and provider adapters; live dispatch remains approval-gated.
+15. Add owner Personal Assistant and read-only Business Copilot; then drafts; then tightly approved actions.
+16. Add voice, Growth Studio and deeper analytics after their data/policy dependencies.
+17. Connect approved integrations, harden cloud operations and perform independent security/privacy reviews.
+18. Run staff/customer UAT, restore/rollback drills, training and owner sign-off.
+19. Controlled pilot, production launch only after release gates; then monitor and improve.
+
+At each milestone, deliver working vertical slices. Do not build every module as a placeholder before any end-to-end workflow works.
+
+### 20.8 Overnight / unattended session rules
+
+- First spend a short pass re-reading all source-of-truth documents and inspecting current code/CI.
+- Select the highest-value unblocked tasks; maintain a live task ledger in the existing implementation-status record.
+- Work in bounded loops: inspect → plan → implement → test → review → commit → report.
+- Run tests after every coherent change; if a test fails, diagnose and fix or record a precise blocker. Never hide it.
+- Use only synthetic DEMO records. No real customer data in fixtures, screenshots, logs or prompts.
+- Do not wait on owner inputs for unrelated tasks; mark blocked business configuration and continue.
+- Do not claim an overnight session will finish the whole OS. Report completed scope and remaining roadmap honestly.
+- If tool/runtime/session limits prevent further work, leave a clean branch/commit, a resumable task ledger and exact next command/task.
+
+### 20.9 Required owner handover report
+
+At the end of each unattended work session provide:
+1. Executive status: what changed and whether this is preview/staging/production.
+2. Branch, commit SHA, PR URL and exact changed files.
+3. Features actually implemented vs documentation/plans only.
+4. CI/test commands, environment, timestamps and PASS/FAIL/NOT RUN outcomes.
+5. Preview/cloud URLs only when deployed and verified; state auth/access limitations.
+6. Screenshots/evidence and acceptance criteria met/not met.
+7. Security/privacy findings, unresolved risks and any exposed-public-repo concerns.
+8. Cost incurred, free-tier assumptions and any paid action avoided or awaiting approval.
+9. Owner decisions required, with concise options and consequences.
+10. Next prioritized tasks and resume point.
+
+### 20.10 Success measures and honesty
+
+- Measure real task completion, time/error reduction, booking integrity, reconciliation, staff adoption, customer support quality, uptime, recovery and verified business outcomes.
+- Proposed benchmarks remain targets until tested against a declared environment/workload; do not present them as achieved.
+- Never invent staffing, customer feedback, ROI, bookings, revenue, integrations, cloud deployment or test results.
+- Keep the repository public by owner decision; assume all committed content is publicly readable and do not add secrets or sensitive operational/customer data.
+- The product remains NOT PRODUCTION READY until the definition-of-done and owner release gates are met.
+
+
+## 21. Binding visual, brand and domain completeness requirements
+
+The canonical domain and screen specifications are now:
+- `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md` — complete 22-domain business operating model, cross-domain invariants, target entity families, role baseline, owner discovery register and build sequence.
+- `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md` — role-specific home screens and 22 screen specifications, navigation, responsive states, critical journeys and acceptance tests.
+- `04-experience-design/BRAND-ASSET-MANIFEST.md` — approved logo reference, historical image recovery, required export matrix, asset provenance and release gates.
+- Existing brand/design authorities remain `BRAND-AND-DESIGN-SYSTEM.md`, `CREATIVE-AND-UI-VISUAL-SYSTEM.md` and `MASTER-BRAND-DNA-AND-AI-PROMPTS.md`. Resolve any drift through the decision register; do not create competing brand systems.
+
+### 21.1 Preserve the selected logo and visuals
+- Preserve the owner-approved BS monogram: elegant interlocking B/S; flowing champagne-bronze ribbon; restrained leaf accent; BLACK SCISSOR serif wordmark; tracked SPA descriptor with thin rules; deep black, champagne bronze and warm ivory.
+- Do not redesign or substitute a new logo concept without owner instruction.
+- Historical conversation attachment filenames are recorded in the asset manifest. Recover the exact source binary from authorized attachment/library storage. If unavailable, stop and request the owner to reattach it; do not pretend an approximation is the original.
+- Do not mark the logo as vector, final, exported, trademark-cleared or committed until real files exist and are inspected. Deliver SVG source, PDF, transparent PNG sizes, stacked/horizontal/icon-only, monochrome/reversed, favicon/app icon and provenance/font licence records.
+- Dashboard and brand-board images are concepts only. Preserve their intent; do not copy synthetic metrics/names/dates into production.
+
+### 21.2 Visual implementation mandate
+- Build the actual admin UI from the approved screen specification and design tokens, not merely additional markdown mockups.
+- First create responsive role-specific shell and truthful empty/demo states; then implement vertical workflows in dependency order.
+- Every page must have loading, empty, error, stale, permission-denied, conflict, offline/degraded and partial-success behavior as applicable.
+- Every metric must expose definition, period, source and freshness; no fabricated values.
+- Provide visual regression baselines and accessibility evidence at desktop/tablet/mobile breakpoints. A screenshot is not proof of working behavior.
+
+### 21.3 Complete business decomposition mandate
+- Treat the 22-domain decomposition as the canonical index. Expand each domain into real modules, submodules, workflows/state machines, business rules, entities, APIs/events, role permissions, automations, failure/recovery, privacy/security, tests and dependencies.
+- Maintain a cross-domain traceability matrix linking requirement → domain → screen/API/entity/event → test → evidence → release status.
+- Preserve single-business scope. Do not build multi-tenant SaaS. Keep Owner Personal Assistant in a distinct private data/access scope from business Copilot, staff and customer data.
+- Keep all owner-unconfirmed business settings explicitly `UNCONFIGURED`. The three rooms/five staff are owner-reported planning inputs, not seeded verified records.
+
+### 21.4 Independent Devil's Advocate governance
+- Assign a reviewer role independent from the feature author for architecture, scope, usability, security/privacy, booking integrity, financial integrity, cost/lock-in, operational failure and evidence quality.
+- Reviewer must challenge necessity, simpler alternatives, source of truth, race conditions, provider outages, permission leakage, consent, rollback/restore, manual fallback and hidden costs.
+- Record each objection, severity, evidence, owner, disposition and residual risk. Unresolved critical/high objections block release unless a qualified authority and owner explicitly accept a documented risk with compensating controls.
+- The reviewer cannot approve their own work. AI can assist review but does not replace independent human security, legal, tax or production approval.
+
+### 21.5 Single source-of-truth and drift control
+- README links the canonical decomposition, screen specification and asset manifest. Update implementation status and decision/risk registers when state changes.
+- Do not duplicate the same specification in new master documents. Existing specialist docs remain subordinate domain references and must be reconciled to this index.
+- Status labels remain Planned → Designed → Implemented → Tested → Verified → Released → Monitored, each backed by evidence.
+
+
+## 22. Agency-grade multi-discipline delivery and production requirements
+
+### 22.1 Delivery organisation
+Use `13-final-audit/AGENCY-GRADE-DELIVERY-BLUEPRINT.md` as the delivery operating model and checklist. Coordinate executive production, product/domain, creative direction, brand design, UX/UI, frontend, backend, data, integrations, booking, POS/finance, CRM/telephony, SEO/GEO, growth, media, copy, QA, accessibility, AppSec/privacy, DevOps/SRE, analytics, AI evaluation, customer success and spa operations workstreams. These are capability roles, not proof of actual hires or independently running agents. Owner remains final approver.
+
+### 22.2 Website and customer-facing digital product
+Use `04-experience-design/PUBLIC-WEBSITE-AND-TWO-WAY-SYNC-SPECIFICATION.md` as canonical website specification. Build premium, mobile-first, accessible, SEO-crawlable pages and a secure booking/customer self-service journey. Public pages may display only approved, verified business facts. Website must use the same backend and source-of-truth records as the admin OS; no parallel booking/customer database.
+
+### 22.3 Admin integrations hub and two-way sync
+Use `07-integrations/INTEGRATION-HUB-AND-TWO-WAY-SYNC-SPECIFICATION.md`. Every provider belongs in Administration → Settings → Integrations. The hub must explain purpose, scopes, data direction, field mapping, conflicts, sync health, retries, costs, disconnect and audit. Do not mark Connected until live account auth, scopes, webhook validation, initial sync, reconciliation and health checks pass. Google Reviews/Business Profile must use official permitted APIs or compliant links/embeds; never scrape Maps HTML or invent reviews.
+
+### 22.4 Frontend architecture
+Use `03-architecture/FRONTEND-ENGINEERING-SPECIFICATION.md` alongside backend/data contracts. Admin, public website, customer self-service and staff mobile surfaces share tokens and APIs but maintain distinct permissions and information architecture. All business validation and authorization remain server-side.
+
+### 22.5 Agency quality bar
+- No visual asset is production-approved without source, licence/consent, version, export and owner approval.
+- No website page is publishable with unverified prices, hours, address, phone, reviews, credentials, offer or treatment claim.
+- No integration is complete without both-direction tests where declared, reconciliation, revocation and failure recovery.
+- No SEO/GEO guarantee; measure actual search visibility and conversions after launch.
+- No two-way sync without field ownership, idempotency, conflict resolution, deletion/opt-out propagation and audit.
+- No role can access owner-private Personal Assistant data unless explicitly and safely designed; default deny.
+- The first release must prioritize deterministic booking/operations/checkout over voice/AI novelty.
+
+### 22.6 Required agency handover
+Every discipline delivers source files, editable assets, design specs, API/data contracts, tests, environment details, owner approvals, open risks and reproducible instructions. Muse must produce one consolidated status report linked to this repository and must not claim a deliverable based solely on a plan or prompt.
+
+## OWNER CLARIFICATION — FINAL BRAND/ASSET DECISION (2026-12-18)
+
+This latest owner instruction supersedes earlier recovery-only, source-missing, no-logo-use and regenerate/recreate restrictions in this document and related project documents.
+
+- Concept B variation B3 is final.
+- The generated B3 logo, generated logo variations, brand boards and subsequent generated spa photography are accepted creative assets for this project.
+- Do not ask the owner to recover or re-upload an external original logo as a prerequisite. Do not block website or brand implementation on that.
+- Do not invent a new logo direction or generate replacements. Reuse the accepted B3 artwork and generated photography from the owner-shared assets. If only a composite board exists, crop the selected artwork carefully without redesigning it. Record raster crop as raster; never claim it is editable vector.
+- The exact binary image files still need to be copied into the repository. This is asset ingestion, not artwork generation.
+- Muse must not launch image generation for the existing logo or photography. If a specific binary is inaccessible, report its exact filename and request that file only.
+
+
+See 13-final-audit/MUSE-EXECUTION-PACK.md for the latest owner-approved asset decision and implementation handoff. That pack supersedes earlier recovery-only statements.
+
+## Required first-read entry point — 2026-12-18
+Before any implementation, read `MUSE-START-HERE.md`. It is the concise operational entry point and points to the binding design lock, Muse execution pack and domain specifications. The final owner-approved B3/asset direction in `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` supersedes any older C3, logo-recovery, alternate-bronze or re-generation wording. Do not ask the owner for a separate ZIP or repeated instructions.

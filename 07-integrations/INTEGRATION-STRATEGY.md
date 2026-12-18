@@ -35,3 +35,7 @@ Build internal adapter contracts and provider capability boundaries as part of a
 - Keep core booking, POS, customer records and operations usable without external providers.
 - Show required permissions, data exchanged, expected cost/limits and disconnect/revocation behavior before connection.
 - Mark a provider Connected only after OAuth/scopes, callback validation and live health check succeed.
+
+
+## Integrations Hub implementation alignment
+The single management surface is Administration → Settings → Integrations. Use `INTEGRATION-HUB-AND-TWO-WAY-SYNC-SPECIFICATION.md` as the detailed contract. Provider rows are Planned until owner authorizes account access. Every adapter must document scopes, data fields, sync direction, field ownership, webhook signature validation, idempotency, retry/DLQ, reconciliation, cost/limits and disconnect. Website and admin share backend domain services; do not create separate customer/booking sources. Google Reviews must be sourced through permitted official APIs or a compliant official review link/embed, never scraped. A connected badge requires verified live health.
