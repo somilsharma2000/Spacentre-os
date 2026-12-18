@@ -221,11 +221,10 @@ The creative director must use this document and the approved brand reference as
 
 ## 10. Owner-confirmed exact logo lock — 2026-12-18 (highest-priority creative constraint)
 
-The owner explicitly selected **Concept B — B3**. This is the one and only approved logo master direction. Any prior mention of C3, Concept C, generic BS exploration or an AI-refined/recreated mark is not an approval and must not be used.
+## FINAL OWNER LOCK — Concept B / B3 (2026-12-18)
+The owner confirms Concept B variation B3 as the final logo direction. The generated B3 artwork and generated logo variations shown in the owner-shared brand boards are accepted. This decision supersedes any older requirement to recover an external original before proceeding.
 
-**Preserve B3 exactly.** The original B3 artwork must be placed as supplied. Do not redraw or regenerate the B/S monogram, letterforms, ribbon, leaf, BLACK SCISSOR wordmark, SPA descriptor, spacing, geometry or composition. Do not ask an image model to create a new logo. For any image generation, create the photographic/background asset with a clean logo-safe area; composite the exact original B3 asset afterwards using a design tool. If the exact source asset is not available in the working repository, leave the logo area blank and record SOURCE ASSET REQUIRED.
-
-The existing SVGs in public/brand/drafts/ are unapproved draft reconstructions and must not be treated as the approved B3 source or used in published assets.
+**Preserve the approved B3 appearance.** Do not redesign, regenerate, reinterpret or alter the interlocking B/S monogram, ribbon path, leaf, BLACK SCISSOR wordmark, SPA descriptor, proportions or composition. Use the accepted generated artwork. If only a composite board is accessible, crop the exact approved B3 panel carefully; record the crop bounds and label the output as raster. Never claim it is a vector master. Existing draft SVGs under public/brand/drafts/ are not the approved artwork and must not replace it.
 
 ## 11. Owner approval of Brand Visual Board direction — 2026-12-18
 
@@ -234,7 +233,7 @@ The owner accepted the overall Brand Visual Board direction after Devil's Advoca
 ## 12. Website creative asset production guardrails
 
 - Produce clean photographic backgrounds first; do not render the B3 logo or text inside generated images.
-- Composite only the exact original B3 source after recovery. Never approximate it.
+- Use the accepted generated B3 artwork/variation from the owner-shared source boards. If a crop is necessary, preserve the approved artwork and label it as a raster crop. Never approximate or redesign it.
 - Desktop and mobile hero compositions are separate artboards/crops, not stretched versions.
 - Use verified business facts only. Until verified, omit address, phone, opening hours, prices, offers, service durations, testimonials, staff credentials and availability.
 - Generic illustrative spa interiors must not be represented as Black Scissor Spa's actual premises.
