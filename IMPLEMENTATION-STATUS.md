@@ -106,3 +106,7 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Added `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md`: buildable customer/CRM, service, booking, staff verification, rooms, front desk, POS, inventory and marketing journeys with acceptance tests.
 - These specifications are not claims that backend, database, auth or workflows have been implemented. Provider selection, production configuration, binary assets and real business configuration remain outstanding.
 - PR #1 remains unmerged; do not merge or deploy without owner approval.
+
+
+## Superseding route status clarification — 2026-12-19
+The earlier historical note saying `app/page.tsx` remains the admin preview shell is superseded. On the current PR head, the preview shell is at `app/admin/page.tsx` and `app/page.tsx` has been removed to leave the root route available for Muse's public website implementation. The admin preview remains unauthenticated and must not be described as production-secure. No CI run for the latest head was returned at the time of this clarification.
