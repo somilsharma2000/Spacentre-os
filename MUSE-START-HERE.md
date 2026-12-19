@@ -32,11 +32,14 @@ If two repository documents disagree, do not guess. The latest dated owner decis
 - `03-architecture/FRONTEND-ENGINEERING-SPECIFICATION.md`
 - `03-architecture/BACKEND-ENGINEERING-SPECIFICATION.md`
 - `03-architecture/DATA-MODEL-AND-API-CONTRACTS.md`
+- `03-architecture/IMPLEMENTATION-ARCHITECTURE-AND-SECURITY-DECISIONS.md`
 - `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md`
 - `04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md`
 - `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md`
 - `04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md`
+- `04-experience-design/ROUTE-AND-ROLE-ACCESS-MAP.md`
 - `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md`
+- `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md`
 - `06-ai-copilot/AI-COPILOT-CHARTER.md`
 - `08-security-compliance/SECURITY-PRIVACY-BASELINE.md`
 - `09-quality-assurance/` and `10-roadmap/PHASE-ROADMAP.md`
@@ -48,12 +51,13 @@ If two repository documents disagree, do not guess. The latest dated owner decis
 2. Reconcile stale logo-recovery/C3/palette instructions and update decision/status docs.
 3. Ingest the already accepted B3/logo/photo source files available in the project asset context. Do not request a general ZIP. If the environment cannot access one specific binary, report its exact name and keep working on other tasks. Do not generate a replacement.
 4. Create asset manifest with dimensions, checksums, provenance, crop rectangles and illustrative-vs-real labels.
-5. Move admin preview from `app/page.tsx` to `app/admin/page.tsx`, preserving no-live-data safeguards and clearly labelling preview/no-auth.
+5. Continue the route separation already started: the old preview shell is now at `app/admin/page.tsx`; `app/page.tsx` has been removed so the public homepage can be built cleanly. Keep admin preview-only until server authentication exists.
 6. Build the public marketing website at `/` using the final visual design lock. Do not pretend booking is live; enquiry is allowed only when the form actually submits safely.
 7. Build Services, About, Gallery, Contact, Book/Enquiry, Privacy and Terms pages using approved/verified content only.
-8. Implement the OS foundation (auth, roles, audit, DB, services, staff/resources, CRM, booking integrity, front desk, POS/finance, inventory) in dependency order from roadmap.
-9. Add AI Copilot only after permissions, data contracts, audit and approval controls exist.
-10. Integrations last, with owner approval and live health-check evidence.
+8. Implement the platform foundation from `03-architecture/IMPLEMENTATION-ARCHITECTURE-AND-SECURITY-DECISIONS.md`: NestJS modular API, PostgreSQL/Prisma, auth/session/MFA, deny-by-default RBAC, audit, migrations and tests.
+9. Implement operational workflows from `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md` in dependency order: catalog, CRM, staff qualification verification, shifts, rooms, booking concurrency, front desk, POS/finance and inventory.
+10. Add AI Copilot only after permissions, data contracts, audit and approval controls exist.
+11. Integrations last, with owner approval and live health-check evidence.
 
 ## Do not do these things
 - Do not generate new logo, spa photos or website hero if accepted source assets already exist.
