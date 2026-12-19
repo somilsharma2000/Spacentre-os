@@ -182,3 +182,12 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Tree audit found no test files, SQL/ORM schema or migrations, OpenAPI document, package lockfile or deployment infrastructure; app source is limited to the preview shell and layout/styles. No backend/auth/database/domain runtime or approved production binary brand assets are evidenced in the tree.
 - Current verdict: **NOT PRODUCTION READY; BUILD READY PARTIAL.** See the readiness audit for P0 contracts, owner facts and release gates.
 - This audit is documentation only; no application implementation is claimed.
+
+
+## Muse missing-information acquisition protocol — 2026-12-19
+
+- Added `13-final-audit/MUSE-MISSING-INFORMATION-ACQUISITION-AND-AUTONOMOUS-EXECUTION-PROTOCOL.md` as the binding method for discovering, researching, resolving, escalating, implementing and verifying all remaining gaps.
+- Initial ledger GAP-001…GAP-025 distinguishes work Muse must acquire autonomously (repository evidence, official research, technical spikes and approved-asset search) from decisions requiring owner input, professional sign-off, provider authorization or witnessed external evidence.
+- Updated `MUSE-START-HERE.md` and `MUSE-EXECUTION-QUEUE-AND-ACCEPTANCE.md` to require this protocol before every work cycle.
+- This is an execution-control/documentation change only. It does not close the listed gaps or claim new runtime implementation, tests, approvals, asset ingestion or production readiness.
+- Muse's next required action is a live branch/tree/HEAD/CI re-audit, reconciliation and expansion of the gap ledger, then dependency-safe execution with evidence.
