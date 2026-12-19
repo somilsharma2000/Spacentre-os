@@ -96,3 +96,13 @@ The dashboard contains no real spa records. The preview shell labels itself as p
 - Owner accepts the standalone generated hero image `a_luxurious_spa_treatment_room_interior_moody_war.png` and generated photography direction. It is dark/negative-space left with warm treatment-room focal point right; use as desktop hero source, do not regenerate.
 - **Binary limitation:** the accepted original image files are present in the conversation asset context, but this GitHub connection currently exposes text-file writes and Git blobs only as text/base64, not a direct local-file upload. No high-resolution source image has been falsely marked committed. Muse must not use a tiny preview as production hero. Keep source binary ingestion explicitly pending and do not ask owner for a general ZIP; request an exact individual asset only if absolutely required by the actual execution environment.
 - The website remains not implemented; current `app/page.tsx` remains admin preview shell until Muse performs the route split and builds public routes.
+
+
+## Route separation and implementation specification update — 2026-12-19
+- Moved the existing admin preview shell from `app/page.tsx` to `app/admin/page.tsx` on the PR branch. The old root page was removed so Muse can implement the public website at `/` without accidentally shipping the admin shell as the homepage.
+- `/admin` is still a preview-only shell. It is not authenticated, has no live data and must not be treated as secure until server-side auth/RBAC is implemented.
+- Added `03-architecture/IMPLEMENTATION-ARCHITECTURE-AND-SECURITY-DECISIONS.md`: target modular-monolith architecture, Next.js + NestJS/Fastify, PostgreSQL/Prisma, session/MFA requirements, roles/permissions, data domains, booking concurrency, staff credential verification, API/integration and AI boundaries.
+- Added `04-experience-design/ROUTE-AND-ROLE-ACCESS-MAP.md`: public/admin/auth route map and role capability baseline.
+- Added `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md`: buildable customer/CRM, service, booking, staff verification, rooms, front desk, POS, inventory and marketing journeys with acceptance tests.
+- These specifications are not claims that backend, database, auth or workflows have been implemented. Provider selection, production configuration, binary assets and real business configuration remain outstanding.
+- PR #1 remains unmerged; do not merge or deploy without owner approval.
