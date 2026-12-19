@@ -129,3 +129,16 @@ Implement in dependency order. Prefer one real vertical slice over many disconne
 - CI: latest configured install/typecheck/build workflow passed; this is not a product test suite.
 - Production readiness: **NO**.
 - Build readiness: **PARTIAL**; Muse has a clear architecture and phase direction, but must complete the P0 contracts and reconcile source requirements before treating the full product scope as unambiguous.
+
+
+## Missing-information ownership and acquisition — 2026-12-19
+
+The companion [Muse Missing-Information Acquisition & Autonomous Execution Protocol](MUSE-MISSING-INFORMATION-ACQUISITION-AND-AUTONOMOUS-EXECUTION-PROTOCOL.md) defines how every gap is obtained and resolved. It adds the initial GAP-001…GAP-025 ledger and separates:
+- Muse-owned repository discovery, official research, technical spikes, ADRs, asset search, implementation and tests;
+- owner-only business facts, policies, spending, account authorization and production approval;
+- CA/legal/qualified professional review;
+- external witnessed evidence such as real UAT, penetration testing and restore drills.
+
+Muse must not merely repeat this readiness list or ask the owner to solve technical questions. It must reconcile the ledger against the live repository, expand missing items, create bounded task cards and execute all dependency-safe work. Owner/professional/provider blockers apply only to the affected configuration or release gate.
+
+**Snapshot limitation:** The audit evidence above is tied to the audited HEAD stated at the top of this document. Re-audit the live branch and latest CI before using it as a current status statement. The protocol itself is not evidence that any implementation gate has passed.
