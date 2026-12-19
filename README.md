@@ -135,3 +135,11 @@ These are editable vector draft reconstructions based on the approved written di
 4. Use [Asset Catalogue](./04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md) for accepted visual inventory and provenance.
 
 **Owner's latest direction:** do not require a separate ZIP or repeated prompt. Keep the repository self-describing. B3 and the generated spa photography are approved; no replacement generation. The current public website is not yet implemented.
+
+
+## Current Muse implementation handoff
+- First read: `MUSE-START-HERE.md`.
+- Architecture/security: `03-architecture/IMPLEMENTATION-ARCHITECTURE-AND-SECURITY-DECISIONS.md`.
+- Routes and role access: `04-experience-design/ROUTE-AND-ROLE-ACCESS-MAP.md`.
+- Operational journeys and acceptance tests: `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md`.
+- Existing preview shell is at `/admin`; the root route is intentionally free for the public website. The admin shell is not authenticated and is not production-ready.
