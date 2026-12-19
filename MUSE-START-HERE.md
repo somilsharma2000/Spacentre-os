@@ -161,3 +161,16 @@ Read `06-ai-copilot/BUSINESS-INTELLIGENCE-GROWTH-AND-CONTINUOUS-IMPROVEMENT-BLUE
 ## Production readiness audit — added 2026-12-19
 
 Read `13-final-audit/PRODUCTION-READINESS-VERDICT-AND-REMAINING-GATES.md` before describing the repository as build-ready or production-ready. It records a fresh recursive tree audit, CI evidence and explicit remaining P0 contracts/release gates. Current verdict: NOT PRODUCTION READY; build readiness is PARTIAL. Do not override this verdict without new implementation and verification evidence.
+
+
+## Mandatory missing-information acquisition and autonomous execution — 2026-12-19
+
+**Read this before every work cycle:** [Muse Missing-Information Acquisition & Autonomous Execution Protocol](13-final-audit/MUSE-MISSING-INFORMATION-ACQUISITION-AND-AUTONOMOUS-EXECUTION-PROTOCOL.md).
+
+This is binding. Muse must classify every gap as repository evidence, official research, technical investigation, approved asset, owner decision, professional approval, provider authorization or external operational evidence. Muse must acquire and verify the first four categories autonomously wherever possible; prepare the latter categories for the correct human authority.
+
+Do not ask the owner to decide technical architecture or repeat facts already recorded. Search the live repo, docs, history and authorized assets first; research primary sources; run reproducible technical spikes; record ADRs; implement and test safe work. Ask the owner only for real business decisions, account authorization, spending, public claims, production changes and launch approval. Ask CA/legal/qualified specialists only for their professional sign-off.
+
+The protocol contains the initial GAP-001…GAP-025 acquisition ledger. Reconcile and expand it from the live repository; link every gap to a bounded task, acceptance evidence and release gate. Continue independent safe work while a specific owner/professional dependency is pending. Do not stop after writing another plan.
+
+**Start every task by checking live branch/HEAD/CI. End every task with exact files, evidence, tests, commit, remaining approvals and next executable task.**
