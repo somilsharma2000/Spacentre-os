@@ -156,3 +156,8 @@ Read `13-final-audit/ADMIN-CONTROL-PLANE-PERMISSIONS-INTEGRATIONS-AND-API-MANAGE
 ## Business intelligence and growth intelligence — added 2026-12-18
 
 Read `06-ai-copilot/BUSINESS-INTELLIGENCE-GROWTH-AND-CONTINUOUS-IMPROVEMENT-BLUEPRINT.md` with the existing AI Copilot Charter and AI Intelligence & Evaluation Specification. It defines the Owner Command Centre, domain-specific intelligence, governed metric catalogue, evidence-backed recommendations, experiments, AI skills, Admin controls and release-blocking evaluations. Treat all recommendations as design until mapped to atomic requirements, data/API/screen/permission contracts and executable tests. Keep Phase 1 strictly massage-spa scope; do not introduce facial/salon/medical/medspa capabilities.
+
+
+## Production readiness audit — added 2026-12-19
+
+Read `13-final-audit/PRODUCTION-READINESS-VERDICT-AND-REMAINING-GATES.md` before describing the repository as build-ready or production-ready. It records a fresh recursive tree audit, CI evidence and explicit remaining P0 contracts/release gates. Current verdict: NOT PRODUCTION READY; build readiness is PARTIAL. Do not override this verdict without new implementation and verification evidence.
