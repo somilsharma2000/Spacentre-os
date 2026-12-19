@@ -1,0 +1,75 @@
+# MUSE START HERE — BLACK SCISSOR SPA OS
+
+**This is the first file Muse must read on every task.** It is the short entry point into the repository's full specification. Do not ask the owner to supply a separate ZIP, prompt or repeated brand explanation.
+
+## Authority order
+1. Owner's latest explicit instruction in the conversation.
+2. `00-governance/PROJECT-CONSTITUTION.md` and `00-governance/DECISION-REGISTER.md`.
+3. `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md` for brand, logo, palette, fonts, photography and website art direction.
+4. `13-final-audit/MUSE-EXECUTION-PACK.md` for execution order, technical rules, tests and delivery reporting.
+5. Domain/architecture specifications for the exact feature being implemented.
+6. Older documents and mockups only where they do not conflict with the above.
+
+If two repository documents disagree, do not guess. The latest dated owner decision wins; update the decision register and both affected documents in the same change.
+
+## Locked owner decisions
+- Product: dedicated single-business operating system for Black Scissor Spa. Do not build multi-tenant SaaS.
+- Brand: Concept B / B3 is final. Generated B3 logo and accepted variations are approved. No redesign, no new logo generation, no C3, no scissors clip-art, no generic lotus logo.
+- Visuals: owner-generated spa photography is accepted. Reuse it; no duplicate generation. Generated scenes are illustrative, not actual premises/staff/products.
+- Canonical palette: Onyx Black #0B0B0B; Champagne Bronze #B8995B; Warm Beige #E9D8C6; Ivory #F9F6F2. Bronze #B9895B in older references is superseded.
+- Typography: Playfair Display (marketing headings), Montserrat (public UI/subheadings), Inter (admin/body).
+- Website: public website owns `/`; admin preview moves to `/admin`. Existing `app/page.tsx` is admin preview shell, not public website.
+- Repository is the single source of truth. Do not ask owner to provide a separate ZIP as the standard workflow.
+- Do not merge PR #1, deploy, buy services, connect live providers, publish listings or change production data without owner approval.
+
+## Read these before coding
+- `README.md`
+- `00-governance/PROJECT-CONSTITUTION.md`
+- `00-governance/DECISION-REGISTER.md`
+- `00-governance/RISK-REGISTER.md`
+- `01-product-blueprint/MASTER-PRODUCT-BLUEPRINT.md`
+- `03-architecture/ARCHITECTURE-BASELINE.md`
+- `03-architecture/FRONTEND-ENGINEERING-SPECIFICATION.md`
+- `03-architecture/BACKEND-ENGINEERING-SPECIFICATION.md`
+- `03-architecture/DATA-MODEL-AND-API-CONTRACTS.md`
+- `03-architecture/IMPLEMENTATION-ARCHITECTURE-AND-SECURITY-DECISIONS.md`
+- `04-experience-design/FINAL-VISUAL-DESIGN-LOCK.md`
+- `04-experience-design/WEBSITE-CREATIVE-ASSET-PRODUCTION-BRIEF.md`
+- `04-experience-design/ADMIN-PANEL-SCREEN-SPECIFICATION.md`
+- `04-experience-design/ASSET-CATALOGUE-AND-PROVENANCE.md`
+- `04-experience-design/ROUTE-AND-ROLE-ACCESS-MAP.md`
+- `05-business-domains/COMPLETE-DOMAIN-DECOMPOSITION.md`
+- `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md`
+- `06-ai-copilot/AI-COPILOT-CHARTER.md`
+- `08-security-compliance/SECURITY-PRIVACY-BASELINE.md`
+- `09-quality-assurance/` and `10-roadmap/PHASE-ROADMAP.md`
+- `13-final-audit/MUSE-EXECUTION-PACK.md`
+- `IMPLEMENTATION-STATUS.md`
+
+## First implementation queue — execute in order
+1. Audit current branch, status, package manager, route tree, app code, tests and CI. Do not overwrite uncommitted owner work.
+2. Reconcile stale logo-recovery/C3/palette instructions and update decision/status docs.
+3. Ingest the already accepted B3/logo/photo source files available in the project asset context. Do not request a general ZIP. If the environment cannot access one specific binary, report its exact name and keep working on other tasks. Do not generate a replacement.
+4. Create asset manifest with dimensions, checksums, provenance, crop rectangles and illustrative-vs-real labels.
+5. Continue the route separation already started: the old preview shell is now at `app/admin/page.tsx`; `app/page.tsx` has been removed so the public homepage can be built cleanly. Keep admin preview-only until server authentication exists.
+6. Build the public marketing website at `/` using the final visual design lock. Do not pretend booking is live; enquiry is allowed only when the form actually submits safely.
+7. Build Services, About, Gallery, Contact, Book/Enquiry, Privacy and Terms pages using approved/verified content only.
+8. Implement the platform foundation from `03-architecture/IMPLEMENTATION-ARCHITECTURE-AND-SECURITY-DECISIONS.md`: NestJS modular API, PostgreSQL/Prisma, auth/session/MFA, deny-by-default RBAC, audit, migrations and tests.
+9. Implement operational workflows from `05-business-domains/OPERATIONAL-WORKFLOWS-AND-ACCEPTANCE-CRITERIA.md` in dependency order: catalog, CRM, staff qualification verification, shifts, rooms, booking concurrency, front desk, POS/finance and inventory.
+10. Add AI Copilot only after permissions, data contracts, audit and approval controls exist.
+11. Integrations last, with owner approval and live health-check evidence.
+
+## Do not do these things
+- Do not generate new logo, spa photos or website hero if accepted source assets already exist.
+- Do not ask the owner to re-explain B3, colours, fonts, address source or website structure.
+- Do not use draft SVG logo reconstructions as approved.
+- Do not publish synthetic board values: sample phone/email/domain/social, QR, 4.7/128 reviews, 24 bookings, ₹56,800 revenue, 87% utilization, 30% OFF, sample membership perks or sample names.
+- Do not publish phone candidates until verified. Do not invent opening hours, prices, service durations, policies, staff credentials, reviews or live availability.
+- Do not treat generated interiors as real premises or generated people as real staff/customers.
+- Do not add dead buttons, fake success messages, mock integrations labelled Connected, fake KPIs, or non-persistent forms.
+- Do not place secrets or customer PII in this public repository.
+- Do not change architecture/framework or add dependencies without a recorded rationale and lockfile updates.
+- Do not weaken tests to get a green CI run.
+
+## Required completion report
+For each phase, report exact files changed, assets ingested (path, dimensions, SHA-256), routes/features implemented, commands run and results, screenshots/preview URL only if verified, unresolved blockers, risks, commit SHA and PR URL. Use status words precisely: Planned, Designed, Implemented, Tested, Verified, Released, Monitored. A document or mockup is not an implementation.

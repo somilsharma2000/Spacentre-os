@@ -58,3 +58,7 @@ Official domain, exact address, service menu, prices/durations, hours, phone, bo
 
 ### Campaign measurement
 Every campaign stores objective, audience basis, consent rule, channels, creative version, spend cap, approval, UTM/attribution plan, schedule, result and learning. Do not start paid campaigns or spend budget without explicit owner approval.
+
+
+## Expanded local SEO, GEO and review requirements
+Use `PUBLIC-WEBSITE-AND-TWO-WAY-SYNC-SPECIFICATION.md` and the Integration Hub specification as controlling details. Add a factual entity-first website, unique helpful service pages, approved NAP consistency, owner-verified Google Business Profile, valid structured data, Search Console and consent-aware Analytics. GEO/AI-search readiness means clear crawlable entity facts, useful service explanations, transparent policies, FAQs and reputable references; no ranking or AI citation is guaranteed. Google reviews must be genuine and sourced by permitted APIs or linked to the official profile. No scraping, review gating, incentivized review, fake rating/count or suppression of negative feedback. Review replies remain human-approved. Publish location/service-area claims only after owner verification.

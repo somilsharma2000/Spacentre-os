@@ -214,3 +214,45 @@ Only approved source assets go in `approved/`; generated explorations stay in `d
 - Final SVG logo and print proof.
 - Campaign goals, budget, target geography, booking link and offer terms.
 - Image/model/property releases and music/video licensing process.
+
+
+## Agency creative production and identity governance
+The creative director must use this document and the approved brand reference as the source of truth. Build a complete identity system: logo lockups, palette, type, iconography, photo direction, graphic language, motion, layout, tone of voice, copy rules, social templates, website art direction, service menu, brochures, gift/membership collateral, signage and digital campaign kits. Keep original references immutable; label explorations DRAFT; only owner-approved files enter approved assets. All images require source/licence/consent and accurate representation. AI-generated mood imagery must never be presented as actual premises, staff, customers or treatment outcomes. No unlicensed fonts, stock photos, video or music. Preserve the approved BS monogram/ribbon/leaf/wordmark/SPA composition; no unrelated redesign.
+
+## 10. Owner-confirmed exact logo lock — 2026-12-18 (highest-priority creative constraint)
+
+## FINAL OWNER LOCK — Concept B / B3 (2026-12-18)
+The owner confirms Concept B variation B3 as the final logo direction. The generated B3 artwork and generated logo variations shown in the owner-shared brand boards are accepted. This decision supersedes any older requirement to recover an external original before proceeding.
+
+**Preserve the approved B3 appearance.** Do not redesign, regenerate, reinterpret or alter the interlocking B/S monogram, ribbon path, leaf, BLACK SCISSOR wordmark, SPA descriptor, proportions or composition. Use the accepted generated artwork. If only a composite board is accessible, crop the exact approved B3 panel carefully; record the crop bounds and label the output as raster. Never claim it is a vector master. Existing draft SVGs under public/brand/drafts/ are not the approved artwork and must not replace it.
+
+## 11. Owner approval of Brand Visual Board direction — 2026-12-18
+
+The owner accepted the overall Brand Visual Board direction after Devil's Advocate review. This is direction approval only. The following remain open production checks: exact colour sampling, digital contrast/accessibility, print CMYK/proof, font licence and glyph coverage, responsive type scale, icon grid/stroke consistency, logo clear-space/minimum-size tests using the true source, and permissions/provenance for any real photography. Mockups are illustrative and must not imply unverified business facts.
+
+## 12. Website creative asset production guardrails
+
+- Produce clean photographic backgrounds first; do not render the B3 logo or text inside generated images.
+- Use the accepted generated B3 artwork/variation from the owner-shared source boards. If a crop is necessary, preserve the approved artwork and label it as a raster crop. Never approximate or redesign it.
+- Desktop and mobile hero compositions are separate artboards/crops, not stretched versions.
+- Use verified business facts only. Until verified, omit address, phone, opening hours, prices, offers, service durations, testimonials, staff credentials and availability.
+- Generic illustrative spa interiors must not be represented as Black Scissor Spa's actual premises.
+- Every asset needs an asset ID, placement, dimensions, format, source/provenance, rights status, factual-copy approval, QA result and owner approval.
+
+## OWNER CLARIFICATION — FINAL BRAND/ASSET DECISION (2026-12-18)
+
+This latest owner instruction supersedes earlier recovery-only, source-missing, no-logo-use and regenerate/recreate restrictions in this document and related project documents.
+
+- Concept B variation B3 is final.
+- The generated B3 logo, generated logo variations, brand boards and subsequent generated spa photography are accepted creative assets for this project.
+- Do not ask the owner to recover or re-upload an external original logo as a prerequisite. Do not block website or brand implementation on that.
+- Do not invent a new logo direction or generate replacements. Reuse the accepted B3 artwork and generated photography from the owner-shared assets. If only a composite board exists, crop the selected artwork carefully without redesigning it. Record raster crop as raster; never claim it is editable vector.
+- The exact binary image files still need to be copied into the repository. This is asset ingestion, not artwork generation.
+- Muse must not launch image generation for the existing logo or photography. If a specific binary is inaccessible, report its exact filename and request that file only.
+
+
+## Accepted generated brand and photography source set
+
+The owner has accepted the generated B3 logo/variations and generated spa photography shown in the shared brand boards. Use those assets. Do not require external original-source recovery, and do not regenerate replacements. Copy actual source files into the repository, preserve originals, crop carefully and document provenance. If only a board composite is available, label extracted artwork as a raster crop; do not claim vector editability.
+
+No fake business facts may be taken from board mockups. Sample phone, email, domain, social handle, rating/review count, dashboard metrics, discount and membership examples are synthetic.
