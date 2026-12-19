@@ -97,3 +97,25 @@ Use `09-quality-assurance/CANONICAL-ID-CROSSWALK.md` before creating IDs. Existi
 ## Atomic requirements and UX research update
 - First atomic catalogue now exists: `09-quality-assurance/ATOMIC-BUSINESS-REQUIREMENTS-REGISTER.md` (4 per D01–D22 + 6 cross-domain). MQ-01 must import remaining source clauses and add only reviewed IDs.
 - Usability protocol now exists: `04-experience-design/UX-RESEARCH-AND-USABILITY-TEST-PLAN.md`. MQ-04 must conduct actual sessions and retests; a written protocol is not validation evidence.
+
+
+## Missing-information acquisition is mandatory — 2026-12-19
+
+Before executing MQ-01…MQ-08, Muse must read:
+- `13-final-audit/MUSE-MISSING-INFORMATION-ACQUISITION-AND-AUTONOMOUS-EXECUTION-PROTOCOL.md`
+
+The protocol's GAP-001…GAP-025 ledger is the initial acquisition baseline. Reconcile it against the live tree, current docs, code, Git history, assets and CI; expand it with newly discovered gaps using the next unused ID. Do not create a parallel gap spreadsheet.
+
+**Ownership rule:** Muse independently obtains repository evidence, official public research, technical investigation and approved asset evidence. The owner supplies only real business decisions/authorizations; CA/legal/qualified specialists provide professional approvals; authorized humans/providers supply witnessed operational evidence. Muse prepares all decision packs and review protocols.
+
+**Execution rule:** For every gap, classify A–I, record evidence and confidence, define safe interim state, link it to a task and release gate, and close it only with acceptance evidence. Technical choices are resolved by ADR/spike, not owner preference surveys. Owner questions are grouped, decision-ready and limited to facts/policies only the owner can know.
+
+**No idle blocking:** If a service price, schedule, policy, account or professional sign-off is pending, continue independent schema/design/validation/test work. Block only the affected activation or release gate. Do not fabricate real values or activate draft configuration.
+
+**First sequence after protocol adoption:**
+1. Live branch/tree/HEAD/CI audit and reconcile GAP-001…GAP-025.
+2. Complete MQ-01 crosswalk and MQ-06 atomic requirements expansion.
+3. Run independent MQ-03 asset discovery and MQ-04 screen/UX inventory.
+4. Execute MQ-05 technical spikes and create evidence-backed ADRs.
+5. Prepare a concise owner decision batch for only unresolved OD items.
+6. Convert each P0 contract into task cards and proceed in dependency order; no plan-only completion.
