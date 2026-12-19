@@ -173,3 +173,12 @@ These are specifications only. Workflow details, requirement IDs and screen IDs 
 - Specifies Operations/Growth/Intelligence relationship, owner command centre, domain-level intelligence opportunities, governed metric definitions, recommendation/experiment lifecycle, AI skill orchestration, Admin controls and evaluation/release gates.
 - Linked from `MUSE-START-HERE.md`.
 - **Documentation only:** no analytics warehouse, metric engine, forecasting, recommendation runtime, experimentation service, AI agent or automated decision is claimed implemented.
+
+
+## Fresh repository readiness audit — 2026-12-19
+- Added `13-final-audit/PRODUCTION-READINESS-VERDICT-AND-REMAINING-GATES.md` after recursively auditing the working branch tree, source files, open PRs and Actions history.
+- Audited HEAD before this audit document: `077d8740fef5bada34f1bd13ae5089efec3352d6`; 95 tracked files.
+- Latest CI run #91 for that HEAD passed: dependency install, typecheck and Next.js production build only. This does not test application workflows or security.
+- Tree audit found no test files, SQL/ORM schema or migrations, OpenAPI document, package lockfile or deployment infrastructure; app source is limited to the preview shell and layout/styles. No backend/auth/database/domain runtime or approved production binary brand assets are evidenced in the tree.
+- Current verdict: **NOT PRODUCTION READY; BUILD READY PARTIAL.** See the readiness audit for P0 contracts, owner facts and release gates.
+- This audit is documentation only; no application implementation is claimed.
